@@ -6,26 +6,26 @@
 @media (prefers-color-scheme:dark){:root{--bg:#0c1724;--ink:#e8f1fb;--soft:#a9c2dc;--card:#142538;--link:#8cc6ff;--line:#29435f}}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 main{max-width:760px;margin:0 auto;padding:20px 16px 60px}
-nav{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+nav{display:flex;gap:8px;flex-wrap:wrap;justify-content:space-between;align-items:center;margin-bottom:16px}
+nav select{font:inherit;padding:6px 10px;border-radius:999px;border:2px solid var(--ink);background:var(--card);color:var(--ink)}
 nav a{padding:6px 14px;border-radius:999px;border:2px solid var(--ink);color:var(--ink);text-decoration:none;font-weight:700}
-nav a[aria-current="true"]{background:var(--ink);color:var(--bg)}
 section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:4px 20px 20px;margin-bottom:24px}
 h1{font-size:1.6rem;line-height:1.2}h2{font-size:1.15rem;margin-top:1.6em}a{color:var(--link)}
 .date{color:var(--soft)}
 </style></head><body><main>
-<nav><a href="#en" data-l="en">English</a><a href="#ru" data-l="ru">Русский</a><a href="#pt" data-l="pt">Português (Brasil)</a><a href="./">← Game</a></nav>
+<nav><a href="./" id="back">← Game</a><label>🌐 <select id="lg" aria-label="Language"><option value="en">English</option><option value="es">Español (Argentina)</option><option value="pt">Português (Brasil)</option><option value="ru">Русский</option><option value="zh">简体中文</option></select></label></nav>
 
 <section id="en" lang="en">
 <h1>Say and Go: Privacy Policy</h1>
-<p class="date">Effective date: 2 December 2026. Version 2.</p>
+<p class="date">Effective date: 4 December 2026. Version 3.</p>
 <p>Say and Go is a voice-controlled English learning game for young children, used together with a parent or legal guardian. This policy is written for that adult.</p>
 <h2>1. In short</h2>
 <ul><li>No accounts, no advertising, no analytics, no tracking cookies, no in-app purchases, no sale of data.</li><li>We run no server of our own and do not receive your child's progress or voice.</li><li>Speech recognition is provided by your browser, and its provider may process audio online.</li></ul>
 <h2>2. What is stored on your device</h2>
-<ul><li>Player names typed by a parent (we suggest a nickname), hero choice, progress, stars, stickers, items bought with earned stars (no real money is involved), settings.</li><li>Sentences the child has said, choices made in conversations (for example “likes the cat”), and items to repeat later.</li><li>Whether the microphone is switched on or off in the game.</li><li>A diagnostic voice log: up to 1500 recent lines with times, recognised words, microphone and narrator events. A copied report also includes the browser and device description.</li><li>A copy of the game files so it can open without reloading everything.</li></ul>
+<ul><li>Player names typed by a parent (we suggest a nickname), hero choice, progress, stars, stickers, items bought with earned stars or won in the game (no real money is involved), the days played (for daily goals and the daily expedition), settings.</li><li>Sentences the child has said, choices made in conversations (for example “likes the cat”), and items to repeat later.</li><li>Whether the microphone is switched on or off in the game.</li><li>A diagnostic voice log: up to 1500 recent lines with times, recognised words, microphone and narrator events and technical error messages. A copied report also includes the browser and device description and the list of narrator voices.</li><li>If saved progress becomes unreadable, one backup copy of it, so it is not lost.</li><li>A copy of the game files so it can open without reloading everything.</li></ul>
 <p>This data stays in your browser until you delete it. It leaves the device only if you press Copy log or Share and send it to someone yourself.</p>
 <h2>3. Microphone and speech</h2>
-<p>Voice play is on by default. At the first start your browser asks for permission to use the microphone, and the game uses it only while it is waiting for an answer. The game itself does not record, save or upload audio. Speech is turned into text by the speech service of your browser or device (for example Google in Chrome or Apple in Safari). Unless on-device recognition is available, audio may be sent to that provider, possibly in another country, and is handled under its own policy: <a href="https://policies.google.com/privacy" rel="noopener">Google</a>, <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple</a>. We cannot control how long a provider keeps it. The narrator uses a voice from your device or browser.</p>
+<p>Voice play is on by default. At the first start your browser asks for permission to use the microphone, and the game uses it only while it is waiting for the child to speak. The game itself does not record, save or upload audio. Speech is turned into text by the speech service of your browser or device (for example Google in Chrome or Apple in Safari). Unless on-device recognition is available, audio may be sent to that provider, possibly in another country, and is handled under its own policy: <a href="https://policies.google.com/privacy" rel="noopener">Google</a>, <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple</a>. We cannot control how long a provider keeps it. Where the browser offers on-device recognition, it may first download an English speech pack (about 60 MB, once); until it is ready, online recognition is used. The narrator uses a voice from your device or browser.</p>
 <p>You can play without a microphone by tapping the cards.</p>
 <h2>4. Hosting</h2>
 <p>The game is hosted on GitHub Pages. GitHub receives technical data such as your IP address when files are loaded. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub Privacy Statement</a>.</p>
@@ -36,61 +36,125 @@ h1{font-size:1.6rem;line-height:1.2}h2{font-size:1.15rem;margin-top:1.6em}a{colo
 <h2>7. Security</h2>
 <p>The game is delivered over HTTPS. Anyone who can unlock your device and open the browser can see the stored data, so protect the device.</p>
 <h2>8. Changes and contact</h2>
-<p>We will publish changes on this page with a new date. If a change affects how a child's data is used, the game should ask the adult again. Contact: <a href="https://github.com/sayandgo/game/issues" rel="noopener">github.com/sayandgo/game/issues</a>. This page is public: do not post any child's data there.</p>
+<p>We will publish changes on this page with a new date. If a change affects how a child's data is used, the game should ask the adult again. Contact: <a href="mailto:hello@sayandgo.app">hello@sayandgo.app</a>.</p>
+<p>If you send feedback from the parents' section, it goes through your own e-mail or messaging app: your answers, any price you chose, the app version, language and number of islands won. We then also see your address or account name. We use this only to improve the game and to reply, and delete it on request. Answers you typed are stored on your device until you delete the data.</p>
+<p>The same questionnaire has a “Send” button that passes the answers to us through Google Forms, together with the app version, language and number of islands won. Google, which runs the form, receives technical data such as your IP address (<a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>) and may process it in another country. We do not ask for your name or e-mail there; write them only if you want a reply.</p>
+<p>The parents’ section also links to our Telegram group <a href="https://t.me/sayandgo" target="_blank" rel="noopener noreferrer">t.me/sayandgo</a>. Joining is optional, and the game sends nothing there. If you join, Telegram processes your data under its own policy, and other members may see your profile and messages. Please do not post children’s names, photos or voice recordings.</p>
+</section>
+
+<section id="es" lang="es-AR">
+<h1>Say and Go: Política de Privacidad</h1>
+<p class="date">Fecha de vigencia: 4 de diciembre de 2026. Versión 3.</p>
+<p>Say and Go es un juego controlado por voz para que chicos chiquitos aprendan inglés, usado junto con una madre, un padre o un representante legal. Esta política está dirigida a esa persona adulta.</p>
+<h2>1. En pocas palabras</h2>
+<ul><li>Sin cuentas, publicidad, analíticas, cookies de rastreo, compras dentro del juego ni venta de datos.</li><li>No tenemos servidor propio y no recibimos los avances ni la voz de tu hijo o hija.</li><li>El reconocimiento de voz lo hace tu navegador, y su proveedor puede procesar el audio en línea.</li></ul>
+<h2>2. Qué se guarda en tu dispositivo</h2>
+<ul><li>Nombres de jugadores escritos por una persona adulta (sugerimos un apodo), elección del héroe, avances, estrellas, figuritas, objetos comprados con estrellas ganadas o conseguidos en el juego (sin dinero real), los días en que se jugó (para la meta diaria y la expedición diaria) y ajustes.</li><li>Frases dichas en el juego, elecciones hechas en las conversaciones (por ejemplo, “le gusta el gato”) y ejercicios para repasar.</li><li>Si el micrófono está activado o desactivado en el juego.</li><li>Un registro de voz para diagnóstico: hasta 1500 líneas recientes con horarios, palabras reconocidas, eventos del micrófono y de la voz que narra y mensajes de errores técnicos. El informe copiado incluye además la descripción del navegador y del dispositivo y la lista de voces disponibles.</li><li>Si los avances guardados dejan de poder leerse, una copia de respaldo, para que no se pierdan.</li><li>Una copia de los archivos del juego, para no tener que descargar todo otra vez.</li></ul>
+<p>Estos datos quedan en tu navegador hasta que los borres. Solo salen del dispositivo si tocás “Copiar registro” o “Compartir” y se los enviás a alguien.</p>
+<h2>3. Micrófono y voz</h2>
+<p>El juego con voz viene activado. En el primer inicio el navegador pide permiso para usar el micrófono, y el juego lo usa solo mientras espera que se diga algo. El juego en sí no graba, no guarda ni sube audio. La voz la convierte en texto el servicio de reconocimiento de tu navegador o dispositivo (por ejemplo, Google en Chrome o Apple en Safari). Si no hay reconocimiento en el propio dispositivo, el audio puede enviarse a ese proveedor, incluso a otro país (transferencia internacional), y se trata según su política: <a href="https://policies.google.com/privacy?hl=es-419" rel="noopener">Google</a>, <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple</a>. No podemos controlar cuánto tiempo lo conserva. Si el navegador ofrece reconocimiento en el dispositivo, puede descargar primero un paquete de voz en inglés (unos 60 MB, una sola vez); hasta que esté listo se usa el reconocimiento en línea. La voz que narra es una voz de tu dispositivo o navegador.</p>
+<p>Se puede jugar sin micrófono, tocando las tarjetas.</p>
+<h2>4. Alojamiento</h2>
+<p>El juego está alojado en GitHub Pages. Al cargar los archivos, GitHub recibe datos técnicos, como la dirección IP. Consultá la <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">Declaración de Privacidad de GitHub</a>.</p>
+<h2>5. Niñas y niños, consentimiento y bases legales</h2>
+<p>Una madre, un padre o un representante legal inicia el juego, responde al pedido de micrófono del navegador y puede desactivarlo. Buscamos actuar en el interés superior de niñas y niños y juntar la menor cantidad posible de datos, siguiendo los principios de la Ley 25.326 de Protección de los Datos Personales de la Argentina, el GDPR, la norma COPPA de los EE. UU., las leyes brasileñas LGPD y ECA Digital (15.211/2025) y la ley federal rusa 152-FZ. Cuando la base legal sea el consentimiento, se puede retirar en cualquier momento.</p>
+<h2>6. Tus opciones y derechos</h2>
+<ul><li>Desactivar el micrófono: Para padres → Privacidad → Micrófono: No, o retirar el permiso en los ajustes del sitio en el navegador.</li><li>Borrar todo lo que guarda el juego: Para padres → Privacidad → Borrar todos los datos, o borrar los datos del sitio en el navegador.</li><li>Ver lo guardado: sección Para padres (avances y registro de voz).</li><li>Podés consultarnos sobre acceso, rectificación o supresión de datos y presentar un reclamo ante la Agencia de Acceso a la Información Pública (AAIP), órgano de control de la Ley 25.326.</li></ul>
+<h2>7. Seguridad</h2>
+<p>El juego se entrega por HTTPS. Quien pueda desbloquear tu dispositivo y abrir el navegador podrá ver los datos guardados, así que protegé el dispositivo.</p>
+<h2>8. Cambios y contacto</h2>
+<p>Publicaremos los cambios en esta página con una fecha nueva. Si cambia el uso de los datos de niñas y niños, el juego deberá volver a preguntar a la persona adulta. Contacto: <a href="mailto:hello@sayandgo.app">hello@sayandgo.app</a>.</p>
+<p>Si enviás una opinión desde la sección para padres, sale por tu propio correo o app de mensajes: tus respuestas, el precio que elegiste, la versión de la app, el idioma y la cantidad de islas ganadas. Entonces también vemos tu dirección o nombre de cuenta. Lo usamos solo para mejorar el juego y responderte, y lo borramos si lo pedís. Lo que escribiste queda en tu dispositivo hasta que borres los datos.</p>
+<p>El mismo cuestionario tiene un botón “Enviar” que nos hace llegar las respuestas a través de Google Forms, junto con la versión de la app, el idioma y la cantidad de islas ganadas. Google, que administra el formulario, recibe datos técnicos como la dirección IP (<a href="https://policies.google.com/privacy?hl=es-419" rel="noopener">Política de Privacidad de Google</a>) y puede tratarlos en otro país. Ahí no pedimos nombre ni correo; escribilos solo si querés respuesta.</p>
+<p>La sección para adultos también enlaza a nuestro grupo de Telegram <a href="https://t.me/sayandgo" target="_blank" rel="noopener noreferrer">t.me/sayandgo</a>. Sumarse es opcional y el juego no envía nada allí. Si te sumás, Telegram trata tus datos según su propia política, y otras personas del grupo pueden ver tu perfil y tus mensajes. Por favor, no publiques nombres, fotos ni grabaciones de voz de niñas y niños.</p>
 </section>
 
 <section id="ru" lang="ru">
 <h1>Say and Go: Политика конфиденциальности</h1>
-<p class="date">Дата вступления в силу: 2 декабря 2026 г. Версия 2.</p>
+<p class="date">Дата вступления в силу: 4 декабря 2026 г. Версия 3.</p>
 <p>Say and Go — игра с голосовым управлением для изучения английского языка маленькими детьми под присмотром родителя или законного представителя. Эта политика адресована взрослому.</p>
 <h2>1. Коротко</h2>
 <ul><li>Нет аккаунтов, рекламы, аналитики, отслеживающих cookie, покупок и продажи данных.</li><li>У нас нет собственного сервера, мы не получаем прогресс и голос ребёнка.</li><li>Распознавание речи выполняет ваш браузер, и его поставщик может обрабатывать звук онлайн.</li></ul>
 <h2>2. Что хранится на вашем устройстве</h2>
-<ul><li>Имена игроков, введённые родителем (советуем прозвище), выбор героя, прогресс, звёзды, наклейки, предметы, купленные за заработанные звёзды (без настоящих денег), настройки.</li><li>Фразы, сказанные ребёнком, выборы в разговорах (например, «нравится кот») и задания для повторения.</li><li>Включён или выключен микрофон в игре.</li><li>Диагностический голосовой журнал: до 1500 последних строк со временем, распознанными словами, событиями микрофона и диктора. В скопированный отчёт добавляется описание браузера и устройства.</li><li>Копия файлов игры, чтобы не загружать всё заново.</li></ul>
-<p>Эти данные остаются в браузере, пока вы их не удалите. Они покидают устройство, только если вы сами нажмёте «Copy log» или «Share» и кому-то их отправите.</p>
+<ul><li>Имена игроков, введённые родителем (советуем прозвище), выбор героя, прогресс, звёзды, наклейки, предметы, купленные за заработанные звёзды или выигранные в игре (без настоящих денег), дни игры (для дневной цели и ежедневной экспедиции), настройки.</li><li>Фразы, сказанные ребёнком, выборы в разговорах (например, «нравится кот») и задания для повторения.</li><li>Включён или выключен микрофон в игре.</li><li>Диагностический голосовой журнал: до 1500 последних строк со временем, распознанными словами, событиями микрофона и диктора и сообщениями о технических ошибках. В скопированный отчёт добавляются описание браузера и устройства и список голосов диктора.</li><li>Если сохранённый прогресс перестаёт читаться — одна его резервная копия, чтобы он не пропал.</li><li>Копия файлов игры, чтобы не загружать всё заново.</li></ul>
+<p>Эти данные остаются в браузере, пока вы их не удалите. Они покидают устройство, только если вы сами нажмёте «Скопировать» или «Поделиться» и кому-то их отправите.</p>
 <h2>3. Микрофон и речь</h2>
-<p>Игра голосом включена по умолчанию. При первом запуске браузер спрашивает разрешение на микрофон, и игра использует его только пока ждёт ответ. Сама игра не записывает, не сохраняет и не загружает звук. Речь в текст переводит служба распознавания вашего браузера или устройства (например, Google в Chrome или Apple в Safari). Если распознавание на самом устройстве недоступно, звук может передаваться этому поставщику, в том числе в другую страну (трансграничная передача), и обрабатывается по его политике: <a href="https://policies.google.com/privacy?hl=ru" rel="noopener">Google</a>, <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple</a>. Мы не можем управлять сроком хранения у поставщика. Диктор использует голос вашего устройства или браузера.</p>
+<p>Игра голосом включена по умолчанию. При первом запуске браузер спрашивает разрешение на микрофон, и игра использует его только пока ждёт, что ребёнок заговорит. Сама игра не записывает, не сохраняет и не загружает звук. Речь в текст переводит служба распознавания вашего браузера или устройства (например, Google в Chrome или Apple в Safari). Если распознавание на самом устройстве недоступно, звук может передаваться этому поставщику, в том числе в другую страну (трансграничная передача), и обрабатывается по его политике: <a href="https://policies.google.com/privacy?hl=ru" rel="noopener">Google</a>, <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple</a>. Мы не можем управлять сроком хранения у поставщика. Если браузер умеет распознавать речь на самом устройстве, он может сначала скачать английский речевой пакет (около 60 МБ, один раз); пока пакет не готов, используется онлайн-распознавание. Диктор использует голос вашего устройства или браузера.</p>
 <p>Можно играть без микрофона, нажимая на карточки.</p>
 <h2>4. Хостинг</h2>
 <p>Игра размещена на GitHub Pages. При загрузке файлов GitHub получает технические данные, например IP-адрес. См. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">заявление GitHub о конфиденциальности</a>.</p>
 <h2>5. Дети, согласие и правовые основания</h2>
 <p>Родитель или законный представитель запускает игру для ребёнка, отвечает на запрос браузера о микрофоне и может отключить микрофон. Мы стремимся действовать в интересах ребёнка и собирать как можно меньше данных, следуя принципам GDPR, правил COPPA (США), бразильских законов LGPD и ECA Digital (№ 15.211/2025) и Федерального закона № 152-ФЗ. Если основанием служит согласие, его можно отозвать в любой момент.</p>
 <h2>6. Ваш выбор и права</h2>
-<ul><li>Выключить микрофон: For parents → Privacy → Microphone: Off, либо отозвать разрешение в настройках сайта в браузере.</li><li>Удалить всё, что хранит игра: For parents → Privacy → Delete all data, либо очистить данные сайта в браузере.</li><li>Посмотреть сохранённое: раздел For parents (прогресс и голосовой журнал).</li><li>Вы можете обратиться к нам по вопросам доступа, исправления и удаления данных и подать жалобу в надзорный орган (в России — Роскомнадзор).</li></ul>
+<ul><li>Выключить микрофон: Родителям → Приватность → Микрофон: Выкл, либо отозвать разрешение в настройках сайта в браузере.</li><li>Удалить всё, что хранит игра: Родителям → Приватность → Удалить все данные, либо очистить данные сайта в браузере.</li><li>Посмотреть сохранённое: раздел «Родителям» (прогресс и голосовой журнал).</li><li>Вы можете обратиться к нам по вопросам доступа, исправления и удаления данных и подать жалобу в надзорный орган (в России — Роскомнадзор).</li></ul>
 <h2>7. Безопасность</h2>
 <p>Игра передаётся по HTTPS. Сохранённые данные видны тому, кто может разблокировать ваше устройство и открыть браузер, поэтому защитите устройство.</p>
 <h2>8. Изменения и связь</h2>
-<p>Изменения публикуются на этой странице с новой датой. Если изменится использование данных ребёнка, игра должна снова спросить взрослого. Связь: <a href="https://github.com/sayandgo/game/issues" rel="noopener">github.com/sayandgo/game/issues</a>. Эта страница публичная: не размещайте там данные ребёнка.</p>
+<p>Изменения публикуются на этой странице с новой датой. Если изменится использование данных ребёнка, игра должна снова спросить взрослого. Связь: <a href="mailto:hello@sayandgo.app">hello@sayandgo.app</a>.</p>
+<p>Если вы отправляете отзыв из родительского раздела, он уходит через вашу почту или мессенджер: ответы, выбранная цена, версия приложения, язык и число выигранных островов. Тогда мы видим и ваш адрес или имя аккаунта. Мы используем это только чтобы улучшать игру и отвечать вам и удаляем по просьбе. Набранный текст хранится на устройстве, пока вы не удалите данные.</p>
+<p>В той же анкете есть кнопка «Отправить»: ответы приходят нам через Google Forms вместе с версией приложения, языком и числом выигранных островов. Google, на чьих серверах работает форма, получает технические данные, например IP-адрес (<a href="https://policies.google.com/privacy?hl=ru" rel="noopener">политика Google</a>), и может обрабатывать их в другой стране. Имя и почту мы там не спрашиваем: укажите их, только если хотите получить ответ.</p>
+<p>В разделе для родителей есть и ссылка на нашу группу в Telegram <a href="https://t.me/sayandgo" target="_blank" rel="noopener noreferrer">t.me/sayandgo</a>. Вступать необязательно, и игра ничего туда не отправляет. Если вы вступите, Telegram обрабатывает ваши данные по своей политике, а другие участники могут видеть ваш профиль и сообщения. Пожалуйста, не публикуйте имена, фотографии и записи голоса детей.</p>
 </section>
 
 <section id="pt" lang="pt-BR">
 <h1>Say and Go: Política de Privacidade</h1>
-<p class="date">Data de vigência: 2 de dezembro de 2026. Versão 2.</p>
+<p class="date">Data de vigência: 4 de dezembro de 2026. Versão 3.</p>
 <p>Say and Go é um jogo controlado por voz para crianças pequenas aprenderem inglês, usado com o acompanhamento de um dos pais ou do responsável legal. Esta política é dirigida a esse adulto.</p>
 <h2>1. Em resumo</h2>
 <ul><li>Sem contas, publicidade, ferramentas de análise, cookies de rastreamento, compras no jogo ou venda de dados.</li><li>Não temos servidor próprio e não recebemos o progresso nem a voz da criança.</li><li>O reconhecimento de fala é feito pelo seu navegador, e o fornecedor dele pode processar o áudio on-line.</li></ul>
 <h2>2. O que fica armazenado no seu aparelho</h2>
-<ul><li>Nomes dos jogadores digitados por um responsável (sugerimos um apelido), escolha do herói, progresso, estrelas, adesivos, itens comprados com estrelas ganhas (sem dinheiro de verdade) e configurações.</li><li>Frases ditas pela criança, escolhas feitas nas conversas (por exemplo, “gosta do gato”) e itens para revisar depois.</li><li>Se o microfone está ligado ou desligado no jogo.</li><li>Um registro de voz para diagnóstico: até 1500 linhas recentes com horários, palavras reconhecidas e eventos do microfone e do narrador. O relatório copiado também inclui a descrição do navegador e do aparelho.</li><li>Uma cópia dos arquivos do jogo, para não precisar baixar tudo novamente.</li></ul>
-<p>Esses dados permanecem no navegador até você apagá-los. Eles só saem do aparelho se você tocar em “Copy log” ou “Share” e enviá-los a alguém.</p>
+<ul><li>Nomes dos jogadores digitados por um responsável (sugerimos um apelido), escolha do herói, progresso, estrelas, adesivos, itens comprados com estrelas ganhas ou conquistados no jogo (sem dinheiro de verdade), os dias em que se jogou (para a meta diária e a expedição diária) e configurações.</li><li>Frases ditas pela criança, escolhas feitas nas conversas (por exemplo, “gosta do gato”) e itens para revisar depois.</li><li>Se o microfone está ligado ou desligado no jogo.</li><li>Um registro de voz para diagnóstico: até 1500 linhas recentes com horários, palavras reconhecidas, eventos do microfone e do narrador e mensagens de erros técnicos. O relatório copiado também inclui a descrição do navegador e do aparelho e a lista de vozes do narrador.</li><li>Se o progresso salvo ficar ilegível, uma cópia de segurança dele, para que não se perca.</li><li>Uma cópia dos arquivos do jogo, para não precisar baixar tudo novamente.</li></ul>
+<p>Esses dados permanecem no navegador até você apagá-los. Eles só saem do aparelho se você tocar em “Copiar registro” ou “Compartilhar” e enviá-los a alguém.</p>
 <h2>3. Microfone e fala</h2>
-<p>O jogo por voz vem ligado. No primeiro início, o navegador pede permissão para usar o microfone, e o jogo só o usa enquanto espera uma resposta. O jogo em si não grava, não salva e não envia áudio. A fala é transformada em texto pelo serviço de reconhecimento do navegador ou do aparelho (por exemplo, o Google no Chrome ou a Apple no Safari). Quando o reconhecimento no próprio aparelho não está disponível, o áudio pode ser enviado a esse fornecedor, inclusive para outro país (transferência internacional), e é tratado conforme a política dele: <a href="https://policies.google.com/privacy?hl=pt-BR" rel="noopener">Google</a>, <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple</a>. Não controlamos por quanto tempo o fornecedor o mantém. O narrador usa uma voz do seu aparelho ou navegador.</p>
+<p>O jogo por voz vem ligado. No primeiro início, o navegador pede permissão para usar o microfone, e o jogo só o usa enquanto espera a criança falar. O jogo em si não grava, não salva e não envia áudio. A fala é transformada em texto pelo serviço de reconhecimento do navegador ou do aparelho (por exemplo, o Google no Chrome ou a Apple no Safari). Quando o reconhecimento no próprio aparelho não está disponível, o áudio pode ser enviado a esse fornecedor, inclusive para outro país (transferência internacional), e é tratado conforme a política dele: <a href="https://policies.google.com/privacy?hl=pt-BR" rel="noopener">Google</a>, <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple</a>. Não controlamos por quanto tempo o fornecedor o mantém. Se o navegador oferecer reconhecimento no próprio aparelho, ele poderá primeiro baixar um pacote de fala em inglês (cerca de 60 MB, uma vez); até ficar pronto, usa-se o reconhecimento on-line. O narrador usa uma voz do seu aparelho ou navegador.</p>
 <p>É possível jogar sem microfone, tocando nos cartões.</p>
 <h2>4. Hospedagem</h2>
 <p>O jogo é hospedado no GitHub Pages. Ao carregar os arquivos, o GitHub recebe dados técnicos, como o endereço IP. Veja a <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">Declaração de Privacidade do GitHub</a>.</p>
 <h2>5. Crianças, consentimento e bases legais</h2>
 <p>Um dos pais ou o responsável legal inicia o jogo para a criança, responde ao pedido de microfone do navegador e pode desligá-lo. Buscamos agir no melhor interesse da criança e coletar o mínimo de dados, seguindo os princípios da LGPD (Lei 13.709/2018, em especial o art. 14), do ECA Digital (Lei 15.211/2025), do GDPR, da regra COPPA dos EUA e da lei russa 152-FZ. Quando a base legal for o consentimento, ele pode ser retirado a qualquer momento.</p>
 <h2>6. Suas escolhas e direitos</h2>
-<ul><li>Desligar o microfone: For parents → Privacy → Microphone: Off, ou retirar a permissão nas configurações do site no navegador.</li><li>Apagar tudo o que o jogo armazena: For parents → Privacy → Delete all data, ou limpe os dados do site no navegador.</li><li>Ver o que está armazenado: área For parents (progresso e registro de voz).</li><li>Você pode nos procurar sobre acesso, correção ou exclusão de dados e apresentar reclamação à ANPD.</li></ul>
+<ul><li>Desligar o microfone: Para os pais → Privacidade → Microfone: Desligado, ou retirar a permissão nas configurações do site no navegador.</li><li>Apagar tudo o que o jogo armazena: Para os pais → Privacidade → Apagar todos os dados, ou limpe os dados do site no navegador.</li><li>Ver o que está armazenado: área Para os pais (progresso e registro de voz).</li><li>Você pode nos procurar sobre acesso, correção ou exclusão de dados e apresentar reclamação à ANPD.</li></ul>
 <h2>7. Segurança</h2>
 <p>O jogo é entregue por HTTPS. Quem conseguir desbloquear seu aparelho e abrir o navegador poderá ver os dados armazenados, portanto proteja o aparelho.</p>
 <h2>8. Alterações e contato</h2>
-<p>As alterações serão publicadas nesta página com nova data. Se mudar a forma como os dados da criança são usados, o jogo deverá perguntar novamente ao adulto. Contato: <a href="https://github.com/sayandgo/game/issues" rel="noopener">github.com/sayandgo/game/issues</a>. Essa página é pública: não publique nela dados de nenhuma criança.</p>
+<p>As alterações serão publicadas nesta página com nova data. Se mudar a forma como os dados da criança são usados, o jogo deverá perguntar novamente ao adulto. Contato: <a href="mailto:hello@sayandgo.app">hello@sayandgo.app</a>.</p>
+<p>Se você enviar uma opinião pela área dos pais, ela sai pelo seu próprio e-mail ou app de mensagens: suas respostas, o preço escolhido, a versão do app, o idioma e o número de ilhas vencidas. Nesse caso também vemos seu endereço ou nome de conta. Usamos isso só para melhorar o jogo e responder, e apagamos se você pedir. O texto digitado fica no aparelho até você apagar os dados.</p>
+<p>O mesmo questionário tem um botão “Enviar” que nos entrega as respostas pelo Google Forms, junto com a versão do app, o idioma e o número de ilhas vencidas. O Google, que opera o formulário, recebe dados técnicos como o endereço IP (<a href="https://policies.google.com/privacy?hl=pt-BR" rel="noopener">Política de Privacidade do Google</a>) e pode tratá-los em outro país. Ali não pedimos nome nem e-mail; escreva-os só se quiser resposta.</p>
+<p>A área dos pais também tem um link para o nosso grupo no Telegram <a href="https://t.me/sayandgo" target="_blank" rel="noopener noreferrer">t.me/sayandgo</a>. Entrar é opcional, e o jogo não envia nada para lá. Se você entrar, o Telegram trata seus dados segundo a política dele, e outros participantes podem ver seu perfil e suas mensagens. Por favor, não publique nomes, fotos nem gravações de voz de crianças.</p>
 </section>
+<section id="zh" lang="zh-CN">
+<h1>Say and Go：隐私政策</h1>
+<p class="date">生效日期：2026 年 12 月 4 日。第 3 版。</p>
+<p>Say and Go 是一款面向幼儿的语音操控英语学习游戏，需在父母或法定监护人陪同下使用。本政策写给这位成年人阅读。</p>
+<h2>1. 概要</h2>
+<ul><li>没有账号、广告、分析工具、追踪 Cookie 和游戏内购买，也不出售数据。</li><li>我们没有自己的服务器，不会收到孩子的进度或声音。</li><li>语音识别由您的浏览器提供，其服务商可能在线处理音频。</li></ul>
+<h2>2. 保存在您设备上的内容</h2>
+<ul><li>由家长输入的玩家名字（建议使用昵称）、角色选择、进度、星星、贴纸、用赢得的星星购买或在游戏中赢得的物品（不涉及真钱）、玩过的日期（用于每日目标和每日探险）以及设置。</li><li>孩子说过的句子、对话中的选择（例如“喜欢那只猫”）以及需要复习的内容。</li><li>游戏中麦克风是开启还是关闭。</li><li>用于诊断的语音日志：最近最多 1500 行，包含时间、识别出的单词、麦克风与朗读事件以及技术错误信息。复制出的报告还包含浏览器和设备说明以及可用朗读声音列表。</li><li>如果保存的进度无法读取，会保留一份备份，以免丢失。</li><li>游戏文件的副本，以便无需全部重新下载即可打开。</li></ul>
+<p>这些数据一直留在您的浏览器中，直到您删除。只有当您自己点“复制日志”或“分享”并发送给他人时，数据才会离开设备。</p>
+<h2>3. 麦克风与语音</h2>
+<p>语音玩法默认开启。首次启动时浏览器会请求使用麦克风的权限，游戏仅在等待孩子开口时使用它。游戏本身不录音、不保存、不上传音频。语音由浏览器或设备的识别服务转成文字（例如 Chrome 中的 Google 或 Safari 中的 Apple）。如果无法在设备本地识别，音频可能会发送给该服务商（可能位于其他国家，即跨境传输），并按其政策处理：<a href="https://policies.google.com/privacy?hl=zh-CN" rel="noopener">Google</a>、<a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple</a>。我们无法控制服务商保存多久。如果浏览器支持本地识别，可能会先下载英语语音包（约 60 MB，仅一次）；下载完成前使用在线识别。朗读使用您设备或浏览器中的声音。</p>
+<p>也可以不使用麦克风，点卡片来玩。</p>
+<h2>4. 托管</h2>
+<p>游戏托管在 GitHub Pages 上。加载文件时，GitHub 会收到 IP 地址等技术数据。参见 <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub 隐私声明</a>。</p>
+<h2>5. 儿童、同意与法律依据</h2>
+<p>由父母或法定监护人为孩子启动游戏、回应浏览器的麦克风请求，并可随时关闭麦克风。我们力求以儿童利益最大化为原则，并尽量少处理数据，遵循《中华人民共和国个人信息保护法》《儿童个人信息网络保护规定》、GDPR、美国 COPPA、巴西 LGPD 与 ECA Digital（第 15.211/2025 号法律）以及俄罗斯第 152-FZ 号联邦法律中的原则。若以同意为法律依据，您可以随时撤回。</p>
+<h2>6. 您的选择与权利</h2>
+<ul><li>关闭麦克风：家长专区 → 隐私 → 麦克风：关，或在浏览器的网站设置中撤销权限。</li><li>删除游戏保存的全部内容：家长专区 → 隐私 → 删除全部数据，或在浏览器中清除网站数据。</li><li>查看已保存的内容：家长专区（进度和语音日志）。</li><li>您可以就查阅、更正或删除数据向我们提问，也可以向个人信息保护主管部门投诉。</li></ul>
+<h2>7. 安全</h2>
+<p>游戏通过 HTTPS 传输。能解锁您设备并打开浏览器的人可以看到保存的数据，请保护好设备。</p>
+<h2>8. 变更与联系方式</h2>
+<p>变更会以新日期发布在本页面。如果儿童数据的使用方式发生变化，游戏应再次征求成年人同意。联系邮箱：<a href="mailto:hello@sayandgo.app">hello@sayandgo.app</a>。</p>
+<p>如果您从家长专区发送反馈，它会通过您自己的邮件或聊天应用发出：您的回答、所选价格、应用版本、语言和赢下的岛屿数量。这时我们也会看到您的邮箱或账号名称。这些信息仅用于改进游戏和回复您，应您要求即删除。您输入的内容保存在设备上，直到您删除数据。</p>
+<p>同一份问卷中的“发送”按钮会通过 Google Forms 把回答发给我们，并附上应用版本、语言和赢下的岛屿数量。运营该表单的 Google 会收到 IP 地址等技术数据（<a href="https://policies.google.com/privacy?hl=zh-CN" rel="noopener">Google 隐私政策</a>），并可能在其他国家处理。表单不要求姓名或邮箱；只有希望收到回复时才需填写。</p>
+<p>家长区还提供我们的 Telegram 群组链接 <a href="https://t.me/sayandgo" target="_blank" rel="noopener noreferrer">t.me/sayandgo</a>。是否加入完全自愿，游戏不会向群组发送任何内容。如果您加入，Telegram 会按照其自身政策处理您的数据，其他成员可能看到您的个人资料和消息。请不要发布孩子的姓名、照片或语音录音。</p>
+</section>
+
 </main>
 <script>
-(function(){var s=[].slice.call(document.querySelectorAll('section')),a=[].slice.call(document.querySelectorAll('nav a[data-l]'));
-function show(){var l=location.hash.slice(1);if(!/^(en|ru|pt)$/.test(l)){l=(navigator.language||'en').slice(0,2);if(!/^(en|ru|pt)$/.test(l))l='en';}
-s.forEach(function(e){e.hidden=e.id!==l;});a.forEach(function(e){e.setAttribute('aria-current',String(e.dataset.l===l));});document.documentElement.lang=l==='pt'?'pt-BR':l;scrollTo(0,0);}
-addEventListener('hashchange',show);show();})();
+(function(){var s=[].slice.call(document.querySelectorAll('section')),g=document.getElementById('lg'),re=/^(en|es|ru|pt|zh)$/;
+var back={en:'← Game',es:'← Juego',pt:'← Jogo',ru:'← Игра',zh:'← 游戏'},tag={en:'en',es:'es-AR',pt:'pt-BR',ru:'ru',zh:'zh-CN'};
+function show(){var l=location.hash.slice(1);if(!re.test(l)){l=(navigator.language||'en').slice(0,2);if(!re.test(l))l='en';}
+s.forEach(function(e){e.hidden=e.id!==l;});g.value=l;document.getElementById('back').textContent=back[l];document.documentElement.lang=tag[l];scrollTo(0,0);}
+g.addEventListener('change',function(){location.hash=g.value;});addEventListener('hashchange',show);show();})();
 </script>
 </body></html>
