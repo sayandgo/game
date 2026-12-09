@@ -1,0 +1,5 @@
+# Say&Go: everything public may be crawled, including AI search and assistants
+User-agent: *
+Allow: /
+
+Sitemap: https://sayandgo.app/sitemap.xml

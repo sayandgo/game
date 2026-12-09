@@ -1,0 +1,34 @@
+# Say&Go
+
+> Say&Go is a voice-driven English adventure game for young children (about 4–7) that runs in the web browser at https://sayandgo.app/. The hero only moves when the child says the English word, phrase or sentence out loud. No accounts, no ads; progress stays on the device.
+
+## Pages
+- [About Say&Go (English)](https://sayandgo.app/about/): what the game is, how a child plays, teaching method, privacy, partners, FAQ
+- [Sobre o Say&Go (Português, Brasil)](https://sayandgo.app/about/pt-br/)
+- [Sobre Say&Go (Español, Argentina)](https://sayandgo.app/about/es-ar/)
+- [Play the game](https://sayandgo.app/)
+- [Privacy policy](https://sayandgo.app/privacy.html)
+
+## Facts
+- Teaching steps: single words → two-word phrases → whole sentences; adaptive level (Auto); spaced review; hints fade to picture only; slow model and syllables instead of "wrong".
+- Content: 40 islands of everyday English, Christmas islands, 4 castles with big bosses, Buddy the puppy, My Island (feed animals, build homes by voice), secret world of letters, magic wand; one or two players. A night City for ages 7+ is in preview.
+- Parents' section in English, Español (Argentina), Português (Brasil), Русский, 简体中文.
+- Privacy: no accounts, no ads, no cookies; the game never records or stores audio. In a recent Chrome it installs the browser's English speech pack (about 60 MB, once) and recognises speech on the device, sending nothing online; elsewhere the browser's standard speech service is used.
+- Works offline after the first visit (speech recognition may need a connection); installs via Add to Home screen.
+- Contact: hello@sayandgo.app · Telegram: https://t.me/sayandgo
+
+## FAQ
+- **What is Say&Go?** Say&Go is an English adventure game for young children that runs in the browser. The hero moves forward only when the child says the English word, phrase or sentence out loud.
+- **What age is it for?** It is made for children who are starting English, roughly ages 4 to 7. A night City for children 7+ is in preview and opens later.
+- **Does my child need to read?** No. Every word comes with a picture and the narrator’s voice. Reading comes later, in the Book of my words, with phrases the child already says.
+- **How does Say&Go teach English?** Each topic goes from single words to two-word phrases to whole sentences. The game steps up after a confident run and back after a hard one. Hard words return with spaced repetition, hints fade to the picture only, and when a word won’t come the narrator says it slowly and in syllables instead of marking it wrong.
+- **What if my child is shy or stays silent?** Nothing is ever marked wrong. The narrator repeats the word slowly, then in small pieces, then praises the try and moves on. For the very first days there is an “Any sound” setting where every sound counts.
+- **How long should my child play?** Short and often works best, about 10 minutes a day. After 12 minutes of play the game suggests a stretch, and the pause button is always on screen.
+- **Is my child’s voice recorded?** No. The game never records, stores or uploads audio, and the microphone is on only while the game waits for an answer. When the browser supports on-device recognition (a recent Chrome), the game downloads the English speech pack once (about 60 MB) and from then on speech is recognised on the device itself, so nothing is sent online. In other browsers, or until the pack is ready, speech is turned into text by the browser’s standard speech service (for example Google in Chrome or Apple in Safari).
+- **What will I see as a parent?** Phrases spoken today and a daily goal, words said aloud, the share right the first time, words said without hints, words to practise together, words said with confidence, phrases to use at home, and a picture card to share with family.
+- **Do I need an account? Are there ads?** No account and no ads. Progress is saved on your device, in the browser.
+- **Does it work offline?** Yes, after the first visit the game opens without internet. Speech recognition may still need a connection, depending on the browser.
+- **Which devices does it work on?** A phone, tablet or computer with a microphone and a browser with speech recognition. Chrome on Android is recommended. You can install it with “Add to Home screen”.
+- **How much does it cost?** Right now you can play Say&Go free at sayandgo.app.
+- **Can two children play?** Yes. Choose two players and they take turns, one level each.
+- **In which languages is the parents’ section?** English, Español (Argentina), Português (Brasil), Русский and 简体中文. The child plays in English.
