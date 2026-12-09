@@ -10,12 +10,16 @@ The hero runs, and the child's voice moves the adventure on: first single words,
 
 ## What is inside
 
-- **30 islands** of everyday English: brushing teeth, animals, colours, family, food, school, town and more.
-- **Three castles** that come alive and talk, with stars and crowns to win.
-- **Rides and stretches** started by voice: swim, jump, fly, ride a dragon.
-- **Buddy the puppy**, who talks, does tricks and joins after the first islands.
-- **Dressing room, stickers, My Island**, where friends ask for food and games.
-- **Magic wand** and a daily **rainbow expedition** after the last castle.
+- **40 islands** of everyday English: brushing teeth, animals, colours, family, food, school, the shop, the café, getting lost and more, plus Christmas islands in season.
+- **Four castles**, each guarded by a big boss: a stone dragon, a storm dragon, a kraken and a night dragon. They are won with the words of the islands, and then they become friends.
+- **Island bosses** that need three words remembered without a hint; a word the child does not know is shown and comes back later.
+- **Rides and stretches** started by voice: swim, jump, fly, slide, ride a dragon.
+- **Buddy the puppy**, who talks, does tricks and goes to places with the child: his room, the kitchen, the bath, the doctor, the park and the shop.
+- **My Island**: friends ask for food once a day and play games; the child builds them homes and places by voice — a kennel, a pond for a duck, mud for a pig, a racetrack, trees.
+- **A secret world** of letters and words, a puzzle and Buddy's magic shop.
+- **The book of my words**, the dressing room and stickers.
+- **Magic wand** and a rainbow expedition after the last castle.
+- **The City**, a night city for older children, can be looked at already; its places open later.
 - **For one or two players**, taking turns.
 
 ## For parents
