@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://sayandgo.app/about/</loc>
     <lastmod>2026-12-10</lastmod>
@@ -29,5 +29,59 @@
   </url>
   <url>
     <loc>https://sayandgo.app/privacy.html</loc>
+  </url>
+  <url>
+    <loc>https://sayandgo.app/about/articles/</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://sayandgo.app/about/articles/teach-english-to-a-4-year-old/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <image:image><image:loc>https://sayandgo.app/about/articles/img/teach-english-to-a-4-year-old.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://sayandgo.app/about/articles/why-kids-should-say-english-out-loud/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <image:image><image:loc>https://sayandgo.app/about/articles/img/why-kids-should-say-english-out-loud.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://sayandgo.app/about/articles/choosing-an-english-app-for-preschoolers/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <image:image><image:loc>https://sayandgo.app/about/articles/img/choosing-an-english-app-for-preschoolers.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://sayandgo.app/about/articles/spaced-repetition-for-kids/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <image:image><image:loc>https://sayandgo.app/about/articles/img/spaced-repetition-for-kids.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://sayandgo.app/about/articles/shy-child-wont-speak-english/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <image:image><image:loc>https://sayandgo.app/about/articles/img/shy-child-wont-speak-english.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://sayandgo.app/about/articles/english-at-home-when-parents-dont-speak-english/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <image:image><image:loc>https://sayandgo.app/about/articles/img/english-at-home-when-parents-dont-speak-english.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://sayandgo.app/about/articles/offline-english-game-for-kids/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <image:image><image:loc>https://sayandgo.app/about/articles/img/offline-english-game-for-kids.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://sayandgo.app/about/articles/privacy-checklist-for-kids-learning-apps/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <image:image><image:loc>https://sayandgo.app/about/articles/img/privacy-checklist-for-kids-learning-apps.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://sayandgo.app/about/articles/from-words-to-sentences/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <image:image><image:loc>https://sayandgo.app/about/articles/img/from-words-to-sentences.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://sayandgo.app/about/articles/ten-minutes-a-day-english-routine-for-kids/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <image:image><image:loc>https://sayandgo.app/about/articles/img/ten-minutes-a-day-english-routine-for-kids.jpg</image:loc></image:image>
   </url>
 </urlset>

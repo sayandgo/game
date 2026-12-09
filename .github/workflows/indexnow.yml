@@ -1,0 +1,44 @@
+# Tells IndexNow search engines (Bing, Yandex, Seznam, Naver...) which pages changed, after GitHub Pages has published them.
+# Source: SayandGo/landing/deploy/indexnow.yml (copied here by landing/deploy/deploy.sh).
+name: indexnow
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Collect changed pages
+        id: urls
+        run: |
+          KEY=$(ls *.txt | grep -E '^[0-9a-f]{32}\.txt$' | head -1 | sed 's/\.txt$//')
+          echo "key=$KEY" >> "$GITHUB_OUTPUT"
+          BEFORE="${{ github.event.before }}"
+          if [ -z "$BEFORE" ] || [ "$BEFORE" = "0000000000000000000000000000000000000000" ] || ! git cat-file -e "$BEFORE" 2>/dev/null; then
+            FILES=$(git ls-files)
+          else
+            FILES=$(git diff --name-only "$BEFORE" "${{ github.sha }}")
+          fi
+          URLS=$(echo "$FILES" | grep -E '(^|/)index\.html$|^privacy\.html$|^about/articles/feed\.xml$' | grep -v '^\.github' | sed -E 's#(^|/)index\.html$#\1#; s#^#https://sayandgo.app/#' | sort -u)
+          if echo "$FILES" | grep -q '^sitemap\.xml$'; then URLS=$(printf '%s\nhttps://sayandgo.app/sitemap.xml' "$URLS"); fi
+          URLS=$(echo "$URLS" | grep -v '^$' | head -9000)
+          echo "$URLS"
+          echo "$URLS" > urls.txt
+      - name: Wait for GitHub Pages
+        run: sleep 150
+      - name: Send to IndexNow
+        run: |
+          [ -s urls.txt ] || { echo "nothing changed"; exit 0; }
+          KEY="${{ steps.urls.outputs.key }}"
+          [ -n "$KEY" ] || { echo "no key file"; exit 0; }
+          LIST=$(jq -R . urls.txt | jq -s -c .)
+          BODY=$(jq -n -c --arg key "$KEY" --argjson list "$LIST" '{host:"sayandgo.app",key:$key,keyLocation:("https://sayandgo.app/"+$key+".txt"),urlList:$list}')
+          echo "$BODY"
+          CODE=$(curl -s -o resp.txt -w '%{http_code}' -X POST 'https://api.indexnow.org/indexnow' -H 'Content-Type: application/json; charset=utf-8' --data "$BODY")
+          echo "IndexNow answered $CODE"; cat resp.txt || true
+          case "$CODE" in 200|202) exit 0;; *) exit 1;; esac
