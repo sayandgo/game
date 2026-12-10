@@ -48,6 +48,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://sayandgo.app/about/articles/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sayandgo.app/about/pt-br/artigos/"/>
     <xhtml:link rel="alternate" hreflang="es-AR" href="https://sayandgo.app/about/es-ar/articulos/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://sayandgo.app/about/id/artikel/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sayandgo.app/about/articles/"/>
   </url>
   <url>
@@ -56,6 +57,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://sayandgo.app/about/articles/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sayandgo.app/about/pt-br/artigos/"/>
     <xhtml:link rel="alternate" hreflang="es-AR" href="https://sayandgo.app/about/es-ar/articulos/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://sayandgo.app/about/id/artikel/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sayandgo.app/about/articles/"/>
   </url>
   <url>
@@ -64,6 +66,16 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://sayandgo.app/about/articles/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sayandgo.app/about/pt-br/artigos/"/>
     <xhtml:link rel="alternate" hreflang="es-AR" href="https://sayandgo.app/about/es-ar/articulos/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://sayandgo.app/about/id/artikel/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sayandgo.app/about/articles/"/>
+  </url>
+  <url>
+    <loc>https://sayandgo.app/about/id/artikel/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sayandgo.app/about/articles/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sayandgo.app/about/pt-br/artigos/"/>
+    <xhtml:link rel="alternate" hreflang="es-AR" href="https://sayandgo.app/about/es-ar/articulos/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://sayandgo.app/about/id/artikel/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sayandgo.app/about/articles/"/>
   </url>
   <url>
@@ -72,6 +84,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://sayandgo.app/about/articles/teach-english-to-a-4-year-old/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sayandgo.app/about/pt-br/artigos/como-ensinar-ingles-para-crianca-de-4-anos/"/>
     <xhtml:link rel="alternate" hreflang="es-AR" href="https://sayandgo.app/about/es-ar/articulos/como-ensenar-ingles-a-un-nino-de-4-anos/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://sayandgo.app/about/id/artikel/cara-mengajar-bahasa-inggris-anak-4-tahun/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sayandgo.app/about/articles/teach-english-to-a-4-year-old/"/>
     <image:image><image:loc>https://sayandgo.app/about/articles/img/teach-english-to-a-4-year-old.jpg</image:loc></image:image>
   </url>
@@ -81,6 +94,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://sayandgo.app/about/articles/why-kids-should-say-english-out-loud/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sayandgo.app/about/pt-br/artigos/por-que-a-crianca-deve-falar-ingles-em-voz-alta/"/>
     <xhtml:link rel="alternate" hreflang="es-AR" href="https://sayandgo.app/about/es-ar/articulos/por-que-los-chicos-deben-decir-el-ingles-en-voz-alta/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://sayandgo.app/about/id/artikel/kenapa-anak-harus-mengucapkan-bahasa-inggris/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sayandgo.app/about/articles/why-kids-should-say-english-out-loud/"/>
     <image:image><image:loc>https://sayandgo.app/about/articles/img/why-kids-should-say-english-out-loud.jpg</image:loc></image:image>
   </url>
@@ -90,6 +104,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://sayandgo.app/about/articles/choosing-an-english-app-for-preschoolers/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sayandgo.app/about/pt-br/artigos/como-escolher-aplicativo-de-ingles-para-criancas/"/>
     <xhtml:link rel="alternate" hreflang="es-AR" href="https://sayandgo.app/about/es-ar/articulos/como-elegir-una-app-de-ingles-para-chicos/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://sayandgo.app/about/id/artikel/cara-memilih-aplikasi-bahasa-inggris-anak/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sayandgo.app/about/articles/choosing-an-english-app-for-preschoolers/"/>
     <image:image><image:loc>https://sayandgo.app/about/articles/img/choosing-an-english-app-for-preschoolers.jpg</image:loc></image:image>
   </url>
@@ -99,6 +114,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://sayandgo.app/about/articles/spaced-repetition-for-kids/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sayandgo.app/about/pt-br/artigos/repeticao-espacada-para-criancas/"/>
     <xhtml:link rel="alternate" hreflang="es-AR" href="https://sayandgo.app/about/es-ar/articulos/repeticion-espaciada-para-chicos/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://sayandgo.app/about/id/artikel/pengulangan-berjarak-untuk-anak/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sayandgo.app/about/articles/spaced-repetition-for-kids/"/>
     <image:image><image:loc>https://sayandgo.app/about/articles/img/spaced-repetition-for-kids.jpg</image:loc></image:image>
   </url>
@@ -108,6 +124,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://sayandgo.app/about/articles/shy-child-wont-speak-english/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sayandgo.app/about/pt-br/artigos/crianca-timida-nao-quer-falar-ingles/"/>
     <xhtml:link rel="alternate" hreflang="es-AR" href="https://sayandgo.app/about/es-ar/articulos/mi-hijo-es-timido-y-no-quiere-hablar-ingles/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://sayandgo.app/about/id/artikel/anak-pemalu-tidak-mau-bicara-bahasa-inggris/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sayandgo.app/about/articles/shy-child-wont-speak-english/"/>
     <image:image><image:loc>https://sayandgo.app/about/articles/img/shy-child-wont-speak-english.jpg</image:loc></image:image>
   </url>
@@ -117,6 +134,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://sayandgo.app/about/articles/english-at-home-when-parents-dont-speak-english/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sayandgo.app/about/pt-br/artigos/ingles-em-casa-quando-os-pais-nao-falam-ingles/"/>
     <xhtml:link rel="alternate" hreflang="es-AR" href="https://sayandgo.app/about/es-ar/articulos/ingles-en-casa-cuando-los-padres-no-hablan-ingles/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://sayandgo.app/about/id/artikel/bahasa-inggris-di-rumah-saat-orang-tua-tidak-fasih/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sayandgo.app/about/articles/english-at-home-when-parents-dont-speak-english/"/>
     <image:image><image:loc>https://sayandgo.app/about/articles/img/english-at-home-when-parents-dont-speak-english.jpg</image:loc></image:image>
   </url>
@@ -126,6 +144,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://sayandgo.app/about/articles/offline-english-game-for-kids/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sayandgo.app/about/pt-br/artigos/jogo-de-ingles-para-criancas-sem-internet/"/>
     <xhtml:link rel="alternate" hreflang="es-AR" href="https://sayandgo.app/about/es-ar/articulos/juego-de-ingles-para-chicos-sin-internet/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://sayandgo.app/about/id/artikel/game-bahasa-inggris-anak-tanpa-internet/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sayandgo.app/about/articles/offline-english-game-for-kids/"/>
     <image:image><image:loc>https://sayandgo.app/about/articles/img/offline-english-game-for-kids.jpg</image:loc></image:image>
   </url>
@@ -135,6 +154,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://sayandgo.app/about/articles/privacy-checklist-for-kids-learning-apps/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sayandgo.app/about/pt-br/artigos/privacidade-em-apps-infantis-checklist/"/>
     <xhtml:link rel="alternate" hreflang="es-AR" href="https://sayandgo.app/about/es-ar/articulos/privacidad-en-apps-para-chicos-checklist/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://sayandgo.app/about/id/artikel/privasi-aplikasi-anak-checklist/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sayandgo.app/about/articles/privacy-checklist-for-kids-learning-apps/"/>
     <image:image><image:loc>https://sayandgo.app/about/articles/img/privacy-checklist-for-kids-learning-apps.jpg</image:loc></image:image>
   </url>
@@ -144,6 +164,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://sayandgo.app/about/articles/from-words-to-sentences/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sayandgo.app/about/pt-br/artigos/das-palavras-as-frases/"/>
     <xhtml:link rel="alternate" hreflang="es-AR" href="https://sayandgo.app/about/es-ar/articulos/de-las-palabras-a-las-oraciones/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://sayandgo.app/about/id/artikel/dari-kata-ke-kalimat/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sayandgo.app/about/articles/from-words-to-sentences/"/>
     <image:image><image:loc>https://sayandgo.app/about/articles/img/from-words-to-sentences.jpg</image:loc></image:image>
   </url>
@@ -153,6 +174,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://sayandgo.app/about/articles/ten-minutes-a-day-english-routine-for-kids/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sayandgo.app/about/pt-br/artigos/rotina-de-ingles-de-10-minutos-por-dia/"/>
     <xhtml:link rel="alternate" hreflang="es-AR" href="https://sayandgo.app/about/es-ar/articulos/rutina-de-ingles-de-10-minutos-por-dia/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://sayandgo.app/about/id/artikel/rutinitas-bahasa-inggris-10-menit-sehari/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sayandgo.app/about/articles/ten-minutes-a-day-english-routine-for-kids/"/>
     <image:image><image:loc>https://sayandgo.app/about/articles/img/ten-minutes-a-day-english-routine-for-kids.jpg</image:loc></image:image>
   </url>
@@ -162,6 +184,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://sayandgo.app/about/articles/teach-english-to-a-4-year-old/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sayandgo.app/about/pt-br/artigos/como-ensinar-ingles-para-crianca-de-4-anos/"/>
     <xhtml:link rel="alternate" hreflang="es-AR" href="https://sayandgo.app/about/es-ar/articulos/como-ensenar-ingles-a-un-nino-de-4-anos/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://sayandgo.app/about/id/artikel/cara-mengajar-bahasa-inggris-anak-4-tahun/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sayandgo.app/about/articles/teach-english-to-a-4-year-old/"/>
     <image:image><image:loc>https://sayandgo.app/about/pt-br/artigos/img/como-ensinar-ingles-para-crianca-de-4-anos.jpg</image:loc></image:image>
   </url>
@@ -171,6 +194,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://sayandgo.app/about/articles/why-kids-should-say-english-out-loud/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sayandgo.app/about/pt-br/artigos/por-que-a-crianca-deve-falar-ingles-em-voz-alta/"/>
     <xhtml:link rel="alternate" hreflang="es-AR" href="https://sayandgo.app/about/es-ar/articulos/por-que-los-chicos-deben-decir-el-ingles-en-voz-alta/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://sayandgo.app/about/id/artikel/kenapa-anak-harus-mengucapkan-bahasa-inggris/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sayandgo.app/about/articles/why-kids-should-say-english-out-loud/"/>
     <image:image><image:loc>https://sayandgo.app/about/pt-br/artigos/img/por-que-a-crianca-deve-falar-ingles-em-voz-alta.jpg</image:loc></image:image>
   </url>
@@ -180,6 +204,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://sayandgo.app/about/articles/choosing-an-english-app-for-preschoolers/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sayandgo.app/about/pt-br/artigos/como-escolher-aplicativo-de-ingles-para-criancas/"/>
     <xhtml:link rel="alternate" hreflang="es-AR" href="https://sayandgo.app/about/es-ar/articulos/como-elegir-una-app-de-ingles-para-chicos/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://sayandgo.app/about/id/artikel/cara-memilih-aplikasi-bahasa-inggris-anak/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sayandgo.app/about/articles/choosing-an-english-app-for-preschoolers/"/>
     <image:image><image:loc>https://sayandgo.app/about/pt-br/artigos/img/como-escolher-aplicativo-de-ingles-para-criancas.jpg</image:loc></image:image>
   </url>
@@ -189,6 +214,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://sayandgo.app/about/articles/spaced-repetition-for-kids/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sayandgo.app/about/pt-br/artigos/repeticao-espacada-para-criancas/"/>
     <xhtml:link rel="alternate" hreflang="es-AR" href="https://sayandgo.app/about/es-ar/articulos/repeticion-espaciada-para-chicos/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://sayandgo.app/about/id/artikel/pengulangan-berjarak-untuk-anak/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sayandgo.app/about/articles/spaced-repetition-for-kids/"/>
     <image:image><image:loc>https://sayandgo.app/about/pt-br/artigos/img/repeticao-espacada-para-criancas.jpg</image:loc></image:image>
   </url>
@@ -198,6 +224,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://sayandgo.app/about/articles/shy-child-wont-speak-english/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sayandgo.app/about/pt-br/artigos/crianca-timida-nao-quer-falar-ingles/"/>
     <xhtml:link rel="alternate" hreflang="es-AR" href="https://sayandgo.app/about/es-ar/articulos/mi-hijo-es-timido-y-no-quiere-hablar-ingles/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://sayandgo.app/about/id/artikel/anak-pemalu-tidak-mau-bicara-bahasa-inggris/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sayandgo.app/about/articles/shy-child-wont-speak-english/"/>
     <image:image><image:loc>https://sayandgo.app/about/pt-br/artigos/img/crianca-timida-nao-quer-falar-ingles.jpg</image:loc></image:image>
   </url>
@@ -207,6 +234,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://sayandgo.app/about/articles/english-at-home-when-parents-dont-speak-english/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sayandgo.app/about/pt-br/artigos/ingles-em-casa-quando-os-pais-nao-falam-ingles/"/>
     <xhtml:link rel="alternate" hreflang="es-AR" href="https://sayandgo.app/about/es-ar/articulos/ingles-en-casa-cuando-los-padres-no-hablan-ingles/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://sayandgo.app/about/id/artikel/bahasa-inggris-di-rumah-saat-orang-tua-tidak-fasih/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sayandgo.app/about/articles/english-at-home-when-parents-dont-speak-english/"/>
     <image:image><image:loc>https://sayandgo.app/about/pt-br/artigos/img/ingles-em-casa-quando-os-pais-nao-falam-ingles.jpg</image:loc></image:image>
   </url>
@@ -216,6 +244,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://sayandgo.app/about/articles/offline-english-game-for-kids/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sayandgo.app/about/pt-br/artigos/jogo-de-ingles-para-criancas-sem-internet/"/>
     <xhtml:link rel="alternate" hreflang="es-AR" href="https://sayandgo.app/about/es-ar/articulos/juego-de-ingles-para-chicos-sin-internet/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://sayandgo.app/about/id/artikel/game-bahasa-inggris-anak-tanpa-internet/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sayandgo.app/about/articles/offline-english-game-for-kids/"/>
     <image:image><image:loc>https://sayandgo.app/about/pt-br/artigos/img/jogo-de-ingles-para-criancas-sem-internet.jpg</image:loc></image:image>
   </url>
@@ -225,6 +254,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://sayandgo.app/about/articles/privacy-checklist-for-kids-learning-apps/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sayandgo.app/about/pt-br/artigos/privacidade-em-apps-infantis-checklist/"/>
     <xhtml:link rel="alternate" hreflang="es-AR" href="https://sayandgo.app/about/es-ar/articulos/privacidad-en-apps-para-chicos-checklist/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://sayandgo.app/about/id/artikel/privasi-aplikasi-anak-checklist/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sayandgo.app/about/articles/privacy-checklist-for-kids-learning-apps/"/>
     <image:image><image:loc>https://sayandgo.app/about/pt-br/artigos/img/privacidade-em-apps-infantis-checklist.jpg</image:loc></image:image>
   </url>
@@ -234,6 +264,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://sayandgo.app/about/articles/from-words-to-sentences/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sayandgo.app/about/pt-br/artigos/das-palavras-as-frases/"/>
     <xhtml:link rel="alternate" hreflang="es-AR" href="https://sayandgo.app/about/es-ar/articulos/de-las-palabras-a-las-oraciones/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://sayandgo.app/about/id/artikel/dari-kata-ke-kalimat/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sayandgo.app/about/articles/from-words-to-sentences/"/>
     <image:image><image:loc>https://sayandgo.app/about/pt-br/artigos/img/das-palavras-as-frases.jpg</image:loc></image:image>
   </url>
@@ -243,6 +274,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://sayandgo.app/about/articles/ten-minutes-a-day-english-routine-for-kids/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sayandgo.app/about/pt-br/artigos/rotina-de-ingles-de-10-minutos-por-dia/"/>
     <xhtml:link rel="alternate" hreflang="es-AR" href="https://sayandgo.app/about/es-ar/articulos/rutina-de-ingles-de-10-minutos-por-dia/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://sayandgo.app/about/id/artikel/rutinitas-bahasa-inggris-10-menit-sehari/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sayandgo.app/about/articles/ten-minutes-a-day-english-routine-for-kids/"/>
     <image:image><image:loc>https://sayandgo.app/about/pt-br/artigos/img/rotina-de-ingles-de-10-minutos-por-dia.jpg</image:loc></image:image>
   </url>
@@ -252,6 +284,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://sayandgo.app/about/articles/teach-english-to-a-4-year-old/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sayandgo.app/about/pt-br/artigos/como-ensinar-ingles-para-crianca-de-4-anos/"/>
     <xhtml:link rel="alternate" hreflang="es-AR" href="https://sayandgo.app/about/es-ar/articulos/como-ensenar-ingles-a-un-nino-de-4-anos/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://sayandgo.app/about/id/artikel/cara-mengajar-bahasa-inggris-anak-4-tahun/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sayandgo.app/about/articles/teach-english-to-a-4-year-old/"/>
     <image:image><image:loc>https://sayandgo.app/about/es-ar/articulos/img/como-ensenar-ingles-a-un-nino-de-4-anos.jpg</image:loc></image:image>
   </url>
@@ -261,6 +294,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://sayandgo.app/about/articles/why-kids-should-say-english-out-loud/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sayandgo.app/about/pt-br/artigos/por-que-a-crianca-deve-falar-ingles-em-voz-alta/"/>
     <xhtml:link rel="alternate" hreflang="es-AR" href="https://sayandgo.app/about/es-ar/articulos/por-que-los-chicos-deben-decir-el-ingles-en-voz-alta/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://sayandgo.app/about/id/artikel/kenapa-anak-harus-mengucapkan-bahasa-inggris/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sayandgo.app/about/articles/why-kids-should-say-english-out-loud/"/>
     <image:image><image:loc>https://sayandgo.app/about/es-ar/articulos/img/por-que-los-chicos-deben-decir-el-ingles-en-voz-alta.jpg</image:loc></image:image>
   </url>
@@ -270,6 +304,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://sayandgo.app/about/articles/choosing-an-english-app-for-preschoolers/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sayandgo.app/about/pt-br/artigos/como-escolher-aplicativo-de-ingles-para-criancas/"/>
     <xhtml:link rel="alternate" hreflang="es-AR" href="https://sayandgo.app/about/es-ar/articulos/como-elegir-una-app-de-ingles-para-chicos/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://sayandgo.app/about/id/artikel/cara-memilih-aplikasi-bahasa-inggris-anak/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sayandgo.app/about/articles/choosing-an-english-app-for-preschoolers/"/>
     <image:image><image:loc>https://sayandgo.app/about/es-ar/articulos/img/como-elegir-una-app-de-ingles-para-chicos.jpg</image:loc></image:image>
   </url>
@@ -279,6 +314,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://sayandgo.app/about/articles/spaced-repetition-for-kids/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sayandgo.app/about/pt-br/artigos/repeticao-espacada-para-criancas/"/>
     <xhtml:link rel="alternate" hreflang="es-AR" href="https://sayandgo.app/about/es-ar/articulos/repeticion-espaciada-para-chicos/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://sayandgo.app/about/id/artikel/pengulangan-berjarak-untuk-anak/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sayandgo.app/about/articles/spaced-repetition-for-kids/"/>
     <image:image><image:loc>https://sayandgo.app/about/es-ar/articulos/img/repeticion-espaciada-para-chicos.jpg</image:loc></image:image>
   </url>
@@ -288,6 +324,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://sayandgo.app/about/articles/shy-child-wont-speak-english/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sayandgo.app/about/pt-br/artigos/crianca-timida-nao-quer-falar-ingles/"/>
     <xhtml:link rel="alternate" hreflang="es-AR" href="https://sayandgo.app/about/es-ar/articulos/mi-hijo-es-timido-y-no-quiere-hablar-ingles/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://sayandgo.app/about/id/artikel/anak-pemalu-tidak-mau-bicara-bahasa-inggris/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sayandgo.app/about/articles/shy-child-wont-speak-english/"/>
     <image:image><image:loc>https://sayandgo.app/about/es-ar/articulos/img/mi-hijo-es-timido-y-no-quiere-hablar-ingles.jpg</image:loc></image:image>
   </url>
@@ -297,6 +334,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://sayandgo.app/about/articles/english-at-home-when-parents-dont-speak-english/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sayandgo.app/about/pt-br/artigos/ingles-em-casa-quando-os-pais-nao-falam-ingles/"/>
     <xhtml:link rel="alternate" hreflang="es-AR" href="https://sayandgo.app/about/es-ar/articulos/ingles-en-casa-cuando-los-padres-no-hablan-ingles/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://sayandgo.app/about/id/artikel/bahasa-inggris-di-rumah-saat-orang-tua-tidak-fasih/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sayandgo.app/about/articles/english-at-home-when-parents-dont-speak-english/"/>
     <image:image><image:loc>https://sayandgo.app/about/es-ar/articulos/img/ingles-en-casa-cuando-los-padres-no-hablan-ingles.jpg</image:loc></image:image>
   </url>
@@ -306,6 +344,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://sayandgo.app/about/articles/offline-english-game-for-kids/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sayandgo.app/about/pt-br/artigos/jogo-de-ingles-para-criancas-sem-internet/"/>
     <xhtml:link rel="alternate" hreflang="es-AR" href="https://sayandgo.app/about/es-ar/articulos/juego-de-ingles-para-chicos-sin-internet/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://sayandgo.app/about/id/artikel/game-bahasa-inggris-anak-tanpa-internet/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sayandgo.app/about/articles/offline-english-game-for-kids/"/>
     <image:image><image:loc>https://sayandgo.app/about/es-ar/articulos/img/juego-de-ingles-para-chicos-sin-internet.jpg</image:loc></image:image>
   </url>
@@ -315,6 +354,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://sayandgo.app/about/articles/privacy-checklist-for-kids-learning-apps/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sayandgo.app/about/pt-br/artigos/privacidade-em-apps-infantis-checklist/"/>
     <xhtml:link rel="alternate" hreflang="es-AR" href="https://sayandgo.app/about/es-ar/articulos/privacidad-en-apps-para-chicos-checklist/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://sayandgo.app/about/id/artikel/privasi-aplikasi-anak-checklist/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sayandgo.app/about/articles/privacy-checklist-for-kids-learning-apps/"/>
     <image:image><image:loc>https://sayandgo.app/about/es-ar/articulos/img/privacidad-en-apps-para-chicos-checklist.jpg</image:loc></image:image>
   </url>
@@ -324,6 +364,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://sayandgo.app/about/articles/from-words-to-sentences/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sayandgo.app/about/pt-br/artigos/das-palavras-as-frases/"/>
     <xhtml:link rel="alternate" hreflang="es-AR" href="https://sayandgo.app/about/es-ar/articulos/de-las-palabras-a-las-oraciones/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://sayandgo.app/about/id/artikel/dari-kata-ke-kalimat/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sayandgo.app/about/articles/from-words-to-sentences/"/>
     <image:image><image:loc>https://sayandgo.app/about/es-ar/articulos/img/de-las-palabras-a-las-oraciones.jpg</image:loc></image:image>
   </url>
@@ -333,7 +374,108 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://sayandgo.app/about/articles/ten-minutes-a-day-english-routine-for-kids/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sayandgo.app/about/pt-br/artigos/rotina-de-ingles-de-10-minutos-por-dia/"/>
     <xhtml:link rel="alternate" hreflang="es-AR" href="https://sayandgo.app/about/es-ar/articulos/rutina-de-ingles-de-10-minutos-por-dia/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://sayandgo.app/about/id/artikel/rutinitas-bahasa-inggris-10-menit-sehari/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sayandgo.app/about/articles/ten-minutes-a-day-english-routine-for-kids/"/>
     <image:image><image:loc>https://sayandgo.app/about/es-ar/articulos/img/rutina-de-ingles-de-10-minutos-por-dia.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://sayandgo.app/about/id/artikel/cara-mengajar-bahasa-inggris-anak-4-tahun/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sayandgo.app/about/articles/teach-english-to-a-4-year-old/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sayandgo.app/about/pt-br/artigos/como-ensinar-ingles-para-crianca-de-4-anos/"/>
+    <xhtml:link rel="alternate" hreflang="es-AR" href="https://sayandgo.app/about/es-ar/articulos/como-ensenar-ingles-a-un-nino-de-4-anos/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://sayandgo.app/about/id/artikel/cara-mengajar-bahasa-inggris-anak-4-tahun/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sayandgo.app/about/articles/teach-english-to-a-4-year-old/"/>
+    <image:image><image:loc>https://sayandgo.app/about/id/artikel/img/cara-mengajar-bahasa-inggris-anak-4-tahun.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://sayandgo.app/about/id/artikel/kenapa-anak-harus-mengucapkan-bahasa-inggris/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sayandgo.app/about/articles/why-kids-should-say-english-out-loud/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sayandgo.app/about/pt-br/artigos/por-que-a-crianca-deve-falar-ingles-em-voz-alta/"/>
+    <xhtml:link rel="alternate" hreflang="es-AR" href="https://sayandgo.app/about/es-ar/articulos/por-que-los-chicos-deben-decir-el-ingles-en-voz-alta/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://sayandgo.app/about/id/artikel/kenapa-anak-harus-mengucapkan-bahasa-inggris/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sayandgo.app/about/articles/why-kids-should-say-english-out-loud/"/>
+    <image:image><image:loc>https://sayandgo.app/about/id/artikel/img/kenapa-anak-harus-mengucapkan-bahasa-inggris.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://sayandgo.app/about/id/artikel/cara-memilih-aplikasi-bahasa-inggris-anak/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sayandgo.app/about/articles/choosing-an-english-app-for-preschoolers/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sayandgo.app/about/pt-br/artigos/como-escolher-aplicativo-de-ingles-para-criancas/"/>
+    <xhtml:link rel="alternate" hreflang="es-AR" href="https://sayandgo.app/about/es-ar/articulos/como-elegir-una-app-de-ingles-para-chicos/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://sayandgo.app/about/id/artikel/cara-memilih-aplikasi-bahasa-inggris-anak/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sayandgo.app/about/articles/choosing-an-english-app-for-preschoolers/"/>
+    <image:image><image:loc>https://sayandgo.app/about/id/artikel/img/cara-memilih-aplikasi-bahasa-inggris-anak.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://sayandgo.app/about/id/artikel/pengulangan-berjarak-untuk-anak/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sayandgo.app/about/articles/spaced-repetition-for-kids/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sayandgo.app/about/pt-br/artigos/repeticao-espacada-para-criancas/"/>
+    <xhtml:link rel="alternate" hreflang="es-AR" href="https://sayandgo.app/about/es-ar/articulos/repeticion-espaciada-para-chicos/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://sayandgo.app/about/id/artikel/pengulangan-berjarak-untuk-anak/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sayandgo.app/about/articles/spaced-repetition-for-kids/"/>
+    <image:image><image:loc>https://sayandgo.app/about/id/artikel/img/pengulangan-berjarak-untuk-anak.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://sayandgo.app/about/id/artikel/anak-pemalu-tidak-mau-bicara-bahasa-inggris/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sayandgo.app/about/articles/shy-child-wont-speak-english/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sayandgo.app/about/pt-br/artigos/crianca-timida-nao-quer-falar-ingles/"/>
+    <xhtml:link rel="alternate" hreflang="es-AR" href="https://sayandgo.app/about/es-ar/articulos/mi-hijo-es-timido-y-no-quiere-hablar-ingles/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://sayandgo.app/about/id/artikel/anak-pemalu-tidak-mau-bicara-bahasa-inggris/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sayandgo.app/about/articles/shy-child-wont-speak-english/"/>
+    <image:image><image:loc>https://sayandgo.app/about/id/artikel/img/anak-pemalu-tidak-mau-bicara-bahasa-inggris.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://sayandgo.app/about/id/artikel/bahasa-inggris-di-rumah-saat-orang-tua-tidak-fasih/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sayandgo.app/about/articles/english-at-home-when-parents-dont-speak-english/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sayandgo.app/about/pt-br/artigos/ingles-em-casa-quando-os-pais-nao-falam-ingles/"/>
+    <xhtml:link rel="alternate" hreflang="es-AR" href="https://sayandgo.app/about/es-ar/articulos/ingles-en-casa-cuando-los-padres-no-hablan-ingles/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://sayandgo.app/about/id/artikel/bahasa-inggris-di-rumah-saat-orang-tua-tidak-fasih/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sayandgo.app/about/articles/english-at-home-when-parents-dont-speak-english/"/>
+    <image:image><image:loc>https://sayandgo.app/about/id/artikel/img/bahasa-inggris-di-rumah-saat-orang-tua-tidak-fasih.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://sayandgo.app/about/id/artikel/game-bahasa-inggris-anak-tanpa-internet/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sayandgo.app/about/articles/offline-english-game-for-kids/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sayandgo.app/about/pt-br/artigos/jogo-de-ingles-para-criancas-sem-internet/"/>
+    <xhtml:link rel="alternate" hreflang="es-AR" href="https://sayandgo.app/about/es-ar/articulos/juego-de-ingles-para-chicos-sin-internet/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://sayandgo.app/about/id/artikel/game-bahasa-inggris-anak-tanpa-internet/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sayandgo.app/about/articles/offline-english-game-for-kids/"/>
+    <image:image><image:loc>https://sayandgo.app/about/id/artikel/img/game-bahasa-inggris-anak-tanpa-internet.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://sayandgo.app/about/id/artikel/privasi-aplikasi-anak-checklist/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sayandgo.app/about/articles/privacy-checklist-for-kids-learning-apps/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sayandgo.app/about/pt-br/artigos/privacidade-em-apps-infantis-checklist/"/>
+    <xhtml:link rel="alternate" hreflang="es-AR" href="https://sayandgo.app/about/es-ar/articulos/privacidad-en-apps-para-chicos-checklist/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://sayandgo.app/about/id/artikel/privasi-aplikasi-anak-checklist/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sayandgo.app/about/articles/privacy-checklist-for-kids-learning-apps/"/>
+    <image:image><image:loc>https://sayandgo.app/about/id/artikel/img/privasi-aplikasi-anak-checklist.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://sayandgo.app/about/id/artikel/dari-kata-ke-kalimat/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sayandgo.app/about/articles/from-words-to-sentences/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sayandgo.app/about/pt-br/artigos/das-palavras-as-frases/"/>
+    <xhtml:link rel="alternate" hreflang="es-AR" href="https://sayandgo.app/about/es-ar/articulos/de-las-palabras-a-las-oraciones/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://sayandgo.app/about/id/artikel/dari-kata-ke-kalimat/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sayandgo.app/about/articles/from-words-to-sentences/"/>
+    <image:image><image:loc>https://sayandgo.app/about/id/artikel/img/dari-kata-ke-kalimat.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://sayandgo.app/about/id/artikel/rutinitas-bahasa-inggris-10-menit-sehari/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sayandgo.app/about/articles/ten-minutes-a-day-english-routine-for-kids/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sayandgo.app/about/pt-br/artigos/rotina-de-ingles-de-10-minutos-por-dia/"/>
+    <xhtml:link rel="alternate" hreflang="es-AR" href="https://sayandgo.app/about/es-ar/articulos/rutina-de-ingles-de-10-minutos-por-dia/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://sayandgo.app/about/id/artikel/rutinitas-bahasa-inggris-10-menit-sehari/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sayandgo.app/about/articles/ten-minutes-a-day-english-routine-for-kids/"/>
+    <image:image><image:loc>https://sayandgo.app/about/id/artikel/img/rutinitas-bahasa-inggris-10-menit-sehari.jpg</image:loc></image:image>
   </url>
 </urlset>

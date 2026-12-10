@@ -12,6 +12,7 @@
 - [Articles for parents](https://sayandgo.app/about/articles/): practical guides about English for children aged 4 to 7
 - [Artigos para pais (Português)](https://sayandgo.app/about/pt-br/artigos/)
 - [Artículos para padres (Español)](https://sayandgo.app/about/es-ar/articulos/)
+- [Artikel untuk orang tua (Bahasa Indonesia)](https://sayandgo.app/about/id/artikel/)
 - [Full text for language models](https://sayandgo.app/llms-full.txt)
 
 ## Articles
@@ -49,6 +50,18 @@
 - [Privacidad en apps para chicos: micrófono, cuentas y publicidad](https://sayandgo.app/about/es-ar/articulos/privacidad-en-apps-para-chicos-checklist/): Qué revisar antes de dejar que una app escuche a tu hijo: grabaciones de voz, cuentas, publicidad, rastreadores y dónde quedan los avances.
 - [De las palabras a las oraciones: cómo los chicos arman el inglés](https://sayandgo.app/about/es-ar/articulos/de-las-palabras-a-las-oraciones/): Los tres pasos de Say&Go: palabras sueltas, después dos palabras con elección por imágenes, después oraciones cortas, con ayuda en sílabas en vez de "mal".
 - [Diez minutos por día: una rutina de inglés para chicos de 4 a 7](https://sayandgo.app/about/es-ar/articulos/rutina-de-ingles-de-10-minutos-por-dia/): Un plan semanal simple para padres ocupados: diez minutos para hablar, dos frases en casa, una muestra el fin de semana y qué hacer en los días malos.
+
+### Bahasa Indonesia
+- [Cara mengajar bahasa Inggris anak 4 tahun yang belum bisa membaca](https://sayandgo.app/about/id/artikel/cara-mengajar-bahasa-inggris-anak-4-tahun/): Panduan praktis untuk orang tua: anak kecil belajar bahasa Inggris dengan mendengar dan bicara, lewat gambar, latihan singkat setiap hari, tanpa membaca.
+- [Kenapa anak harus mengucapkan bahasa Inggris, bukan hanya mengetuk](https://sayandgo.app/about/id/artikel/kenapa-anak-harus-mengucapkan-bahasa-inggris/): Mengetuk gambar yang benar melatih pengenalan. Mengucapkan kata membangun kemampuan bicara. Kenapa latihan dengan suara penting bagi anak.
+- [Cara memilih aplikasi bahasa Inggris untuk anak: checklist 10 poin](https://sayandgo.app/about/id/artikel/cara-memilih-aplikasi-bahasa-inggris-anak/): Checklist untuk orang tua anak 3 sampai 7 tahun: bicara, gambar alih-alih bacaan, sesi singkat, tanpa iklan, privasi, bisa offline dan kemajuan yang nyata.
+- [Pengulangan berjarak untuk anak: agar kata bahasa Inggris melekat](https://sayandgo.app/about/id/artikel/pengulangan-berjarak-untuk-anak/): Kenapa anak melupakan kata baru, bagaimana pengulangan berjarak mengatasinya, dan bagaimana game memunculkan lagi kata sulit setelah 1, 2, 4, 8 dan 16 putaran.
+- [Anak pemalu tidak mau bicara bahasa Inggris? 7 ide yang membantu](https://sayandgo.app/about/id/artikel/anak-pemalu-tidak-mau-bicara-bahasa-inggris/): Banyak anak paham bahasa Inggris tapi tidak mau bicara. Tujuh ide tanpa tekanan, dari menunggu dalam diam sampai membiarkan suara apa saja dihitung.
+- [Bahasa Inggris di rumah saat orang tua tidak fasih](https://sayandgo.app/about/id/artikel/bahasa-inggris-di-rumah-saat-orang-tua-tidak-fasih/): Anda tidak perlu bahasa Inggris yang bagus untuk membantu anak. Panduan untuk orang tua di Indonesia: apa yang dilakukan dan apa yang diserahkan ke game.
+- [Game bahasa Inggris untuk anak yang bisa dimainkan tanpa internet](https://sayandgo.app/about/id/artikel/game-bahasa-inggris-anak-tanpa-internet/): Bagaimana game di browser bisa berjalan tanpa internet, apa yang masih butuh koneksi, dan cara menyiapkan Say&Go untuk perjalanan tanpa Wi-Fi atau sinyal lemah.
+- [Privasi aplikasi belajar anak: mikrofon, akun dan iklan](https://sayandgo.app/about/id/artikel/privasi-aplikasi-anak-checklist/): Yang perlu dicek sebelum membiarkan aplikasi mendengar anak Anda: rekaman suara, akun, iklan, pelacak dan tempat kemajuan disimpan. Dengan jawaban dari Say&Go.
+- [Dari kata ke kalimat: cara anak kecil membangun bahasa Inggris](https://sayandgo.app/about/id/artikel/dari-kata-ke-kalimat/): Tiga langkah di Say&Go: kata tunggal, lalu dua kata dengan pilihan gambar, lalu kalimat pendek, dengan bantuan per suku kata, bukan tanda "salah".
+- [Sepuluh menit sehari: rutinitas bahasa Inggris untuk anak 4 sampai 7](https://sayandgo.app/about/id/artikel/rutinitas-bahasa-inggris-10-menit-sehari/): Rencana mingguan sederhana untuk orang tua sibuk: sepuluh menit bicara, dua frasa di rumah, unjuk kemampuan di akhir pekan, dan saat hari terasa berat.
 
 ## Facts
 - Teaching steps: single words → two-word phrases → whole sentences; adaptive level (Auto); spaced review; hints fade to picture only; slow model and syllables instead of "wrong".
