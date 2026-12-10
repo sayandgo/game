@@ -68,7 +68,7 @@
 - Teaching steps: single words → two-word phrases → whole sentences; adaptive level (Auto); spaced review; hints fade to picture only; slow model and syllables instead of "wrong".
 - Vocabulary (counted from the game, City and Christmas islands excluded): over 1,100 English words and phrases: road cards and the shared action list the child says out loud, plus sticker names.
 - Content: 40 islands of everyday English, Christmas islands, 4 castles with big bosses, Buddy the puppy, My Island (feed animals, build homes by voice), secret world of letters, magic wand; one or two players. For ages 7+, a night City reached by cable car: a metro map with 30 stations of real-life situations (bakery, doctor, bus, airport...); the stations are closed for now and open later.
-- Parents' section in English, Español, Português (Brasil), Bahasa Indonesia, Русский, 简体中文.
+- Parents' section in English, Español, Português (Brasil), Bahasa Indonesia, 简体中文.
 - Privacy: no accounts, no ads, no cookies; the game never records or stores audio. In a recent Chrome it installs the browser's English speech pack (about 60 MB, once) and recognizes speech on the device, sending nothing online; elsewhere the browser's standard speech service is used.
 - Works without internet after the first visit (a progressive web app; progress is saved on the device). In a recent Chrome, after the English speech pack is installed, even speech recognition works offline; in other browsers speaking needs a connection. Installs via Add to Home screen, no app store.
 - Contact: hello@sayandgo.app · WhatsApp group: https://chat.whatsapp.com/CFPca73gsOlG90FP26WIvW · Telegram: https://t.me/sayandgo
@@ -374,7 +374,7 @@ You don't need to explain grammar, correct pronunciation or speak English all da
 
 #### Use your own language for the grown-up part
 
-The child's side of Say&Go is all English. The parents' section is not: it is in English, Spanish, Portuguese, Russian or Chinese, so you can read what your child practiced in your own language. To open it, you type the answer to a simple sum, so children don't wander in.
+The child's side of Say&Go is all English. The parents' section is not: it is in English, Spanish, Portuguese, Indonesian or Chinese, so you can read what your child practiced in your own language. To open it, you type the answer to a simple sum, so children don't wander in.
 
 [Picture: The parents' section: phrases to use at home today]
 
