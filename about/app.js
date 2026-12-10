@@ -5,11 +5,11 @@
   var h=innerHeight;
   document.querySelectorAll('.peel').forEach(function(s){if(s.getBoundingClientRect().top>h){s.classList.add('armed');io.observe(s);}});
 })();
-/* the "Play free" bar on phones shows up once the first screen has scrolled away */
+/* pause the first-screen animations once it has scrolled away */
 (function(){
-  var bar=document.getElementById('sticky'),hero=document.getElementById('hero');
-  if(!bar||!hero||!('IntersectionObserver' in window))return;
-  new IntersectionObserver(function(es){var on=es[0].isIntersecting;bar.classList.toggle('show',!on);hero.classList.toggle('off',!on);}).observe(hero);
+  var hero=document.getElementById('hero');
+  if(!hero||!('IntersectionObserver' in window))return;
+  new IntersectionObserver(function(es){hero.classList.toggle('off',!es[0].isIntersecting);}).observe(hero);
 })();
 /* gameplay video: a big play button over the poster; the file loads only after the tap */
 (function(){var f=document.querySelector('.vid-frame');if(!f)return;var v=f.querySelector('video'),b=f.querySelector('.vplay');
@@ -56,3 +56,20 @@ b.addEventListener('click',function(){f.classList.add('playing');var p=v.play();
     var h=a.getAttribute('href');if(h==='https://sayandgo.app/'||h==='/'&&!a.closest('.crumbs')){hit('p='+encodeURIComponent('play-from-'+lang)+'&e=true');}},true);
 })();
 /*COUNTER-END*/
+/* section menu: highlight the section on screen and keep its pill in view */
+(function(){var nav=document.querySelector('.secnav');if(!nav||!('IntersectionObserver' in window))return;
+  var links=[].slice.call(nav.querySelectorAll('a')),map={},cur=null;
+  links.forEach(function(a){var s=document.getElementById(a.getAttribute('data-s'));if(s)map[s.id]=a;});
+  function set(id){if(id===cur)return;cur=id;links.forEach(function(a){a.classList.toggle('on',a.getAttribute('data-s')===id);});
+    var a=map[id];if(a){var w=nav.querySelector('.wrap');var l=a.offsetLeft-w.clientWidth/2+a.clientWidth/2;w.scrollTo({left:l,behavior:'smooth'});}}
+  var vis={};var io=new IntersectionObserver(function(es){es.forEach(function(e){vis[e.target.id]=e.isIntersecting?e.intersectionRect.height:0;});
+    var best=null,bh=0;Object.keys(vis).forEach(function(k){if(vis[k]>bh){bh=vis[k];best=k;}});set(bh>0?best:null);},{rootMargin:'-120px 0px -35% 0px',threshold:[0,.1,.3,.6,1]});
+  Object.keys(map).forEach(function(id){io.observe(document.getElementById(id));});
+  var top=document.querySelector('.top');addEventListener('scroll',function(){top.classList.toggle('scrolled',scrollY>8);},{passive:true});
+})();
+/* back-to-top button appears after some scrolling */
+(function(){var b=document.getElementById('totop');if(!b)return;var on=false;
+  function chk(){var v=scrollY>innerHeight*1.2;if(v!==on){on=v;b.classList.toggle('show',v);}}
+  addEventListener('scroll',chk,{passive:true});chk();
+  b.addEventListener('click',function(ev){ev.preventDefault();scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});});
+})();
