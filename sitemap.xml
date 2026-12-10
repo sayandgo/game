@@ -79,6 +79,34 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sayandgo.app/about/articles/"/>
   </url>
   <url>
+    <loc>https://sayandgo.app/about/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sayandgo.app/about/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sayandgo.app/about/pt-br/privacidade/"/>
+    <xhtml:link rel="alternate" hreflang="es-419" href="https://sayandgo.app/about/es/privacidad/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://sayandgo.app/about/id/privasi/"/>
+  </url>
+  <url>
+    <loc>https://sayandgo.app/about/pt-br/privacidade/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sayandgo.app/about/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sayandgo.app/about/pt-br/privacidade/"/>
+    <xhtml:link rel="alternate" hreflang="es-419" href="https://sayandgo.app/about/es/privacidad/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://sayandgo.app/about/id/privasi/"/>
+  </url>
+  <url>
+    <loc>https://sayandgo.app/about/es/privacidad/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sayandgo.app/about/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sayandgo.app/about/pt-br/privacidade/"/>
+    <xhtml:link rel="alternate" hreflang="es-419" href="https://sayandgo.app/about/es/privacidad/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://sayandgo.app/about/id/privasi/"/>
+  </url>
+  <url>
+    <loc>https://sayandgo.app/about/id/privasi/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sayandgo.app/about/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sayandgo.app/about/pt-br/privacidade/"/>
+    <xhtml:link rel="alternate" hreflang="es-419" href="https://sayandgo.app/about/es/privacidad/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://sayandgo.app/about/id/privasi/"/>
+  </url>
+  <url>
     <loc>https://sayandgo.app/about/press/</loc>
     <lastmod>2026-12-11</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://sayandgo.app/about/press/"/>

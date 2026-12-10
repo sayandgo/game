@@ -73,3 +73,17 @@ b.addEventListener('click',function(){f.classList.add('playing');var p=v.play();
   addEventListener('scroll',chk,{passive:true});chk();
   b.addEventListener('click',function(ev){ev.preventDefault();scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});});
 })();
+/* privacy policy opens in a window over the page; the link still works as a normal page without this script */
+(function(){var re=/^\/about\/(?:privacy|pt-br\/privacidade|es\/privacidad|id\/privasi)\/$/;if(!window.fetch||!window.DOMParser)return;
+  var dlg=null,body=null,last=null;
+  function make(){dlg=document.createElement('dialog');dlg.className='pmodal';dlg.setAttribute('aria-label','Privacy policy');
+    dlg.innerHTML='<button class="pm-x" type="button" aria-label="Close">✕</button><div class="pm-body" tabindex="-1"></div>';document.body.appendChild(dlg);body=dlg.querySelector('.pm-body');
+    dlg.querySelector('.pm-x').addEventListener('click',function(){dlg.close();});
+    dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close();});
+    dlg.addEventListener('close',function(){document.documentElement.classList.remove('pm-open');if(last)last.focus();});}
+  document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a');if(!a||a.origin!==location.origin||!re.test(a.pathname)||e.metaKey||e.ctrlKey||e.shiftKey)return;
+    if(!('HTMLDialogElement' in window))return;e.preventDefault();last=a;if(!dlg)make();
+    body.innerHTML='<p class="pm-load">…</p>';dlg.showModal();document.documentElement.classList.add('pm-open');
+    fetch(a.pathname).then(function(r){return r.text();}).then(function(t){var d=new DOMParser().parseFromString(t,'text/html');var art=d.querySelector('article.priv');
+      if(!art){location.href=a.href;return;}body.innerHTML=art.innerHTML;body.scrollTop=0;body.focus();}).catch(function(){location.href=a.href;});});
+})();

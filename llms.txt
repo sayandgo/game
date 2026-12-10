@@ -8,7 +8,7 @@
 - [Sobre Say&Go (Español, Latinoamérica)](https://sayandgo.app/about/es/)
 - [Tentang Say&Go (Bahasa Indonesia)](https://sayandgo.app/about/id/)
 - [Play the game](https://sayandgo.app/)
-- [Privacy policy](https://sayandgo.app/privacy.html)
+- [Privacy policy](https://sayandgo.app/about/privacy/)
 - [Press kit](https://sayandgo.app/about/press/): short and long descriptions, key facts, founder story, screenshots, logo, gameplay video, contacts (also in Portuguese: https://sayandgo.app/about/pt-br/imprensa/, Spanish: https://sayandgo.app/about/es/prensa/ and Indonesian: https://sayandgo.app/about/id/pers/)
 - [Articles for parents](https://sayandgo.app/about/articles/): practical guides about English for children aged 4 to 7
 - [Artigos para pais (Português)](https://sayandgo.app/about/pt-br/artigos/)
