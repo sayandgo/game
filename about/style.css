@@ -547,3 +547,5 @@ footer .refs a{color:var(--soft)}
 @media (min-width:900px){.secnav a{padding:8px 9px;gap:5px;font-size:13.5px}.top .secnav .wrap{justify-content:space-between}}
 @media (min-width:900px){.top .secnav .wrap{max-width:1200px}.secnav a span{display:none}.secnav a{padding:8px 12px;font-size:14px}}
 @media (max-width:360px){.logo .wm{height:30px}.top .wrap{gap:4px}.play{padding:8px 9px;font-size:13px;letter-spacing:.3px}.langs a{padding:6px 3px;min-width:22px;font-size:12.5px}}
+.trust{font:700 14px/1.5 var(--sans);color:var(--ink);margin:10px 0 0;opacity:.85}
+@media (max-width:360px){.langs a{min-width:24px;padding:6px 2px;text-align:center}.langs{gap:0}.logo .wm{height:28px}}
