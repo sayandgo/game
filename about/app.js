@@ -41,3 +41,18 @@ b.addEventListener('click',function(){f.classList.add('playing');var p=v.play();
   if(bar){addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(upd);}},{passive:true});upd();}
   var say=document.querySelector('.say');if(say)new IntersectionObserver(function(es){say.classList.toggle('off',!es[0].isIntersecting);}).observe(say);
 })();
+/*COUNTER-START*/
+/* visit counter (GoatCounter, the same counter as the game, code "sayandgo"): one bare request per page view with the page
+   path only, and one when someone taps a Play link. No cookies, no name, no device number, no referrer. Only on the real site. */
+(function(){
+  if(location.hostname!=='sayandgo.app')return;
+  var U='https://sayandgo.goatcounter.com/count';
+  function hit(q){var u=U+'?'+q+'&rnd='+Math.random().toString(36).slice(2);
+    try{if(window.fetch){fetch(u,{mode:'no-cors',keepalive:true,credentials:'omit'}).catch(function(){});return;}}catch(e){}
+    var i=new Image();i.src=u;}
+  hit('p='+encodeURIComponent(location.pathname));
+  var lang=(document.documentElement.lang||'en').toLowerCase();
+  document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;
+    var h=a.getAttribute('href');if(h==='https://sayandgo.app/'||h==='/'&&!a.closest('.crumbs')){hit('p='+encodeURIComponent('play-from-'+lang)+'&e=true');}},true);
+})();
+/*COUNTER-END*/
