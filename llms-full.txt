@@ -66,7 +66,7 @@
 
 ## Facts
 - Teaching steps: single words → two-word phrases → whole sentences; adaptive level (Auto); spaced review; hints fade to picture only; slow model and syllables instead of "wrong".
-- Vocabulary (counted from the game, City and Christmas islands excluded): 1102 English words and phrases: 836 on the road cards the child says out loud (344 words, 492 phrases and short sentences) and 266 more on stickers.
+- Vocabulary (counted from the game, City and Christmas islands excluded): over 1,100 English words and phrases: road cards and the shared action list the child says out loud, plus sticker names.
 - Content: 40 islands of everyday English, Christmas islands, 4 castles with big bosses, Buddy the puppy, My Island (feed animals, build homes by voice), secret world of letters, magic wand; one or two players. For ages 7+, a night City reached by cable car: a metro map with 30 stations of real-life situations (bakery, doctor, bus, airport...); the stations are closed for now and open later.
 - Parents' section in English, Español, Português (Brasil), Русский, 简体中文.
 - Privacy: no accounts, no ads, no cookies; the game never records or stores audio. In a recent Chrome it installs the browser's English speech pack (about 60 MB, once) and recognizes speech on the device, sending nothing online; elsewhere the browser's standard speech service is used.
