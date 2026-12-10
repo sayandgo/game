@@ -81,6 +81,26 @@
   <url>
     <loc>https://sayandgo.app/about/press/</loc>
     <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sayandgo.app/about/press/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sayandgo.app/about/pt-br/imprensa/"/>
+    <xhtml:link rel="alternate" hreflang="es-419" href="https://sayandgo.app/about/es/prensa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sayandgo.app/about/press/"/>
+  </url>
+  <url>
+    <loc>https://sayandgo.app/about/pt-br/imprensa/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sayandgo.app/about/press/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sayandgo.app/about/pt-br/imprensa/"/>
+    <xhtml:link rel="alternate" hreflang="es-419" href="https://sayandgo.app/about/es/prensa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sayandgo.app/about/press/"/>
+  </url>
+  <url>
+    <loc>https://sayandgo.app/about/es/prensa/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sayandgo.app/about/press/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sayandgo.app/about/pt-br/imprensa/"/>
+    <xhtml:link rel="alternate" hreflang="es-419" href="https://sayandgo.app/about/es/prensa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sayandgo.app/about/press/"/>
   </url>
   <url>
     <loc>https://sayandgo.app/about/articles/teach-english-to-a-4-year-old/</loc>
