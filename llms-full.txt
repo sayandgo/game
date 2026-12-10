@@ -9,6 +9,8 @@
 - [Play the game](https://sayandgo.app/)
 - [Privacy policy](https://sayandgo.app/privacy.html)
 - [Articles for parents](https://sayandgo.app/about/articles/): practical guides about English for children aged 4 to 7
+- [Artigos para pais (Português)](https://sayandgo.app/about/pt-br/artigos/)
+- [Artículos para padres (Español)](https://sayandgo.app/about/es-ar/articulos/)
 - [Full text for language models](https://sayandgo.app/llms-full.txt)
 
 ## Articles
@@ -22,6 +24,30 @@
 - [Privacy checklist for kids' learning apps: microphone, accounts, ads](https://sayandgo.app/about/articles/privacy-checklist-for-kids-learning-apps/): What to check before you let a learning app listen to your child: voice recordings, accounts, ads, trackers and where progress is stored. With Say&Go's answers.
 - [From words to sentences: how young children build English](https://sayandgo.app/about/articles/from-words-to-sentences/): The three steps inside Say&Go: single words, then two-word phrases with picture choices, then short sentences, with help in syllables instead of "wrong".
 - [Ten minutes a day: an English routine for kids aged 4 to 7](https://sayandgo.app/about/articles/ten-minutes-a-day-english-routine-for-kids/): A simple weekly plan for busy parents: ten minutes of speaking practice, two phrases at home, a weekend show-and-tell, and what to do on bad days.
+
+### Em português (Brasil)
+- [Como ensinar inglês para uma criança de 4 anos que ainda não lê](https://sayandgo.app/about/pt-br/artigos/como-ensinar-ingles-para-crianca-de-4-anos/): Guia prático para pais: como crianças pequenas aprendem inglês ouvindo e falando, com imagens, prática curta todo dia e sem precisar ler ou escrever.
+- [Por que a criança deve falar inglês em voz alta, e não só tocar](https://sayandgo.app/about/pt-br/artigos/por-que-a-crianca-deve-falar-ingles-em-voz-alta/): Tocar na imagem certa treina o reconhecimento. Falar a palavra constrói a fala. Veja por que praticar com a voz importa para crianças que aprendem inglês.
+- [Como escolher um aplicativo de inglês para crianças: checklist](https://sayandgo.app/about/pt-br/artigos/como-escolher-aplicativo-de-ingles-para-criancas/): Checklist para pais de crianças de 3 a 7 anos: fala, imagens em vez de leitura, sessões curtas, sem anúncios, privacidade, uso offline e progresso real.
+- [Repetição espaçada para crianças: como as palavras em inglês ficam](https://sayandgo.app/about/pt-br/artigos/repeticao-espacada-para-criancas/): Por que as crianças esquecem palavras novas, como a revisão espaçada resolve isso e como um jogo traz de volta palavras difíceis depois de 1, 2, 4, 8 e 16 rodadas.
+- [Criança tímida não quer falar inglês? 7 ideias que ajudam](https://sayandgo.app/about/pt-br/artigos/crianca-timida-nao-quer-falar-ingles/): Muitas crianças pequenas entendem inglês, mas não falam uma palavra. Sete ideias sem pressão para os pais, de esperar em silêncio a deixar qualquer som valer.
+- [Inglês em casa quando os pais não falam bem inglês](https://sayandgo.app/about/pt-br/artigos/ingles-em-casa-quando-os-pais-nao-falam-ingles/): Você não precisa de um bom inglês para ajudar seu filho. Guia para pais no Brasil e em outros países: o que fazer, o que deixar para o jogo e como torcer.
+- [Jogo de inglês para crianças que funciona sem internet](https://sayandgo.app/about/pt-br/artigos/jogo-de-ingles-para-criancas-sem-internet/): Como um jogo no navegador funciona sem internet, o que ainda precisa de conexão e como preparar o Say&Go para viagens sem Wi-Fi ou com internet fraca.
+- [Privacidade em apps infantis: microfone, contas e anúncios](https://sayandgo.app/about/pt-br/artigos/privacidade-em-apps-infantis-checklist/): O que conferir antes de deixar um app ouvir seu filho: gravações de voz, contas, anúncios, rastreadores e onde fica o progresso. Com as respostas do Say&Go.
+- [Das palavras às frases: como crianças pequenas constroem o inglês](https://sayandgo.app/about/pt-br/artigos/das-palavras-as-frases/): Os três passos do Say&Go: palavras soltas, depois duas palavras com escolha por imagens, depois frases curtas, com ajuda em sílabas em vez de "errado".
+- [Dez minutos por dia: uma rotina de inglês para crianças de 4 a 7](https://sayandgo.app/about/pt-br/artigos/rotina-de-ingles-de-10-minutos-por-dia/): Um plano semanal simples para pais ocupados: dez minutos de fala, duas frases em casa, uma apresentação no fim de semana e o que fazer nos dias ruins.
+
+### En español (Argentina)
+- [Cómo enseñarle inglés a un nene de 4 años que todavía no lee](https://sayandgo.app/about/es-ar/articulos/como-ensenar-ingles-a-un-nino-de-4-anos/): Guía práctica para padres: cómo los chicos chiquitos aprenden inglés escuchando y hablando, con imágenes, práctica corta todos los días y sin leer ni escribir.
+- [Por qué los chicos deben decir el inglés en voz alta, no solo tocar](https://sayandgo.app/about/es-ar/articulos/por-que-los-chicos-deben-decir-el-ingles-en-voz-alta/): Tocar la imagen correcta entrena el reconocimiento. Decir la palabra construye el habla. Por qué practicar con la voz importa para los chicos que aprenden inglés.
+- [Cómo elegir una app de inglés para chicos: checklist de 10 puntos](https://sayandgo.app/about/es-ar/articulos/como-elegir-una-app-de-ingles-para-chicos/): Checklist para padres de chicos de 3 a 7 años: hablar, imágenes en vez de lectura, sesiones cortas, sin publicidad, privacidad, uso sin internet y avances reales.
+- [Repetición espaciada para chicos: cómo se quedan las palabras](https://sayandgo.app/about/es-ar/articulos/repeticion-espaciada-para-chicos/): Por qué los chicos olvidan las palabras nuevas, cómo lo resuelve el repaso espaciado y cómo un juego trae de vuelta las difíciles después de 1, 2, 4, 8 y 16 rondas.
+- [¿Tu hijo es tímido y no quiere hablar inglés? 7 ideas que ayudan](https://sayandgo.app/about/es-ar/articulos/mi-hijo-es-timido-y-no-quiere-hablar-ingles/): Muchos chicos entienden inglés pero no dicen ni una palabra. Siete ideas sin presión, desde esperar en silencio hasta dejar que cualquier sonido cuente.
+- [Inglés en casa cuando los padres no hablan bien inglés](https://sayandgo.app/about/es-ar/articulos/ingles-en-casa-cuando-los-padres-no-hablan-ingles/): No necesitás un buen inglés para ayudar a tu hijo. Guía para padres en Argentina y otros países: qué hacer, qué dejarle al juego y cómo alentar.
+- [Un juego de inglés para chicos que funciona sin internet](https://sayandgo.app/about/es-ar/articulos/juego-de-ingles-para-chicos-sin-internet/): Cómo un juego en el navegador funciona sin internet, qué sigue necesitando conexión y cómo preparar Say&Go para viajes sin wifi o con datos flojos.
+- [Privacidad en apps para chicos: micrófono, cuentas y publicidad](https://sayandgo.app/about/es-ar/articulos/privacidad-en-apps-para-chicos-checklist/): Qué revisar antes de dejar que una app escuche a tu hijo: grabaciones de voz, cuentas, publicidad, rastreadores y dónde quedan los avances.
+- [De las palabras a las oraciones: cómo los chicos arman el inglés](https://sayandgo.app/about/es-ar/articulos/de-las-palabras-a-las-oraciones/): Los tres pasos de Say&Go: palabras sueltas, después dos palabras con elección por imágenes, después oraciones cortas, con ayuda en sílabas en vez de "mal".
+- [Diez minutos por día: una rutina de inglés para chicos de 4 a 7](https://sayandgo.app/about/es-ar/articulos/rutina-de-ingles-de-10-minutos-por-dia/): Un plan semanal simple para padres ocupados: diez minutos para hablar, dos frases en casa, una muestra el fin de semana y qué hacer en los días malos.
 
 ## Facts
 - Teaching steps: single words → two-word phrases → whole sentences; adaptive level (Auto); spaced review; hints fade to picture only; slow model and syllables instead of "wrong".
