@@ -5,13 +5,13 @@
 ## Pages
 - [About Say&Go (English)](https://sayandgo.app/about/): what the game is, how a child plays, teaching method, privacy, partners, FAQ
 - [Sobre o Say&Go (Português, Brasil)](https://sayandgo.app/about/pt-br/)
-- [Sobre Say&Go (Español, Argentina)](https://sayandgo.app/about/es-ar/)
+- [Sobre Say&Go (Español, Latinoamérica)](https://sayandgo.app/about/es/)
 - [Tentang Say&Go (Bahasa Indonesia)](https://sayandgo.app/about/id/)
 - [Play the game](https://sayandgo.app/)
 - [Privacy policy](https://sayandgo.app/privacy.html)
 - [Articles for parents](https://sayandgo.app/about/articles/): practical guides about English for children aged 4 to 7
 - [Artigos para pais (Português)](https://sayandgo.app/about/pt-br/artigos/)
-- [Artículos para padres (Español)](https://sayandgo.app/about/es-ar/articulos/)
+- [Artículos para padres (Español)](https://sayandgo.app/about/es/articulos/)
 - [Artikel untuk orang tua (Bahasa Indonesia)](https://sayandgo.app/about/id/artikel/)
 - [Full text for language models](https://sayandgo.app/llms-full.txt)
 
@@ -39,17 +39,17 @@
 - [Das palavras às frases: como crianças pequenas constroem o inglês](https://sayandgo.app/about/pt-br/artigos/das-palavras-as-frases/): Os três passos do Say&Go: palavras soltas, depois duas palavras com escolha por imagens, depois frases curtas, com ajuda em sílabas em vez de "errado".
 - [Dez minutos por dia: uma rotina de inglês para crianças de 4 a 7](https://sayandgo.app/about/pt-br/artigos/rotina-de-ingles-de-10-minutos-por-dia/): Um plano semanal simples para pais ocupados: dez minutos de fala, duas frases em casa, uma apresentação no fim de semana e o que fazer nos dias ruins.
 
-### En español (Argentina)
-- [Cómo enseñarle inglés a un nene de 4 años que todavía no lee](https://sayandgo.app/about/es-ar/articulos/como-ensenar-ingles-a-un-nino-de-4-anos/): Guía práctica para padres: cómo los chicos chiquitos aprenden inglés escuchando y hablando, con imágenes, práctica corta todos los días y sin leer ni escribir.
-- [Por qué los chicos deben decir el inglés en voz alta, no solo tocar](https://sayandgo.app/about/es-ar/articulos/por-que-los-chicos-deben-decir-el-ingles-en-voz-alta/): Tocar la imagen correcta entrena el reconocimiento. Decir la palabra construye el habla. Por qué practicar con la voz importa para los chicos que aprenden inglés.
-- [Cómo elegir una app de inglés para chicos: checklist de 10 puntos](https://sayandgo.app/about/es-ar/articulos/como-elegir-una-app-de-ingles-para-chicos/): Checklist para padres de chicos de 3 a 7 años: hablar, imágenes en vez de lectura, sesiones cortas, sin publicidad, privacidad, uso sin internet y avances reales.
-- [Repetición espaciada para chicos: cómo se quedan las palabras](https://sayandgo.app/about/es-ar/articulos/repeticion-espaciada-para-chicos/): Por qué los chicos olvidan las palabras nuevas, cómo lo resuelve el repaso espaciado y cómo un juego trae de vuelta las difíciles después de 1, 2, 4, 8 y 16 rondas.
-- [¿Tu hijo es tímido y no quiere hablar inglés? 7 ideas que ayudan](https://sayandgo.app/about/es-ar/articulos/mi-hijo-es-timido-y-no-quiere-hablar-ingles/): Muchos chicos entienden inglés pero no dicen ni una palabra. Siete ideas sin presión, desde esperar en silencio hasta dejar que cualquier sonido cuente.
-- [Inglés en casa cuando los padres no hablan bien inglés](https://sayandgo.app/about/es-ar/articulos/ingles-en-casa-cuando-los-padres-no-hablan-ingles/): No necesitás un buen inglés para ayudar a tu hijo. Guía para padres en Argentina y otros países: qué hacer, qué dejarle al juego y cómo alentar.
-- [Un juego de inglés para chicos que funciona sin internet](https://sayandgo.app/about/es-ar/articulos/juego-de-ingles-para-chicos-sin-internet/): Cómo un juego en el navegador funciona sin internet, qué sigue necesitando conexión y cómo preparar Say&Go para viajes sin wifi o con datos flojos.
-- [Privacidad en apps para chicos: micrófono, cuentas y publicidad](https://sayandgo.app/about/es-ar/articulos/privacidad-en-apps-para-chicos-checklist/): Qué revisar antes de dejar que una app escuche a tu hijo: grabaciones de voz, cuentas, publicidad, rastreadores y dónde quedan los avances.
-- [De las palabras a las oraciones: cómo los chicos arman el inglés](https://sayandgo.app/about/es-ar/articulos/de-las-palabras-a-las-oraciones/): Los tres pasos de Say&Go: palabras sueltas, después dos palabras con elección por imágenes, después oraciones cortas, con ayuda en sílabas en vez de "mal".
-- [Diez minutos por día: una rutina de inglés para chicos de 4 a 7](https://sayandgo.app/about/es-ar/articulos/rutina-de-ingles-de-10-minutos-por-dia/): Un plan semanal simple para padres ocupados: diez minutos para hablar, dos frases en casa, una muestra el fin de semana y qué hacer en los días malos.
+### En español (Latinoamérica)
+- [Cómo enseñarle inglés a un niño de 4 años que todavía no lee](https://sayandgo.app/about/es/articulos/como-ensenar-ingles-a-un-nino-de-4-anos/): Guía práctica para padres: cómo los niños pequeños aprenden inglés escuchando y hablando, con imágenes, práctica corta todos los días y sin leer ni escribir.
+- [Por qué los niños deben decir el inglés en voz alta, no solo tocar](https://sayandgo.app/about/es/articulos/por-que-los-ninos-deben-decir-el-ingles-en-voz-alta/): Tocar la imagen correcta entrena el reconocimiento. Decir la palabra construye el habla. Por qué practicar con la voz importa para los niños que aprenden inglés.
+- [Cómo elegir una app de inglés para niños: checklist de 10 puntos](https://sayandgo.app/about/es/articulos/como-elegir-una-app-de-ingles-para-ninos/): Checklist para padres de niños de 3 a 7 años: hablar, imágenes en vez de lectura, sesiones cortas, sin publicidad, privacidad, uso sin internet y avances reales.
+- [Repetición espaciada para niños: cómo se quedan las palabras](https://sayandgo.app/about/es/articulos/repeticion-espaciada-para-ninos/): Por qué los niños olvidan las palabras nuevas, cómo lo resuelve el repaso espaciado y cómo un juego trae de ronda las difíciles después de 1, 2, 4, 8 y 16 rondas.
+- [¿Tu hijo es tímido y no quiere hablar inglés? 7 ideas que ayudan](https://sayandgo.app/about/es/articulos/mi-hijo-es-timido-y-no-quiere-hablar-ingles/): Muchos niños entienden inglés pero no dicen ni una palabra. Siete ideas sin presión, desde esperar en silencio hasta dejar que cualquier sonido cuente.
+- [Inglés en casa cuando los padres no hablan bien inglés](https://sayandgo.app/about/es/articulos/ingles-en-casa-cuando-los-padres-no-hablan-ingles/): No necesitas un buen inglés para ayudar a tu hijo. Guía para padres en México, Latinoamérica y otros países: qué hacer, qué dejarle al juego y cómo alentar.
+- [Un juego de inglés para niños que funciona sin internet](https://sayandgo.app/about/es/articulos/juego-de-ingles-para-ninos-sin-internet/): Cómo un juego en el navegador funciona sin internet, qué sigue necesitando conexión y cómo preparar Say&Go para viajes sin wifi o con datos flojos.
+- [Privacidad en apps para niños: micrófono, cuentas y publicidad](https://sayandgo.app/about/es/articulos/privacidad-en-apps-para-ninos-checklist/): Qué revisar antes de dejar que una app escuche a tu hijo: grabaciones de voz, cuentas, publicidad, rastreadores y dónde quedan los avances.
+- [De las palabras a las oraciones: cómo los niños arman el inglés](https://sayandgo.app/about/es/articulos/de-las-palabras-a-las-oraciones/): Los tres pasos de Say&Go: palabras sueltas, después dos palabras con elección por imágenes, después oraciones cortas, con ayuda en sílabas en vez de "mal".
+- [Diez minutos por día: una rutina de inglés para niños de 4 a 7](https://sayandgo.app/about/es/articulos/rutina-de-ingles-de-10-minutos-por-dia/): Un plan semanal simple para padres ocupados: diez minutos para hablar, dos frases en casa, una muestra el fin de semana y qué hacer en los días malos.
 
 ### Bahasa Indonesia
 - [Cara mengajar bahasa Inggris anak 4 tahun yang belum bisa membaca](https://sayandgo.app/about/id/artikel/cara-mengajar-bahasa-inggris-anak-4-tahun/): Panduan praktis untuk orang tua: anak kecil belajar bahasa Inggris dengan mendengar dan bicara, lewat gambar, latihan singkat setiap hari, tanpa membaca.
@@ -66,8 +66,8 @@
 ## Facts
 - Teaching steps: single words → two-word phrases → whole sentences; adaptive level (Auto); spaced review; hints fade to picture only; slow model and syllables instead of "wrong".
 - Content: 40 islands of everyday English, Christmas islands, 4 castles with big bosses, Buddy the puppy, My Island (feed animals, build homes by voice), secret world of letters, magic wand; one or two players. For ages 7+, a night City reached by cable car: a metro map with 30 stations of real-life situations (bakery, doctor, bus, airport...); the stations are closed for now and open later.
-- Parents' section in English, Español (Argentina), Português (Brasil), Русский, 简体中文.
-- Privacy: no accounts, no ads, no cookies; the game never records or stores audio. In a recent Chrome it installs the browser's English speech pack (about 60 MB, once) and recognises speech on the device, sending nothing online; elsewhere the browser's standard speech service is used.
+- Parents' section in English, Español, Português (Brasil), Русский, 简体中文.
+- Privacy: no accounts, no ads, no cookies; the game never records or stores audio. In a recent Chrome it installs the browser's English speech pack (about 60 MB, once) and recognizes speech on the device, sending nothing online; elsewhere the browser's standard speech service is used.
 - Works without internet after the first visit (a progressive web app; progress is saved on the device). In a recent Chrome, after the English speech pack is installed, even speech recognition works offline; in other browsers speaking needs a connection. Installs via Add to Home screen, no app store.
 - Contact: hello@sayandgo.app · WhatsApp group: https://chat.whatsapp.com/CFPca73gsOlG90FP26WIvW · Telegram: https://t.me/sayandgo
 
@@ -79,8 +79,8 @@
 - **What if my child is shy or stays silent?** Nothing is ever marked wrong. The narrator repeats the word slowly, then in small pieces, then praises the try and moves on. For the very first days there is an “Any sound” setting where every sound counts.
 - **How long should my child play?** Short and often works best, about 10 minutes a day. After 12 minutes of play the game suggests a stretch, and the pause button is always on screen.
 - **Does Say&Go replace a tutor?** No, and it doesn’t promise to. A tutor explains and talks with your child. Say&Go adds what is usually missing: speaking out loud for 10 minutes every day, without shyness and for free. Many families use both.
-- **Is my child’s voice recorded?** No. The game never records, stores or uploads audio, and the microphone is on only while the game waits for an answer. When the browser supports on-device recognition (a recent Chrome), the game downloads the English speech pack once (about 60 MB) and from then on speech is recognised on the device itself, so nothing is sent online. In other browsers, or until the pack is ready, speech is turned into text by the browser’s standard speech service (for example Google in Chrome or Apple in Safari).
-- **What will I see as a parent?** Phrases spoken today and a daily goal, words said aloud, the share right the first time, words said without hints, words to practise together, words said with confidence, phrases to use at home, and a picture card to share with family.
+- **Is my child’s voice recorded?** No. The game never records, stores or uploads audio, and the microphone is on only while the game waits for an answer. When the browser supports on-device recognition (a recent Chrome), the game downloads the English speech pack once (about 60 MB) and from then on speech is recognized on the device itself, so nothing is sent online. In other browsers, or until the pack is ready, speech is turned into text by the browser’s standard speech service (for example Google in Chrome or Apple in Safari).
+- **What will I see as a parent?** Phrases spoken today and a daily goal, words said aloud, the share right the first time, words said without hints, words to practice together, words said with confidence, phrases to use at home, and a picture card to share with family.
 - **Do I need an account? Are there ads?** No account and no ads. Progress is saved on your device, in the browser.
 - **Does it work offline?** Yes. After the first visit the game opens without internet. In a recent Chrome, once the English speech pack is downloaded, speech recognition works offline too; in other browsers speaking needs a connection.
 - **Which devices does it work on?** A phone, tablet or computer with a microphone and a browser with speech recognition. Chrome on Android is recommended. You can install it with “Add to Home screen”.
