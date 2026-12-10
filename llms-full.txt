@@ -6,6 +6,7 @@
 - [About Say&Go (English)](https://sayandgo.app/about/): what the game is, how a child plays, teaching method, privacy, partners, FAQ
 - [Sobre o Say&Go (Português, Brasil)](https://sayandgo.app/about/pt-br/)
 - [Sobre Say&Go (Español, Argentina)](https://sayandgo.app/about/es-ar/)
+- [Tentang Say&Go (Bahasa Indonesia)](https://sayandgo.app/about/id/)
 - [Play the game](https://sayandgo.app/)
 - [Privacy policy](https://sayandgo.app/privacy.html)
 - [Articles for parents](https://sayandgo.app/about/articles/): practical guides about English for children aged 4 to 7

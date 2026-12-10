@@ -6,6 +6,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://sayandgo.app/about/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sayandgo.app/about/pt-br/"/>
     <xhtml:link rel="alternate" hreflang="es-AR" href="https://sayandgo.app/about/es-ar/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://sayandgo.app/about/id/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sayandgo.app/about/"/>
   </url>
   <url>
@@ -14,6 +15,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://sayandgo.app/about/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sayandgo.app/about/pt-br/"/>
     <xhtml:link rel="alternate" hreflang="es-AR" href="https://sayandgo.app/about/es-ar/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://sayandgo.app/about/id/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sayandgo.app/about/"/>
   </url>
   <url>
@@ -22,6 +24,16 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://sayandgo.app/about/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sayandgo.app/about/pt-br/"/>
     <xhtml:link rel="alternate" hreflang="es-AR" href="https://sayandgo.app/about/es-ar/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://sayandgo.app/about/id/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sayandgo.app/about/"/>
+  </url>
+  <url>
+    <loc>https://sayandgo.app/about/id/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sayandgo.app/about/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://sayandgo.app/about/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="es-AR" href="https://sayandgo.app/about/es-ar/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://sayandgo.app/about/id/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sayandgo.app/about/"/>
   </url>
   <url>
