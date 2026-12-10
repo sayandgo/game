@@ -411,3 +411,27 @@ main{overflow-x:clip}
 @media (max-width:820px){.hero h1{font-size:clamp(28px,7.6vw,34px)}.hsub{font-size:18px}}
 @media (max-width:420px){.rd-steps{font-size:16px;gap:8px 10px}.rd-steps li span{font-size:20px}.rd-steps li+li:before{margin-right:4px}}
 @media (max-width:430px){.langs{gap:0}.langs a{padding:6px 4px;min-width:26px;font-size:13px}.play{padding:9px 12px;font-size:14px}.top .wrap{gap:6px}}@media (max-width:360px){.logo span{display:none}}
+/* tutor or game? */
+.cmp{padding:34px 0 6px}
+.cmp h2{max-width:20em}
+.cmp-wrap{overflow-x:auto;margin:14px 0 6px;border-radius:18px;box-shadow:5px 5px 0 var(--ink)}
+.cmp table{border-collapse:collapse;width:100%;background:#fff;font:500 16px/1.45 var(--sans);min-width:560px}
+.cmp th,.cmp td{padding:14px 16px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+.cmp thead th{background:var(--ink);color:#fff;font-weight:800}
+.cmp thead th:last-child{background:var(--red)}
+.cmp tbody th{font-weight:800;width:24%}
+.cmp td.sg{background:#fff7d6;font-weight:700}
+.cmp tbody tr:last-child th,.cmp tbody tr:last-child td{border-bottom:0}
+.mi-num{font:700 18px/1.5 var(--sans);color:var(--ink);background:#fff7d6;border-left:6px solid var(--yellow);border-radius:0 12px 12px 0;padding:12px 16px;max-width:46em}
+@media (max-width:820px){.cmp table{font-size:14.5px;min-width:0}.cmp th,.cmp td{padding:10px 10px}.cmp tbody th{width:30%}}
+/* why 4 to 7: research and what the game does with it */
+.sci{padding:36px 0 8px}
+.sci-list{list-style:none;padding:0;margin:18px 0 10px;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.sci-list li{background:#fff;border-radius:18px;padding:18px 18px 16px;box-shadow:4px 4px 0 var(--ink);display:flex;flex-direction:column}
+.sci-list .ico{font-size:34px;line-height:1}
+.sci-list b{font:800 18px/1.25 var(--sans);margin:10px 0 6px}
+.sci-list p{margin:0;font-size:15.5px;line-height:1.5;color:var(--soft)}
+.sci-list p.sg{margin-top:auto;padding-top:12px;color:var(--ink);font:700 14.5px/1.45 var(--sans);border-top:2px dashed var(--line);margin-top:12px}
+.sci .small a{color:var(--blue)}
+@media (max-width:1000px){.sci-list{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.sci-list{grid-template-columns:1fr}}
