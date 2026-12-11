@@ -27,8 +27,8 @@ jobs:
           URLS=$(echo "$FILES" | grep -E '(^|/)index\.html$|^privacy\.html$|^about/articles/feed\.xml$' | grep -v '^\.github' | sed -E 's#(^|/)index\.html$#\1#; s#^#https://sayandgo.app/#' | sort -u)
           if echo "$FILES" | grep -q '^sitemap\.xml$'; then URLS=$(printf '%s\nhttps://sayandgo.app/sitemap.xml' "$URLS"); fi
           URLS=$(echo "$URLS" | grep -v '^$' | head -9000)
-          echo "$URLS"
-          echo "$URLS" > urls.txt
+          printf '%s\n' "$URLS" | grep -E '^https://sayandgo\.app/[^[:space:]]*$' > urls.txt || true
+          cat urls.txt
       - name: Wait for GitHub Pages
         run: sleep 150
       - name: Send to IndexNow
