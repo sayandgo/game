@@ -639,3 +639,9 @@ footer .refs a{color:var(--soft)}
 @media (min-width:701px){.world-gal{grid-template-columns:repeat(4,1fr)}}
 .city-soon{font:800 22px var(--sans);text-align:center;margin:18px 0 0}.city-soon span{color:var(--blue)}
 .clip>*:nth-child(n+2){display:none!important}
+
+.mi-big{font-size:clamp(28px,4.4vw,46px)!important;line-height:1.18!important;max-width:980px}
+.mi-more{max-width:760px;margin-top:18px}.mi-more h3{font-size:24px;margin:0 0 10px}.mi-more p{margin:0 0 12px;font-size:18px;line-height:1.6}
+.mi-more.clip{display:none}
+.mi-btn{margin:16px 0 0}
+@media (max-width:420px){.navl+.langs{margin-left:auto}}
