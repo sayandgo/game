@@ -1,0 +1,30 @@
+# Say&Go: sobre o jogo (Português, Brasil)
+
+> O Say&Go é um jogo de voz gratuito em que crianças de 4 a 7 anos aprendem inglês falando: o herói só segue quando a criança diz a palavra em voz alta. Missão: facilitar a comunicação no mundo todo e construir um mundo mais inteligente, conectado e com mais oportunidades, começando pelas crianças.
+
+This file covers https://sayandgo.app/about/pt-br/. Índice principal do site: https://sayandgo.app/llms.txt
+
+## Páginas
+- [Sobre o Say&Go: como a criança joga, método, privacidade, missão e história, dúvidas](https://sayandgo.app/about/pt-br/)
+- [Kit de imprensa](https://sayandgo.app/about/pt-br/imprensa/)
+- [Política de privacidade](https://sayandgo.app/about/pt-br/privacidade/)
+- [Pitch deck e roadmap](https://sayandgo.app/about/pt-br/pitch/)
+- [Histórico de versões (em inglês)](https://sayandgo.app/about/changelog/)
+- [Jogar](https://sayandgo.app/)
+
+## Artigos para pais (cópias em Markdown terminam em index.md)
+- [Como ensinar inglês para uma criança de 4 anos que ainda não lê](https://sayandgo.app/about/pt-br/artigos/como-ensinar-ingles-para-crianca-de-4-anos/index.md): Guia prático para pais: como crianças pequenas aprendem inglês ouvindo e falando, com imagens, prática curta todo dia e sem precisar ler ou escrever.
+- [Por que a criança deve falar inglês em voz alta, e não só tocar](https://sayandgo.app/about/pt-br/artigos/por-que-a-crianca-deve-falar-ingles-em-voz-alta/index.md): Tocar na imagem certa treina o reconhecimento. Falar a palavra constrói a fala. Veja por que praticar com a voz importa para crianças que aprendem inglês.
+- [Como escolher um aplicativo de inglês para crianças: checklist](https://sayandgo.app/about/pt-br/artigos/como-escolher-aplicativo-de-ingles-para-criancas/index.md): Checklist para pais de crianças de 3 a 7 anos: fala, imagens em vez de leitura, sessões curtas, sem anúncios, privacidade, uso offline e progresso real.
+- [Repetição espaçada para crianças: como as palavras em inglês ficam](https://sayandgo.app/about/pt-br/artigos/repeticao-espacada-para-criancas/index.md): Por que as crianças esquecem palavras novas, como a revisão espaçada resolve isso e como um jogo repete as palavras difíceis após 1, 2, 4, 8 e 16 rodadas.
+- [Criança tímida não quer falar inglês? 7 ideias que ajudam](https://sayandgo.app/about/pt-br/artigos/crianca-timida-nao-quer-falar-ingles/index.md): Muitas crianças pequenas entendem inglês, mas não falam uma palavra. Sete ideias sem pressão para os pais, de esperar em silêncio a deixar qualquer som valer.
+- [Inglês em casa quando os pais não falam bem inglês](https://sayandgo.app/about/pt-br/artigos/ingles-em-casa-quando-os-pais-nao-falam-ingles/index.md): Você não precisa de um bom inglês para ajudar seu filho. Guia para pais no Brasil e em outros países: o que fazer, o que deixar para o jogo e como torcer.
+- [Jogo de inglês para crianças que funciona sem internet](https://sayandgo.app/about/pt-br/artigos/jogo-de-ingles-para-criancas-sem-internet/index.md): Como um jogo no navegador funciona sem internet, o que ainda precisa de conexão e como preparar o Say&Go para viagens sem Wi-Fi ou com internet fraca.
+- [Privacidade em apps infantis: microfone, contas e anúncios](https://sayandgo.app/about/pt-br/artigos/privacidade-em-apps-infantis-checklist/index.md): O que conferir antes de deixar um app ouvir seu filho: gravações de voz, contas, anúncios, rastreadores e onde fica o progresso. Com as respostas do Say&Go.
+- [Das palavras às frases: como crianças pequenas constroem o inglês](https://sayandgo.app/about/pt-br/artigos/das-palavras-as-frases/index.md): Os três passos do Say&Go: palavras soltas, depois duas palavras com escolha por imagens, depois frases curtas, com ajuda em sílabas em vez de "errado".
+- [Dez minutos por dia: uma rotina de inglês para crianças de 4 a 7](https://sayandgo.app/about/pt-br/artigos/rotina-de-ingles-de-10-minutos-por-dia/index.md): Um plano semanal simples para pais ocupados: dez minutos de fala, duas frases em casa, uma apresentação no fim de semana e o que fazer nos dias ruins.
+- [Por que fazemos o Say&Go: a história de uma mãe e uma missão](https://sayandgo.app/about/pt-br/artigos/por-que-fazemos-o-say-and-go/index.md): Como uma mãe de três criou um jogo de voz para os filhos falarem inglês, e por que o Say&Go quer que toda criança com celular pratique falar todo dia.
+
+## Optional
+- [Índice principal do site](https://sayandgo.app/llms.txt)
+- [Texto completo dos artigos em inglês](https://sayandgo.app/llms-full.txt)

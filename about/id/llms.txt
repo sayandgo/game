@@ -1,0 +1,30 @@
+# Say&Go: tentang game ini (Bahasa Indonesia)
+
+> Say&Go adalah game suara gratis tempat anak usia 4 sampai 7 tahun belajar bahasa Inggris dengan berbicara: tokohnya baru maju setelah anak mengucapkan katanya dengan suara. Misi: membuat komunikasi mudah di seluruh dunia dan membangun dunia yang lebih cerdas, terhubung dan berdaya, dimulai dari anak-anak.
+
+This file covers https://sayandgo.app/about/id/. Indeks utama situs: https://sayandgo.app/llms.txt
+
+## Halaman
+- [Tentang Say&Go: cara anak bermain, metode, privasi, misi dan kisah, tanya jawab](https://sayandgo.app/about/id/)
+- [Kit pers](https://sayandgo.app/about/id/pers/)
+- [Kebijakan privasi](https://sayandgo.app/about/id/privasi/)
+- [Pitch deck dan roadmap (bahasa Inggris)](https://sayandgo.app/about/pitch/)
+- [Riwayat versi (bahasa Inggris)](https://sayandgo.app/about/changelog/)
+- [Main](https://sayandgo.app/)
+
+## Artikel untuk orang tua (salinan Markdown berakhiran index.md)
+- [Cara mengajar bahasa Inggris anak 4 tahun yang belum bisa membaca](https://sayandgo.app/about/id/artikel/cara-mengajar-bahasa-inggris-anak-4-tahun/index.md): Panduan praktis untuk orang tua: anak kecil belajar bahasa Inggris dengan mendengar dan bicara, lewat gambar, latihan singkat setiap hari, tanpa membaca.
+- [Kenapa anak harus mengucapkan bahasa Inggris, bukan hanya mengetuk](https://sayandgo.app/about/id/artikel/kenapa-anak-harus-mengucapkan-bahasa-inggris/index.md): Mengetuk gambar yang benar melatih pengenalan. Mengucapkan kata membangun kemampuan bicara. Kenapa latihan dengan suara penting bagi anak.
+- [Cara memilih aplikasi bahasa Inggris untuk anak: checklist 10 poin](https://sayandgo.app/about/id/artikel/cara-memilih-aplikasi-bahasa-inggris-anak/index.md): Checklist untuk orang tua anak 3 sampai 7 tahun: bicara, gambar alih-alih bacaan, sesi singkat, tanpa iklan, privasi, bisa offline dan kemajuan yang nyata.
+- [Pengulangan berjarak untuk anak: agar kata bahasa Inggris melekat](https://sayandgo.app/about/id/artikel/pengulangan-berjarak-untuk-anak/index.md): Kenapa anak melupakan kata baru, bagaimana pengulangan berjarak mengatasinya, dan bagaimana game memunculkan lagi kata sulit setelah 1, 2, 4, 8 dan 16 putaran.
+- [Anak pemalu tidak mau bicara bahasa Inggris? 7 ide yang membantu](https://sayandgo.app/about/id/artikel/anak-pemalu-tidak-mau-bicara-bahasa-inggris/index.md): Banyak anak paham bahasa Inggris tapi tidak mau bicara. Tujuh ide tanpa tekanan, dari menunggu dalam diam sampai membiarkan suara apa saja dihitung.
+- [Bahasa Inggris di rumah saat orang tua tidak fasih](https://sayandgo.app/about/id/artikel/bahasa-inggris-di-rumah-saat-orang-tua-tidak-fasih/index.md): Anda tidak perlu bahasa Inggris yang bagus untuk membantu anak. Panduan untuk orang tua di Indonesia: apa yang dilakukan dan apa yang diserahkan ke game.
+- [Game bahasa Inggris untuk anak yang bisa dimainkan tanpa internet](https://sayandgo.app/about/id/artikel/game-bahasa-inggris-anak-tanpa-internet/index.md): Bagaimana game di browser bisa berjalan tanpa internet, apa yang masih butuh koneksi, dan cara menyiapkan Say&Go untuk perjalanan tanpa Wi-Fi atau sinyal lemah.
+- [Privasi aplikasi belajar anak: mikrofon, akun dan iklan](https://sayandgo.app/about/id/artikel/privasi-aplikasi-anak-checklist/index.md): Yang perlu dicek sebelum membiarkan aplikasi mendengar anak Anda: rekaman suara, akun, iklan, pelacak dan tempat kemajuan disimpan. Dengan jawaban dari Say&Go.
+- [Dari kata ke kalimat: cara anak kecil membangun bahasa Inggris](https://sayandgo.app/about/id/artikel/dari-kata-ke-kalimat/index.md): Tiga langkah di Say&Go: kata tunggal, lalu dua kata dengan pilihan gambar, lalu kalimat pendek, dengan bantuan per suku kata, bukan tanda "salah".
+- [Sepuluh menit sehari: rutinitas bahasa Inggris untuk anak 4 sampai 7](https://sayandgo.app/about/id/artikel/rutinitas-bahasa-inggris-10-menit-sehari/index.md): Rencana mingguan sederhana untuk orang tua sibuk: sepuluh menit bicara, dua frasa di rumah, unjuk kemampuan di akhir pekan, dan saat hari terasa berat.
+- [Mengapa kami membuat Say&Go: kisah seorang ibu dan sebuah misi](https://sayandgo.app/about/id/artikel/mengapa-kami-membuat-say-and-go/index.md): Bagaimana seorang ibu tiga anak membuat game suara agar anak-anaknya bisa bicara bahasa Inggris, dan mengapa Say&Go ingin setiap anak berlatih bicara tiap hari.
+
+## Optional
+- [Indeks utama situs](https://sayandgo.app/llms.txt)
+- [Teks lengkap artikel bahasa Inggris](https://sayandgo.app/llms-full.txt)

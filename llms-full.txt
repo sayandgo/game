@@ -21,6 +21,7 @@ Say&Go was created by Julia S., a mother of three, with co-founder and CTO Alex 
 - [Artículos para padres (Español)](https://sayandgo.app/about/es/articulos/)
 - [Artikel untuk orang tua (Bahasa Indonesia)](https://sayandgo.app/about/id/artikel/)
 - [Full text for language models](https://sayandgo.app/llms-full.txt)
+- Section files: [English](https://sayandgo.app/about/llms.txt), [Português](https://sayandgo.app/about/pt-br/llms.txt), [Español](https://sayandgo.app/about/es/llms.txt), [Bahasa Indonesia](https://sayandgo.app/about/id/llms.txt); every article also has a Markdown copy at its URL + index.md
 
 ## Articles
 - [How to teach English to a 4-year-old who can't read yet](https://sayandgo.app/about/articles/teach-english-to-a-4-year-old/): A practical guide for parents: how preschoolers pick up English by hearing and saying words, with pictures, short daily practice and no reading or writing.
