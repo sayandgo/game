@@ -92,6 +92,7 @@ body.present .sl{display:none;border-radius:0;box-shadow:none}body.present .sl.c
  body:not(.present) .rm-cell{min-height:0}
  body:not(.present) .rm-cell::before{content:attr(data-q);display:block;font:600 22px 'Fredoka',sans-serif;color:#CC3229;margin-bottom:4px}
  body:not(.present) .rm-cell.rm-now::before{color:#2B2340}
+ body:not(.present) .rm-cell.rm-now{grid-column:1/-1}
  body:not(.present) .vis{grid-template-columns:1fr!important}
  body:not(.present) .vis p:not(.vi-ic){font-size:28px}
  body:not(.present) .sc>section::after{bottom:22px;right:30px}
