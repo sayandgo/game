@@ -570,12 +570,9 @@ footer .refs a{color:var(--soft)}
 .story-media:has(>:only-child){grid-template-columns:minmax(0,400px);justify-content:center}
 .story-media video{height:auto;aspect-ratio:540/676}
 #partners{position:relative}
-.wave{float:right;width:118px;height:auto;margin:-6px 14px 0 24px;filter:drop-shadow(0 6px 10px #2b214026);rotate:3deg}
 #partners .inv{clear:both}
-@media (max-width:700px){.wave{float:none;display:block;width:120px;margin:10px auto 0;rotate:0deg}}
 .story-media .sticker{width:100%!important;max-width:none!important;justify-self:stretch!important}
 .story-media img{width:100%;height:auto;aspect-ratio:649/860}
-.wave{aspect-ratio:193/497}
 .mailbox.join{margin:22px 0 0}
 .story-photo img{height:auto;aspect-ratio:1033/775}
 .story-grid .story-photo{width:100%;box-sizing:border-box;justify-self:stretch}
@@ -645,3 +642,16 @@ footer .refs a{color:var(--soft)}
 .mi-more.clip{display:none}
 .mi-btn{margin:16px 0 0}
 @media (max-width:420px){.navl+.langs{margin-left:auto}}
+
+/* Julia's story edits 2026-12-11 */
+.st-head{display:flex;align-items:center;gap:14px;justify-content:space-between}
+.st-head h2{margin:0}
+.st-wave{flex:none;width:64px;height:auto;aspect-ratio:193/497;filter:drop-shadow(0 4px 8px #2b214026);rotate:3deg}
+.story-end{max-width:620px;margin:26px auto 0}
+.story-end .story-photo{rotate:-2deg}
+.cafe-solo{display:block;width:min(340px,80%)!important;max-width:none!important;margin:10px auto 40px!important}
+.cafe-solo img{width:100%;height:auto;aspect-ratio:649/860}
+.cafe-solo figcaption{text-align:center}
+@media (max-width:700px){.part{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin:20px -20px;padding:4px 20px 14px;-webkit-overflow-scrolling:touch}
+ .part article{flex:0 0 78%;scroll-snap-align:center}}
+@media (max-width:420px){.st-wave{width:52px}}
