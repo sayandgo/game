@@ -25,7 +25,7 @@ The hero runs, and the child's voice moves the adventure on: first single words,
 ## For parents
 
 - A separate section behind a small sum: today's phrases to say at home, progress and settings.
-- Available in English, Español (Argentina), Português (Brasil), Русский and 简体中文. The child's side stays in English.
+- Available in English, Español, Português (Brasil), Bahasa Indonesia and 简体中文. The child's side stays in English.
 - No accounts and no ads. Progress is saved on your device.
 - Speech is recognised by your browser's speech service. See the [privacy policy](https://sayandgo.app/privacy.html).
 
