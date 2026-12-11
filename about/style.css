@@ -241,7 +241,7 @@ footer .row a{display:inline-block;padding:3px 4px;min-width:28px;text-align:cen
 .doo{position:absolute;color:var(--yellow);font-size:34px;line-height:1;text-shadow:2px 2px 0 var(--ink);pointer-events:none;animation:tw 3.2s ease-in-out infinite;z-index:2}
 .d1{left:-2%;top:2%}.d2{left:52%;top:-4%;color:var(--red);font-size:26px;animation-delay:1s}.d3{left:44%;bottom:6%;color:var(--blue);font-size:24px;animation-delay:2s}
 .chip-f{position:absolute;font:900 18px var(--sans);background:#fff;border:3px solid var(--ink);border-radius:16px;padding:6px 14px;box-shadow:3px 3px 0 var(--ink);white-space:nowrap;z-index:3;pointer-events:none;animation:popin .5s .6s both,bob 5s 1.1s ease-in-out infinite}
-.c1{left:4%;top:-6%;rotate:-6deg}
+.c1{left:4%;top:1%;rotate:-6deg}
 .c2{left:40%;top:62%;background:var(--yellow);rotate:5deg;animation-delay:1s,1.5s}
 .hero.off .tablet,.hero.off .phone,.hero.off .doo,.hero.off .chip-f,.say.off .say-row{animation-play-state:paused}
 /* h1: the yellow marker sweeps in */
