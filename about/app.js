@@ -91,3 +91,11 @@ b.addEventListener('click',function(){f.classList.add('playing');var p=v.play();
 document.querySelectorAll('.more-btn').forEach(function(b){var l=document.getElementById(b.getAttribute('aria-controls'));if(!l)return;
  function set(open){l.classList.toggle('clip',!open);b.setAttribute('aria-expanded',open);b.textContent=open?b.dataset.less:b.dataset.more;}
  b.hidden=false;set(false);b.addEventListener('click',function(){var o=l.classList.contains('clip');set(o);if(!o)l.scrollIntoView({block:'nearest'});});});
+
+/* load the mission heading font only when the block is about to be seen (keeps it off the first screen) */
+(function(){var m=document.querySelector('.mi-band');if(!m)return;if(!('IntersectionObserver' in window)){m.classList.add('fx');return;}
+ var o=new IntersectionObserver(function(en){if(en[0].isIntersecting){m.classList.add('fx');o.disconnect();}},{rootMargin:'900px 0px'});o.observe(m);})();
+
+/* changelog: version 1 loads into a frame only on tap */
+(function(){var b=document.querySelector('.v1-play');if(!b)return;b.addEventListener('click',function(){var box=document.getElementById('v1frame'),f=document.createElement('iframe');
+ f.src=b.dataset.src;f.title='Say&Go version 1';f.setAttribute('allow','microphone; fullscreen');f.setAttribute('loading','lazy');box.textContent='';box.classList.add('on');box.appendChild(f);f.focus();});})();

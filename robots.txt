@@ -2,6 +2,7 @@
 # We want parents who ask an assistant about English for young children to find accurate facts about Say&Go.
 User-agent: *
 Allow: /
+Disallow: /about/changelog/v1/
 
 User-agent: Googlebot
 User-agent: Bingbot
@@ -20,5 +21,7 @@ User-agent: Perplexity-User
 User-agent: DuckAssistBot
 User-agent: CCBot
 Allow: /
+Disallow: /about/changelog/v1/
+
 
 Sitemap: https://sayandgo.app/sitemap.xml
