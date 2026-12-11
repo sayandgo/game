@@ -107,6 +107,10 @@
     <xhtml:link rel="alternate" hreflang="id" href="https://sayandgo.app/about/id/privasi/"/>
   </url>
   <url>
+    <loc>https://sayandgo.app/about/changelog/</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
     <loc>https://sayandgo.app/about/press/</loc>
     <lastmod>2026-12-11</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://sayandgo.app/about/press/"/>

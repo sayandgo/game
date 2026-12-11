@@ -1,6 +1,6 @@
 # Say&Go
 
-> Say&Go is a voice-driven English adventure game created by Julia, a mother of three, after her own children struggled to speak English in a new country. It is a game for young children (about 4–7) that runs in the web browser at https://sayandgo.app/. The hero only moves when the child says the English word, phrase or sentence out loud. No accounts, no ads; progress stays on the device.
+> Say&Go is a voice-driven English adventure game created by Yulia, a mother of three, after her own children struggled to speak English in a new country. It is a game for young children (about 4–7) that runs in the web browser at https://sayandgo.app/. The hero only moves when the child says the English word, phrase or sentence out loud. No accounts, no ads; progress stays on the device.
 
 ## Pages
 - [About Say&Go (English)](https://sayandgo.app/about/): what the game is, how a child plays, teaching method, privacy, partners, FAQ
