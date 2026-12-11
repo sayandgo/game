@@ -87,3 +87,7 @@ b.addEventListener('click',function(){f.classList.add('playing');var p=v.play();
     fetch(a.pathname).then(function(r){return r.text();}).then(function(t){var d=new DOMParser().parseFromString(t,'text/html');var art=d.querySelector('article.priv');
       if(!art){location.href=a.href;return;}body.innerHTML=art.innerHTML;body.scrollTop=0;body.focus();}).catch(function(){location.href=a.href;});});
 })();
+/* collapsible lists (method, promises): show the first item, a button opens all (without JS everything stays open) */
+document.querySelectorAll('.more-btn').forEach(function(b){var l=document.getElementById(b.getAttribute('aria-controls'));if(!l)return;
+ function set(open){l.classList.toggle('clip',!open);b.setAttribute('aria-expanded',open);b.textContent=open?b.dataset.less:b.dataset.more;}
+ b.hidden=false;set(false);b.addEventListener('click',function(){var o=l.classList.contains('clip');set(o);if(!o)l.scrollIntoView({block:'nearest'});});});
