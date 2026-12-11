@@ -1,14 +1,17 @@
-const V='sayandgo-v14.4',CORE=['privacy.html','manifest.webmanifest','icon4-192.png','notify-192.png','notify-badge-96.png'],WAIT=3500,DEAD=30000,LAST=60000;
+const V='sayandgo-v14.5',CORE=['privacy.html','manifest.webmanifest','icon4-192.png','notify-192.png','notify-badge-96.png'],WAIT=3500,DEAD=30000,LAST=60000;
 /* the page is fetched once and kept under both of its names; the large icons are the phone's business, not the cache's.
    'no-cache' asks the server whether anything changed instead of downloading it all again */
 const fresh=u=>new Request(u,{cache:'no-cache'});
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>fetch(fresh('./')).then(res=>{if(!res.ok)throw new Error('no page');
   return Promise.all([c.put('index.html',res.clone()),c.put('./',res),c.addAll(CORE.map(fresh))]);})).then(()=>self.skipWaiting()));});
-self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==V&&k!==NOTE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()));});
+/* word pictures (e/*.webp) live in a cache of their own that outlives versions: raise PICS when a picture changes */
+const PICS='sayandgo-pics-1';
+self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==V&&k!==NOTE&&k!==PICS).map(k=>caches.delete(k)))).then(()=>self.clients.claim()));});
 /* the network first, so a new version arrives at once; the saved copy when there is no network, when it is too slow
    to wait for, or when the server answers with an error */
 self.addEventListener('fetch',e=>{
   const r=e.request;if(r.method!=='GET'||new URL(r.url).origin!==location.origin)return;
+  if(/\/e\/[0-9a-f-]+\.webp$/.test(new URL(r.url).pathname)){const ac=new AbortController(),t=setTimeout(()=>ac.abort(),20000);e.respondWith(caches.open(PICS).then(c=>c.match(r).then(m=>m||fetch(r,{signal:ac.signal}).then(res=>{if(res.ok)c.put(r,res.clone()).catch(()=>{});return res;}))).finally(()=>clearTimeout(t)));return;}
   const page=r.mode==='navigate';
   const saved=()=>caches.match(r,{cacheName:V,ignoreSearch:page}).then(m=>m||(page?caches.match('index.html',{cacheName:V}):undefined)).catch(()=>undefined);
   let put=Promise.resolve();
