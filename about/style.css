@@ -775,3 +775,56 @@ footer .refs a{color:var(--soft)}
 .lv-dot{width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 3px #22c55e33}
 @media (max-width:600px){.lv-t{display:none}.livev{padding:4px 8px 4px 6px;font-size:12px;gap:5px}}
 @media (max-width:340px){.livev{display:none}}
+/* why now: more air, larger cards, the red line no longer sticks to the cards */
+.ages-mini{margin:30px 0 0;gap:18px}
+.ages-mini li{padding:22px 18px;font:800 17px/1.4 var(--sans);border-radius:20px}
+.ages-mini .ico{font-size:40px;margin-bottom:10px}
+.ages-big{margin:40px 0 6px}
+@media (max-width:560px){.ages-mini{grid-template-columns:1fr;gap:10px}.ages-mini li{display:flex;align-items:center;gap:14px;text-align:left;padding:14px 16px;font-size:16px}.ages-mini .ico{font-size:32px;margin:0;flex:none}.ages-big{margin-top:28px}}
+/* promises: icon cards; all six at once on wide screens */
+.promise ul{grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.promise li{padding:18px 18px 16px;background:#fbf7ee;border:2px solid #2b234018;border-radius:18px;display:flex;flex-direction:column;gap:6px}
+.promise li:before{content:none}
+.promise .pr-ico{font-size:30px;line-height:1}
+.promise li b{font-size:17px}
+.promise .pr-t{font-size:15.5px;line-height:1.5}
+@media (min-width:821px){#promise-list.clip>*{display:flex!important;max-height:none!important;-webkit-mask-image:none!important;mask-image:none!important;pointer-events:auto!important}.more-btn[aria-controls="promise-list"]{display:none!important}}
+@media (max-width:820px){.promise ul{grid-template-columns:1fr;gap:10px}.promise li{flex-direction:row;flex-wrap:wrap;align-items:center;column-gap:12px}.promise .pr-ico{font-size:26px}.promise .pr-t{flex-basis:100%}}
+@media (max-width:820px){#promise-list.clip>*:nth-child(2){display:flex!important}}
+/* final call: the hero in front of the rainbow castle beside the text */
+.fin{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:40px;align-items:center;text-align:left;padding:60px 0 30px}
+.fin h2{margin:0 0 10px}
+.fin-art{margin:0;rotate:3deg;width:100%;box-sizing:border-box}
+.fin-art img{display:block;width:100%;height:auto;aspect-ratio:560/550;border-radius:16px}
+@media (max-width:820px){.fin{grid-template-columns:1fr;gap:22px;text-align:center;padding:40px 0 20px}.fin-art{order:-1;width:62%;max-width:240px;justify-self:center}}
+/* footer: the logo above the motto */
+footer .ft-logo .wm{display:block;width:150px;height:auto}
+footer .ft-logo+.hand{margin-top:2px}
+/* offline: no extra empty band above the heading */
+.offline .sec-head{padding-top:0}
+@media (min-width:821px){#promise-list.clip>li:nth-child(n){display:flex!important}}
+/* why now: an age ruler 1-12 with the 4-7 window lit, and coloured cards */
+.age-scale{position:relative;margin:30px 0 6px;padding:0 0 4px}
+.as-row{display:grid;grid-template-columns:repeat(12,1fr);height:58px;background:repeating-linear-gradient(90deg,#2b234014 0 2px,transparent 2px calc(100%/12));border-radius:16px;background-color:#fff;border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink);overflow:hidden}
+.as-band{grid-column:4/8;display:flex;align-items:center;justify-content:center;gap:10px;background:var(--yellow);border-left:2px solid var(--ink);border-right:2px solid var(--ink);font:800 15px/1.2 var(--sans);color:var(--ink);padding:0 10px;text-align:center}
+.as-band b{font:900 24px var(--sans);flex:none}
+.as-ticks{list-style:none;margin:6px 0 0;padding:0;display:grid;grid-template-columns:repeat(12,1fr);font:800 14px var(--sans);color:var(--soft);text-align:center}
+.as-ticks li:nth-child(n+4):nth-child(-n+7){color:var(--ink);font-weight:900}
+.as-cap{position:absolute;right:0;bottom:-18px;font:700 12px var(--sans);color:var(--soft);text-transform:uppercase;letter-spacing:.08em}
+.ages-mini li:nth-child(1){background:#ffe4ec}.ages-mini li:nth-child(2){background:#fff3c4}.ages-mini li:nth-child(3){background:#dcefff}
+.ages-mini .ico{width:64px;height:64px;margin:0 auto 12px;border-radius:50%;background:#fff;border:2px solid var(--ink);display:flex;align-items:center;justify-content:center;font-size:34px;box-shadow:2px 2px 0 var(--ink)}
+@media (max-width:820px){.as-band{font-size:12px;gap:6px;flex-direction:column;justify-content:center;padding:4px}.as-band b{font-size:18px}.as-row{height:70px}}
+@media (max-width:560px){.as-band{font-size:11px}.ages-mini .ico{width:50px;height:50px;font-size:26px;margin:0}.as-ticks{font-size:12px}}
+/* promises: coloured icon cards beside the game's own Privacy tab */
+.pr-grid{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:34px;align-items:center;margin-top:6px}
+.promise ul{grid-template-columns:repeat(2,1fr);gap:14px}
+.promise li{background:#fff;border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink);padding:16px 16px 14px;gap:4px}
+.promise .pr-ico{width:48px;height:48px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:26px;border:2px solid var(--ink);margin-bottom:6px;flex:none}
+.promise li:nth-child(6n+1) .pr-ico{background:#ffe4ec}.promise li:nth-child(6n+2) .pr-ico{background:#fff3c4}.promise li:nth-child(6n+3) .pr-ico{background:#dcefff}
+.promise li:nth-child(6n+4) .pr-ico{background:#e3f8e6}.promise li:nth-child(6n+5) .pr-ico{background:#efe6ff}.promise li:nth-child(6n+6) .pr-ico{background:#ffe9d6}
+.pr-shot{margin:0;rotate:2.5deg;width:100%;box-sizing:border-box}
+.pr-shot img{display:block;width:100%;height:auto;aspect-ratio:420/909;border-radius:16px}
+@media (max-width:980px){.pr-grid{grid-template-columns:1fr}.pr-shot{width:60%;max-width:240px;justify-self:center;order:-1}}
+@media (max-width:820px){.promise ul{grid-template-columns:1fr}.promise .pr-ico{width:40px;height:40px;font-size:22px;margin:0}}
+@media (max-width:820px){.as-row{height:auto;min-height:70px}.as-band{padding:8px 4px}}
+@media (max-width:980px){.pr-shot{order:0;margin-top:6px}}
