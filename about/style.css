@@ -846,3 +846,8 @@ footer .ft-logo+.hand{margin-top:2px}
 .off-step p{font-size:15px;line-height:1.5}
 .off-note{margin-top:14px}
 @media (max-width:820px){.offline{padding:28px 20px 22px}}
+/* promises: cards only, three across on wide screens */
+@media (min-width:821px){.promise ul{grid-template-columns:repeat(3,1fr)}}
+/* folded method list on phones: the faded second card shows its whole number badge */
+@media (max-width:820px){.method.clip>article:nth-child(2){overflow:visible!important;max-height:none!important;height:84px;clip-path:inset(-40px -12px 0 -12px)}}
+@media (max-width:820px){.method.clip>article:nth-child(2){height:96px;padding-top:50px}.method.clip>article:nth-child(2) .num{top:10px}}

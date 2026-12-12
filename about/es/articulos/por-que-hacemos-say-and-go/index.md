@@ -64,13 +64,13 @@ Say&Go lo hacen **Julia S.**, fundadora y creadora, y **Alex Z.**, cofundador y 
 
 ## Hacia dónde vamos
 
-El próximo año queremos lanzar en Brasil, México e Indonesia, sumar más idiomas para los padres y trabajar con escuelas, preescolares y ONG, incluidos socios en África y el sur de Asia. El plan está en nuestro [roadmap (en inglés)](https://sayandgo.app/about/pitch/#a-roadmap).
+El próximo año queremos lanzar en Brasil, México e Indonesia, sumar más idiomas para los padres y trabajar con escuelas, preescolares y ONG, incluidos socios en África y el sur de Asia. El plan está en nuestro [hoja de ruta](https://sayandgo.app/about/es/pitch/#a-roadmap).
 
 ## Cómo puedes ayudar
 
 Buscamos programas de apoyo, fundaciones, ONG, escuelas y mecenas que compartan esta misión. Si quieres ayudar a que más niños hablen inglés con confianza:
 
-- revisa nuestro [pitch deck (en inglés)](https://sayandgo.app/about/pitch/) con el producto, la tracción y el plan;
+- revisa nuestro [pitch deck](https://sayandgo.app/about/es/pitch/) con el producto, la tracción y el plan;
 - escríbenos a [hello@sayandgo.app](mailto:hello@sayandgo.app);
 - comparte Say&Go con familias que lo puedan usar.
 

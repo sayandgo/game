@@ -64,13 +64,13 @@ Say&Go dibuat oleh **Julia S.**, pendiri dan pembuat, dan **Alex Z.**, salah sat
 
 ## Ke mana kami melangkah
 
-Tahun depan kami berencana meluncur di Brasil, Meksiko dan Indonesia, menambah bahasa untuk orang tua, dan bekerja sama dengan sekolah, PAUD dan LSM, termasuk mitra di Afrika dan Asia Selatan. Rencananya ada di [roadmap kami (bahasa Inggris)](https://sayandgo.app/about/pitch/#a-roadmap).
+Tahun depan kami berencana meluncur di Brasil, Meksiko dan Indonesia, menambah bahasa untuk orang tua, dan bekerja sama dengan sekolah, PAUD dan LSM, termasuk mitra di Afrika dan Asia Selatan. Rencananya ada di [peta jalan kami](https://sayandgo.app/about/id/pitch/#a-roadmap).
 
 ## Bagaimana Anda bisa membantu
 
 Kami mencari program hibah, yayasan, LSM, sekolah dan donatur yang sejalan dengan misi ini. Jika Anda ingin membantu lebih banyak anak bicara bahasa Inggris dengan percaya diri:
 
-- lihat [pitch deck kami (bahasa Inggris)](https://sayandgo.app/about/pitch/) tentang produk, traksi dan rencana;
+- lihat [pitch deck kami](https://sayandgo.app/about/id/pitch/) tentang produk, traksi dan rencana;
 - tulis ke [hello@sayandgo.app](mailto:hello@sayandgo.app);
 - bagikan Say&Go kepada keluarga yang bisa memakainya.
 

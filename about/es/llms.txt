@@ -8,7 +8,7 @@ This file covers https://sayandgo.app/about/es/. Índice principal del sitio: ht
 - [Acerca de Say&Go: cómo juega un niño, método, privacidad, misión e historia, preguntas](https://sayandgo.app/about/es/)
 - [Kit de prensa](https://sayandgo.app/about/es/prensa/)
 - [Política de privacidad](https://sayandgo.app/about/es/privacidad/)
-- [Pitch deck y roadmap (en inglés)](https://sayandgo.app/about/pitch/)
+- [Pitch deck y hoja de ruta](https://sayandgo.app/about/es/pitch/)
 - [Historial de versiones (en inglés)](https://sayandgo.app/about/changelog/)
 - [Jugar](https://sayandgo.app/)
 

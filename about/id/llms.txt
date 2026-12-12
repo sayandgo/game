@@ -8,7 +8,7 @@ This file covers https://sayandgo.app/about/id/. Indeks utama situs: https://say
 - [Tentang Say&Go: cara anak bermain, metode, privasi, misi dan kisah, tanya jawab](https://sayandgo.app/about/id/)
 - [Kit pers](https://sayandgo.app/about/id/pers/)
 - [Kebijakan privasi](https://sayandgo.app/about/id/privasi/)
-- [Pitch deck dan roadmap (bahasa Inggris)](https://sayandgo.app/about/pitch/)
+- [Pitch deck dan peta jalan](https://sayandgo.app/about/id/pitch/)
 - [Riwayat versi (bahasa Inggris)](https://sayandgo.app/about/changelog/)
 - [Main](https://sayandgo.app/)
 
