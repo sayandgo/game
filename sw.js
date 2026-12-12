@@ -1,4 +1,4 @@
-const V='sayandgo-v14.9',CORE=['privacy.html','manifest.webmanifest','icon4-192.png','notify-192.png','notify-badge-96.png'],WAIT=3500,DEAD=30000,LAST=60000;
+const V='sayandgo-v15.0',CORE=['privacy.html','manifest.webmanifest','icon4-192.png','notify-192.png','notify-badge-96.png'],WAIT=3500,DEAD=30000,LAST=60000;
 /* the page is fetched once and kept under both of its names; the large icons are the phone's business, not the cache's.
    'no-cache' asks the server whether anything changed instead of downloading it all again */
 const fresh=u=>new Request(u,{cache:'no-cache'});
