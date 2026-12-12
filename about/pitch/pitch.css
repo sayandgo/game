@@ -79,8 +79,22 @@ body.present .sl{display:none;border-radius:0;box-shadow:none}body.present .sl.c
  body:not(.present) .sc>section [style*="display:grid"]{grid-template-columns:1fr!important;gap:22px!important}
  body:not(.present) .sc>section [style*="display:flex"]{flex-direction:column!important;align-items:stretch!important;height:auto!important;gap:26px!important}
  body:not(.present) .sc>section [style*="width:"]:not(img):not(svg){max-width:100%!important}
- body:not(.present) .sc>section [style*="display:flex"]:has(> img.phone),body:not(.present) .sc>section [style*="display:flex"]:has(> div > img.phone),body:not(.present) .sc>section [style*="display:flex"]:has(> div > div > img.phone){flex-direction:row!important;flex-wrap:wrap;justify-content:center!important;align-items:flex-start!important;gap:18px!important}
+ body:not(.present) .sc>section [style*="display:flex"]:has(> img.phone:not(.wide)),body:not(.present) .sc>section [style*="display:flex"]:has(> div > img.phone:not(.wide)),body:not(.present) .sc>section [style*="display:flex"]:has(> div > div > img.phone:not(.wide)){flex-direction:row!important;flex-wrap:wrap;justify-content:center!important;align-items:flex-start!important;gap:18px!important}
  body:not(.present) .sc>section img.phone{width:190px!important;height:auto!important;border-width:4px;border-radius:26px;box-shadow:6px 6px 0 #2B2340}
+ body:not(.present) .sc>section div:has(> img.phone:not(.wide)){width:190px!important;flex:none!important}
+ body:not(.present) .sc>section div:has(> img.phone.wide){width:300px!important;margin:0 auto}
+ body:not(.present) .sc>section img.phone.wide{width:300px!important}
+ body:not(.present) .sc>section .pnum{flex-direction:row!important;align-items:center!important;flex-wrap:nowrap}
+ body:not(.present) .sc>section .pnum>p:last-child{flex:1}
+ body:not(.present) .sc>section .pnum[style*="space-between"]>p:last-child{flex:none}
+ body:not(.present) .sc>section .mbar>p:first-child{width:130px!important;flex:none}
+ body:not(.present) .sc>section .mbar>div{flex:none;zoom:.55}
+ body:not(.present) .sc>section .pnum>.pill{flex:0 0 auto!important;width:max-content!important;max-width:none!important}
+ body:not(.present) #compare section>div>div:first-child,body:not(.present) #compare section>div>div:last-child>div:first-child{display:none!important}
+ body:not(.present) #compare table{width:100%!important;font-size:19px!important;table-layout:fixed}
+ body:not(.present) #compare td,body:not(.present) #compare th{padding:8px 6px!important}
+ body:not(.present) #compare .ok{width:24px;height:24px;font-size:15px}
+ body:not(.present) .sc>section img[src*="countries"]{width:100%!important;height:auto!important;margin-top:10px!important}
  body:not(.present) .sc>section .rise[style*="margin-top"]{margin-top:0!important}
  body:not(.present) .sc>section .src{position:static!important;width:auto!important;margin-top:30px;font-size:24px}
  body:not(.present) .sc>section h1{font-size:120px}
@@ -123,8 +137,8 @@ p{font-size:28px;line-height:1.4;margin:0;color:#5E5576}
 .yellow .big{color:#2B2340}
 .yellow p,.yellow h3{color:#2B2340}
 .todo{color:#CC3229}
-.src{position:absolute;left:128px;bottom:64px;width:1664px;font-size:24px;line-height:1.3;color:#7A7190}
-.dark .src{color:#A89FC0}
+.src{position:absolute;left:128px;bottom:64px;width:1664px;font-size:24px;line-height:1.3;color:#5E5576}
+.dark .src{color:#C9C0DD}
 .pill{display:inline-block;font-family:'Fredoka',Arial,sans-serif;font-size:26px;font-weight:600;background:#FFC531;color:#2B2340;border:3px solid #2B2340;border-radius:99px;padding:6px 22px;margin:0 0 16px}
 .pill.plan{background:#FFFDF8}
 .rise{animation:rise 600ms cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i) * 120ms)}
@@ -149,7 +163,7 @@ section::after{content:counter(page);position:absolute;right:64px;bottom:44px;fo
 /* roadmap grid and vision cards (2026-12-11) */
 section.rm-slide{padding:84px 96px}
 .rm{display:grid;grid-template-columns:190px repeat(5,1fr);gap:12px}
-.rm-c{font-size:20px;line-height:1.3;border-radius:16px;padding:14px 16px;box-sizing:border-box}
+.rm-c{font-size:25px;line-height:1.25;border-radius:16px;padding:14px 16px;box-sizing:border-box}
 .rm-col{font-family:'Fredoka',Arial,sans-serif;font-weight:600;font-size:24px;text-align:center;background:#2B2340;color:#FBF6EC;padding:10px}
 .rm-col.rm-now{background:#CC3229}
 .rm-corner{background:none}
@@ -163,3 +177,19 @@ section.rm-slide{padding:84px 96px}
 .dark .card.red p,.dark .card.red h3{color:#FFFDF8!important}
 #a-vision .lead,.vis-lead{font-size:32px!important;margin-bottom:32px!important}
 .vis{gap:24px}.vis .card{padding:22px 28px}.vis h3{font-size:30px;margin:4px 0 6px}.vis p{font-size:21px;line-height:1.33}
+
+/* appendix competitor table: roomier rows (2026-12-12) */
+#compare td,#compare th{padding:11px 14px;vertical-align:top}
+/* competitor table: column colors and green checks (2026-12-12) */
+#compare th:nth-child(2){background:#CC3229}
+#compare td:nth-child(2){background:#FFF1B8;color:#2B2340!important;font-weight:700}
+#compare td:nth-child(3){background:#EEF4FF}
+#compare td:nth-child(4){background:#F1EBFA}
+#compare td:nth-child(5){background:#EAF6EF}
+#compare td:first-child{font-weight:700}
+#compare .ok{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:#1F9D62;color:#fff;font-weight:800;font-size:22px;margin-right:6px;vertical-align:middle}
+/* roadmap: fuller cells */
+.rm-c{font-size:27px!important;line-height:1.2!important;padding:12px 14px!important}
+.rm-cell{min-height:150px}
+
+#compare table{font-size:26px!important}
