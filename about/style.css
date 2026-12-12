@@ -740,3 +740,19 @@ footer .refs a{color:var(--soft)}
 @media (max-width:430px){.top .logo .wm{height:31px}.motto{font-size:12px}}
 @media (max-width:360px){.top .logo .wm{height:27px}.motto{font-size:11px}}
 .top .logo .motto{display:block!important}
+/* story card as wide as the other blocks; lines of text keep a readable length */
+.story-card{max-width:none}
+.story-card>p,.story-card .clip>p,.story-card .more-body>p{max-width:800px}
+/* story: family photo and the child playing sit inside the card, beside the text */
+.story-body{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:44px;align-items:start}
+.story-side{display:flex;flex-direction:column;gap:30px;padding-top:6px}
+.story-side .story-photo{margin:0;rotate:2deg;width:100%;box-sizing:border-box}
+.story-side .sticker{margin:0;width:100%;max-width:none;box-sizing:border-box;rotate:-1.5deg}
+.story-side video{display:block;width:100%;height:auto;aspect-ratio:540/676;border-radius:14px}
+.story-side img{width:100%;height:auto}
+@media (max-width:900px){.story-body{grid-template-columns:1fr;gap:28px}.story-side{max-width:420px;margin:0 auto;width:100%}}
+/* wide screens: a folded list shows its whole first row (method 3, promises 2) */
+@media (min-width:821px){
+ .method.clip>article:nth-child(-n+3){display:block!important}
+ #promise-list.clip>*:nth-child(2){max-height:none;overflow:visible;-webkit-mask-image:none;mask-image:none;pointer-events:auto}
+}
