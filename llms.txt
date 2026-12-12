@@ -35,6 +35,7 @@ Say&Go was created by Julia S., a mother of three, with co-founder and CTO Alex 
 - [From words to sentences: how young children build English](https://sayandgo.app/about/articles/from-words-to-sentences/): The three steps inside Say&Go: single words, then two-word phrases with picture choices, then short sentences, with help in syllables instead of "wrong".
 - [Ten minutes a day: an English routine for kids aged 4 to 7](https://sayandgo.app/about/articles/ten-minutes-a-day-english-routine-for-kids/): A simple weekly plan for busy parents: ten minutes of speaking practice, two phrases at home, a weekend show-and-tell, and what to do on bad days.
 - [Why we build Say&Go: a mother's story and a mission](https://sayandgo.app/about/articles/why-we-build-say-and-go/): How a mother of three made a voice game so her kids could speak English, and why Say&Go wants every child with a phone to practice speaking every day.
+- [Screen time for kids 4 to 7: when an app helps and when it doesn't](https://sayandgo.app/about/articles/screen-time-for-kids-4-to-7/): How much screen time is fine at 4 to 7, what the WHO and pediatricians actually say, and a simple test to tell a learning app from a time sink.
 
 ### Em português (Brasil)
 - [Como ensinar inglês para uma criança de 4 anos que ainda não lê](https://sayandgo.app/about/pt-br/artigos/como-ensinar-ingles-para-crianca-de-4-anos/): Guia prático para pais: como crianças pequenas aprendem inglês ouvindo e falando, com imagens, prática curta todo dia e sem precisar ler ou escrever.
@@ -48,6 +49,7 @@ Say&Go was created by Julia S., a mother of three, with co-founder and CTO Alex 
 - [Das palavras às frases: como crianças pequenas constroem o inglês](https://sayandgo.app/about/pt-br/artigos/das-palavras-as-frases/): Os três passos do Say&Go: palavras soltas, depois duas palavras com escolha por imagens, depois frases curtas, com ajuda em sílabas em vez de "errado".
 - [Dez minutos por dia: uma rotina de inglês para crianças de 4 a 7](https://sayandgo.app/about/pt-br/artigos/rotina-de-ingles-de-10-minutos-por-dia/): Um plano semanal simples para pais ocupados: dez minutos de fala, duas frases em casa, uma apresentação no fim de semana e o que fazer nos dias ruins.
 - [Por que fazemos o Say&Go: a história de uma mãe e uma missão](https://sayandgo.app/about/pt-br/artigos/por-que-fazemos-o-say-and-go/): Como uma mãe de três criou um jogo de voz para os filhos falarem inglês, e por que o Say&Go quer que toda criança com celular pratique falar todo dia.
+- [Tempo de tela dos 4 aos 7 anos: quando um app ajuda e quando não](https://sayandgo.app/about/pt-br/artigos/tempo-de-tela-para-criancas-de-4-a-7-anos/): Quanto tempo de tela é aceitável dos 4 aos 7 anos, o que a OMS e os pediatras dizem de fato e um teste simples para separar um app de aprendizado de um passatempo.
 
 ### En español (Latinoamérica)
 - [Cómo enseñarle inglés a un niño de 4 años que todavía no lee](https://sayandgo.app/about/es/articulos/como-ensenar-ingles-a-un-nino-de-4-anos/): Guía práctica para padres: cómo los niños pequeños aprenden inglés escuchando y hablando, con imágenes, práctica corta todos los días y sin leer ni escribir.
@@ -61,6 +63,7 @@ Say&Go was created by Julia S., a mother of three, with co-founder and CTO Alex 
 - [De las palabras a las oraciones: cómo los niños arman el inglés](https://sayandgo.app/about/es/articulos/de-las-palabras-a-las-oraciones/): Los tres pasos de Say&Go: palabras sueltas, después dos palabras con elección por imágenes, después oraciones cortas, con ayuda en sílabas en vez de "mal".
 - [Diez minutos por día: una rutina de inglés para niños de 4 a 7](https://sayandgo.app/about/es/articulos/rutina-de-ingles-de-10-minutos-por-dia/): Un plan semanal simple para padres ocupados: diez minutos para hablar, dos frases en casa, una muestra el fin de semana y qué hacer en los días malos.
 - [Por qué hacemos Say&Go: la historia de una mamá y una misión](https://sayandgo.app/about/es/articulos/por-que-hacemos-say-and-go/): Cómo una mamá de tres creó un juego de voz para que sus hijos hablaran inglés, y por qué Say&Go quiere que cada niño con un celular practique hablar a diario.
+- [Pantallas de 4 a 7 años: cuándo una app ayuda y cuándo no](https://sayandgo.app/about/es/articulos/tiempo-de-pantalla-para-ninos-de-4-a-7-anos/): Cuánto tiempo de pantalla está bien de 4 a 7 años, qué dicen de verdad la OMS y los pediatras, y una prueba simple para saber si una app enseña o solo entretiene.
 
 ### Bahasa Indonesia
 - [Cara mengajar bahasa Inggris anak 4 tahun yang belum bisa membaca](https://sayandgo.app/about/id/artikel/cara-mengajar-bahasa-inggris-anak-4-tahun/): Panduan praktis untuk orang tua: anak kecil belajar bahasa Inggris dengan mendengar dan bicara, lewat gambar, latihan singkat setiap hari, tanpa membaca.
@@ -74,6 +77,7 @@ Say&Go was created by Julia S., a mother of three, with co-founder and CTO Alex 
 - [Dari kata ke kalimat: cara anak kecil membangun bahasa Inggris](https://sayandgo.app/about/id/artikel/dari-kata-ke-kalimat/): Tiga langkah di Say&Go: kata tunggal, lalu dua kata dengan pilihan gambar, lalu kalimat pendek, dengan bantuan per suku kata, bukan tanda "salah".
 - [Sepuluh menit sehari: rutinitas bahasa Inggris untuk anak 4 sampai 7](https://sayandgo.app/about/id/artikel/rutinitas-bahasa-inggris-10-menit-sehari/): Rencana mingguan sederhana untuk orang tua sibuk: sepuluh menit bicara, dua frasa di rumah, unjuk kemampuan di akhir pekan, dan saat hari terasa berat.
 - [Mengapa kami membuat Say&Go: kisah seorang ibu dan sebuah misi](https://sayandgo.app/about/id/artikel/mengapa-kami-membuat-say-and-go/): Bagaimana seorang ibu tiga anak membuat game suara agar anak-anaknya bisa bicara bahasa Inggris, dan mengapa Say&Go ingin setiap anak berlatih bicara tiap hari.
+- [Waktu layar anak 4 sampai 7 tahun: kapan aplikasi membantu](https://sayandgo.app/about/id/artikel/waktu-layar-anak-usia-4-sampai-7-tahun/): Berapa lama waktu layar yang wajar di usia 4 sampai 7, apa kata WHO dan dokter anak, dan tes sederhana untuk membedakan aplikasi belajar dari pembuang waktu.
 
 ## Facts
 - Teaching steps: single words → two-word phrases → whole sentences; adaptive level (Auto); spaced review; hints fade to picture only; slow model and syllables instead of "wrong".

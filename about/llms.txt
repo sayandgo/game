@@ -24,6 +24,7 @@ This file covers https://sayandgo.app/about/. Main index for the whole site: htt
 - [From words to sentences: how young children build English](https://sayandgo.app/about/articles/from-words-to-sentences/index.md): The three steps inside Say&Go: single words, then two-word phrases with picture choices, then short sentences, with help in syllables instead of "wrong".
 - [Ten minutes a day: an English routine for kids aged 4 to 7](https://sayandgo.app/about/articles/ten-minutes-a-day-english-routine-for-kids/index.md): A simple weekly plan for busy parents: ten minutes of speaking practice, two phrases at home, a weekend show-and-tell, and what to do on bad days.
 - [Why we build Say&Go: a mother's story and a mission](https://sayandgo.app/about/articles/why-we-build-say-and-go/index.md): How a mother of three made a voice game so her kids could speak English, and why Say&Go wants every child with a phone to practice speaking every day.
+- [Screen time for kids 4 to 7: when an app helps and when it doesn't](https://sayandgo.app/about/articles/screen-time-for-kids-4-to-7/index.md): How much screen time is fine at 4 to 7, what the WHO and pediatricians actually say, and a simple test to tell a learning app from a time sink.
 
 ## Optional
 - [Main index for the whole site](https://sayandgo.app/llms.txt)

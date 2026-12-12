@@ -24,6 +24,7 @@ This file covers https://sayandgo.app/about/id/. Indeks utama situs: https://say
 - [Dari kata ke kalimat: cara anak kecil membangun bahasa Inggris](https://sayandgo.app/about/id/artikel/dari-kata-ke-kalimat/index.md): Tiga langkah di Say&Go: kata tunggal, lalu dua kata dengan pilihan gambar, lalu kalimat pendek, dengan bantuan per suku kata, bukan tanda "salah".
 - [Sepuluh menit sehari: rutinitas bahasa Inggris untuk anak 4 sampai 7](https://sayandgo.app/about/id/artikel/rutinitas-bahasa-inggris-10-menit-sehari/index.md): Rencana mingguan sederhana untuk orang tua sibuk: sepuluh menit bicara, dua frasa di rumah, unjuk kemampuan di akhir pekan, dan saat hari terasa berat.
 - [Mengapa kami membuat Say&Go: kisah seorang ibu dan sebuah misi](https://sayandgo.app/about/id/artikel/mengapa-kami-membuat-say-and-go/index.md): Bagaimana seorang ibu tiga anak membuat game suara agar anak-anaknya bisa bicara bahasa Inggris, dan mengapa Say&Go ingin setiap anak berlatih bicara tiap hari.
+- [Waktu layar anak 4 sampai 7 tahun: kapan aplikasi membantu](https://sayandgo.app/about/id/artikel/waktu-layar-anak-usia-4-sampai-7-tahun/index.md): Berapa lama waktu layar yang wajar di usia 4 sampai 7, apa kata WHO dan dokter anak, dan tes sederhana untuk membedakan aplikasi belajar dari pembuang waktu.
 
 ## Optional
 - [Indeks utama situs](https://sayandgo.app/llms.txt)
