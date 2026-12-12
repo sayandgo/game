@@ -894,3 +894,7 @@ details.langs[open] .lg-ch{transform:rotate(-135deg) translate(-2px,-2px)}
 @media (max-width:560px){.pk-wide{grid-template-columns:1fr}.pk-wide .pk-shot:has(img[height="360"][width="270"]){max-width:70%}}
 .pk-vid video{display:block;width:100%;height:auto;border-radius:8px;background:#2b2340}
 @media (min-width:1001px){.pk-gal:not(.pk-wide){grid-template-columns:repeat(7,1fr)}}
+.pk-dl{text-align:center;display:flex;flex-wrap:wrap;justify-content:center;gap:12px 28px}
+.pk-w2{grid-template-columns:1fr 1fr}
+.pk-w3{grid-template-columns:7.2fr 6.75fr 16fr}
+@media (max-width:560px){.pk-w3{grid-template-columns:1fr 1fr}.pk-w3 .pk-shot:last-child{grid-column:1/-1}}
