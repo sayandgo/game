@@ -11,7 +11,7 @@ Publisher: Say&Go (https://sayandgo.app/)
 - Nossa missão: facilitar a comunicação no mundo todo e construir um mundo mais inteligente, conectado e com mais oportunidades, começando pelas crianças.
 - O Say&Go começou como um jogo simples que a Julia S. fez para os próprios filhos depois que a família mudou de país.
 - Só no Brasil, no México e na Indonésia há cerca de 36 milhões de crianças de 4 a 7 anos, e a maioria não tem com quem praticar inglês em casa.
-- Todo o primeiro mapa é grátis para sempre, sem anúncios e sem conta, no celular que a família já tem.
+- As primeiras 10 ilhas e um castelo são grátis para toda família, sem anúncios e sem conta, no celular que a família já tem.
 
 O Say&Go é um jogo de voz para crianças de 4 a 7 anos. Uma figura aparece no caminho, o narrador diz a palavra, e o herói só segue quando a criança fala em voz alta. Este artigo conta por que fazemos o jogo e para quem.
 
@@ -49,7 +49,7 @@ O Say&Go foi feito exatamente para essa lacuna: uma criança que ainda não lê,
 
 - **A fala é o controle.** A criança diz cada palavra, depois frases curtas, depois frases completas, para o herói seguir.
 - **Não precisa saber ler.** Cada palavra vem com imagem e uma voz clara.
-- **O primeiro mapa é grátis para sempre:** 40 ilhas e mais de 1.100 palavras e frases em inglês, sem anúncios e sem nada para comprar dentro dele.
+- **Grátis para toda família:** as primeiras 10 ilhas e um castelo, sem anúncios e sem nada para comprar dentro. Por meio de escolas e parceiros, as crianças que mais precisam vão ter acesso completo grátis.
 - **Seguro desde o início.** Sem conta, sem nomes, o jogo não grava nem guarda a voz da criança, e o progresso fica no aparelho.
 - **Funciona offline** depois da primeira visita e pode ser instalado na tela inicial como um app.
 - **Os pais acompanham o progresso** na própria língua: Português, English, Español, Bahasa Indonesia ou 简体中文.
