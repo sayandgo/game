@@ -760,3 +760,18 @@ footer .refs a{color:var(--soft)}
 .mailbox.two{display:block}
 .mb-row{display:flex;flex-wrap:wrap;gap:14px 22px;align-items:center}
 .mb-row+.mb-row{margin-top:16px}
+/* cards in a row are equally tall; a two-line caption no longer makes one card longer */
+.how-gal .sticker{flex:1 1 auto;display:flex;flex-direction:column}
+.how-gal figcaption{flex:1 1 auto;display:flex;align-items:center;justify-content:center}
+/* parents' screens: same height and same baseline in a row (no lift on the middle one) */
+.shots .sticker{display:flex;flex-direction:column}
+.shots .sticker figcaption{flex:1 1 auto}
+@media (min-width:821px){.shots .sticker:nth-child(2){transform:rotate(1.5deg)}}
+/* header: the game's live version, links to the changelog (rebuilt with every release) */
+.livev{display:inline-flex;align-items:center;gap:6px;flex:none;align-self:center;font:800 13px/1 var(--sans);color:var(--ink);text-decoration:none;background:#fff;border:2px solid var(--ink);border-radius:999px;padding:5px 10px 5px 8px;box-shadow:2px 2px 0 var(--ink);white-space:nowrap;transition:transform .15s}
+.livev:hover{transform:translate(-1px,-1px);box-shadow:3px 3px 0 var(--ink)}
+.livev b{font-weight:900}
+.lv-t{color:#1a7f37}
+.lv-dot{width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 3px #22c55e33}
+@media (max-width:600px){.lv-t{display:none}.livev{padding:4px 8px 4px 6px;font-size:12px;gap:5px}}
+@media (max-width:340px){.livev{display:none}}
