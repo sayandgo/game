@@ -98,4 +98,9 @@ document.querySelectorAll('.more-btn').forEach(function(b){var l=document.getEle
 
 /* changelog: version 1 loads into a frame only on tap */
 (function(){var b=document.querySelector('.v1-play');if(!b)return;b.addEventListener('click',function(){var box=document.getElementById('v1frame'),f=document.createElement('iframe');
- f.src=b.dataset.src;f.title='Say&Go version 1';f.setAttribute('allow','microphone; fullscreen');f.setAttribute('loading','lazy');box.textContent='';box.classList.add('on');box.appendChild(f);f.focus();});})();
+ f.src=b.dataset.src;f.title='Say&Go version 1';f.setAttribute('allow','microphone; fullscreen');f.setAttribute('loading','lazy');box.textContent='';box.classList.add('on');box.appendChild(f);
+ /* version 1 was made for wider screens: on a narrow phone the frame is drawn 440 px wide and scaled down to fit */
+ function fit(){var w=box.clientWidth,h=box.clientHeight,k=Math.min(1,w/440);f.style.width=(w/k)+'px';f.style.height=(h/k)+'px';f.style.transform=k<1?'scale('+k+')':'';}
+ f.style.transformOrigin='0 0';fit();addEventListener('resize',fit);f.focus();});})();
+/* a video with a poster shows the poster again when it has played to the end (not a black last frame) */
+document.querySelectorAll('video[poster]:not([loop])').forEach(function(v){v.addEventListener('ended',function(){if(document.fullscreenElement===v&&document.exitFullscreen)document.exitFullscreen();v.load();});});

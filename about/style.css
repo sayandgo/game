@@ -756,3 +756,7 @@ footer .refs a{color:var(--soft)}
  .method.clip>article:nth-child(-n+3){display:block!important}
  #promise-list.clip>*:nth-child(2){max-height:none;overflow:visible;-webkit-mask-image:none;mask-image:none;pointer-events:auto}
 }
+/* partners contacts: mail + press kit on the first line, WhatsApp + Telegram on the second */
+.mailbox.two{display:block}
+.mb-row{display:flex;flex-wrap:wrap;gap:14px 22px;align-items:center}
+.mb-row+.mb-row{margin-top:16px}
