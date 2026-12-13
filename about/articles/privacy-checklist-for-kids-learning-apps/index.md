@@ -28,7 +28,7 @@ Accounts mean emails, passwords and a profile on a server. Say&Go has no account
 
 ## 4. Are there ads or trackers?
 
-Ads in a children's app are a red flag. Say&Go has no ads and nothing to click away to. The game has one simple launch counter: it counts how often the game is opened, sends no name and no progress, and parents can switch it off in the privacy section. The pages you are reading load no third-party scripts and set no cookies. They only send an anonymous count of visits and taps on Play to the same counter.
+Ads in a children's app are a red flag. Say&Go has no ads and nothing to click away to. The game has one simple launch counter: it notes that the game was opened, whether a player came back on a later day, the first steps (first word, 1, 3 and 10 islands, first castle) and the place tag if the game was opened from a tagged link. It sends no name, no words and no audio, and parents can switch it off in the privacy section. The pages you are reading load no third-party scripts and set no cookies. They only send an anonymous count of visits and taps on Play to the same counter.
 
 ## 5. When is the microphone on?
 

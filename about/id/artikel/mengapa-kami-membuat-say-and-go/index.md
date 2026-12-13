@@ -60,7 +60,7 @@ Karya kami mendukung Tujuan Pembangunan Berkelanjutan PBB nomor 4: pendidikan be
 
 ## Siapa yang membuatnya
 
-Say&Go dibuat oleh **Julia S.**, pendiri dan pembuat, dan **Alex Z.**, salah satu pendiri dan CTO. Anak-anak di lebih dari 12 negara sudah memainkannya.
+Say&Go dibuat oleh **Julia S.**, pendiri dan pembuat, dan **Alex Z.**, salah satu pendiri dan CTO. Anak-anak di 18 negara sudah memainkannya.
 
 ## Ke mana kami melangkah
 

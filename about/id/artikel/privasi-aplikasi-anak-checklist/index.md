@@ -28,7 +28,7 @@ Akun berarti email, kata sandi dan profil di server. Say&Go tidak punya akun dan
 
 ## 4. Ada iklan atau pelacak?
 
-Iklan di aplikasi anak adalah tanda bahaya. Say&Go tidak punya iklan dan tidak ada yang bisa diklik untuk keluar. Game punya satu penghitung sederhana: menghitung berapa kali game dibuka, tidak mengirim nama atau kemajuan, dan orang tua bisa mematikannya di bagian privasi. Halaman yang sedang Anda baca tidak memuat skrip pihak ketiga dan tidak memakai cookie. Halaman ini hanya mengirim hitungan anonim kunjungan dan ketukan tombol Main ke penghitung yang sama.
+Iklan di aplikasi anak adalah tanda bahaya. Say&Go tidak punya iklan dan tidak ada yang bisa diklik untuk keluar. Game punya satu penghitung sederhana: mencatat bahwa game dibuka, apakah anak kembali di hari lain, langkah pertama (kata pertama, 1, 3, dan 10 pulau, kastil pertama), dan label tempat jika game dibuka dari tautan berlabel. Tidak mengirim nama, kata, atau suara, dan orang tua bisa mematikannya di bagian privasi. Halaman yang sedang Anda baca tidak memuat skrip pihak ketiga dan tidak memakai cookie. Halaman ini hanya mengirim hitungan anonim kunjungan dan ketukan tombol Main ke penghitung yang sama.
 
 ## 5. Kapan mikrofon menyala?
 

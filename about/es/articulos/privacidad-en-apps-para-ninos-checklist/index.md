@@ -28,7 +28,7 @@ Una cuenta significa mail, contraseña y un perfil en un servidor. Say&Go no tie
 
 ## 4. ¿Hay publicidad o rastreadores?
 
-La publicidad en una app para niños es una señal de alarma. Say&Go no tiene publicidad ni nada para tocar e irse. El juego tiene un contador simple de aperturas: cuenta cuántas veces se abre el juego, no manda nombre ni avances, y los padres lo pueden apagar en la sección de privacidad. Las páginas que estás leyendo no cargan scripts de terceros ni usan cookies. Solo envían un conteo anónimo de visitas y de toques en Jugar al mismo contador.
+La publicidad en una app para niños es una señal de alarma. Say&Go no tiene publicidad ni nada para tocar e irse. El juego tiene un contador simple: anota que el juego se abrió, si el niño volvió otro día, los primeros pasos (primera palabra, 1, 3 y 10 islas, primer castillo) y la etiqueta del lugar, si el juego se abrió desde un enlace con etiqueta. No manda nombre, palabras ni audio, y los padres lo pueden apagar en la sección de privacidad. Las páginas que estás leyendo no cargan scripts de terceros ni usan cookies. Solo envían un conteo anónimo de visitas y de toques en Jugar al mismo contador.
 
 ## 5. ¿Cuándo está encendido el micrófono?
 

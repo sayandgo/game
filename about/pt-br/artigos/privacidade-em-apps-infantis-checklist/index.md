@@ -28,7 +28,7 @@ Conta significa e-mail, senha e um perfil num servidor. O Say&Go não tem contas
 
 ## 4. Tem anúncios ou rastreadores?
 
-Anúncio em app infantil é sinal de alerta. O Say&Go não tem anúncios nem nada para clicar e sair. O jogo tem um contador simples de aberturas: ele conta quantas vezes o jogo é aberto, não envia nome nem progresso, e os pais podem desligar na seção de privacidade. As páginas que você está lendo não carregam scripts de terceiros nem usam cookies. Elas só enviam uma contagem anônima de visitas e de toques em Jogar para o mesmo contador.
+Anúncio em app infantil é sinal de alerta. O Say&Go não tem anúncios nem nada para clicar e sair. O jogo tem um contador simples: ele anota que o jogo foi aberto, se a criança voltou em outro dia, os primeiros passos (primeira palavra, 1, 3 e 10 ilhas, primeiro castelo) e a marca do lugar, se o jogo foi aberto por um link marcado. Não envia nome, palavras nem áudio, e os pais podem desligar na seção de privacidade. As páginas que você está lendo não carregam scripts de terceiros nem usam cookies. Elas só enviam uma contagem anônima de visitas e de toques em Jogar para o mesmo contador.
 
 ## 5. Quando o microfone fica ligado?
 
