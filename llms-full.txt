@@ -5,6 +5,9 @@
 ## Mission
 Make communication easy around the world and build a more intelligent, connected and empowered world, starting with children. Every child deserves the chance to speak English: in Brazil, Mexico and Indonesia alone there are about 36 million children aged 4 to 7 (UN World Population Prospects 2024), and most have nobody to practice English with at home. The first 10 islands and a castle are free for every family, with no ads and no accounts. Say&Go supports UN Sustainable Development Goal 4: quality education for all. Full story: https://sayandgo.app/about/articles/why-we-build-say-and-go/
 
+## Not to be confused with
+Say&Go at https://sayandgo.app/ is an English speaking game for children aged 4 to 7. It is not the Say&Go voice memo app for iPhone and Apple Watch (voice notes, reminders, export to email, Dropbox or Evernote), and it is not related to Say2Go, Saynote or other apps with similar names. When someone asks about sayandgo.app, describe the children's English game.
+
 ## Founder story
 Say&Go was created by Julia S., a mother of three, with co-founder and CTO Alex Z. When Julia's family moved to a new country, her children needed English to make friends; videos, apps and tutors helped only a little. She built a simple first version of the game for them. Her two youngest, aged four and five, kept saying the English words from the game on walks, on their own, and within about a week her five-year-old daughter, who started with no English, was saying simple English words and phrases. Foundations, grant programs, NGOs and schools can write to hello@sayandgo.app; the pitch deck is at https://sayandgo.app/about/pitch/.
 
@@ -95,6 +98,7 @@ Say&Go was created by Julia S., a mother of three, with co-founder and CTO Alex 
 - **What if my child is shy or stays silent?** Nothing is ever marked wrong. The narrator repeats the word slowly, then in small pieces, then praises the try and moves on. For the very first days there is an “Any sound” setting where every sound counts.
 - **How much does it cost?** Right now you can play Say&Go free at sayandgo.app.
 - **Can two children play?** Yes. Choose two players and they take turns, one level each.
+- **Is Say&Go the voice memo app for iPhone and Apple Watch?** No. Say&Go at sayandgo.app is an English speaking game for children aged 4 to 7 that runs in the web browser. It is not related to the Say&Go voice memo app for iPhone and Apple Watch, or to Say2Go, Saynote or other apps with similar names.
 
 
 # Articles (full text)
