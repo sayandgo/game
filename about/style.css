@@ -898,3 +898,9 @@ details.langs[open] .lg-ch{transform:rotate(-135deg) translate(-2px,-2px)}
 .pk-w2{grid-template-columns:1fr 1fr}
 .pk-w3{grid-template-columns:7.2fr 6.75fr 16fr}
 @media (max-width:560px){.pk-w3{grid-template-columns:1fr 1fr}.pk-w3 .pk-shot:last-child{grid-column:1/-1}}
+
+/* press kit: a real JPG download under each picture (the picture on the page is a small WebP that Facebook and some apps refuse) */
+.pk-jpg{display:block;margin:6px 0 2px;padding:7px 6px;border-radius:9px;background:var(--ink);color:#fff;font:700 13px/1.2 var(--sans);text-align:center;text-decoration:none}
+.pk-jpg small{font-weight:600;opacity:.75;margin-left:2px}
+.pk-jpg:hover,.pk-jpg:focus-visible{background:var(--red)}
+@media (max-width:560px){.pk-jpg small{display:none}}
