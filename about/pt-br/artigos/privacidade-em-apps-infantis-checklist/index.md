@@ -20,7 +20,7 @@ Pergunte se o áudio é guardado e onde. O Say&Go não grava nem guarda a voz do
 
 ## 2. Onde acontece o reconhecimento de fala?
 
-No Chrome atualizado, o Say&Go pode usar o reconhecimento no próprio aparelho depois de baixar uma vez um pacote de voz em inglês; aí nada vai para a internet. Em outros navegadores, o serviço de voz do próprio navegador transforma a fala em texto, o que significa que o áudio vai para a empresa desse navegador. Dizemos isso abertamente na [política de privacidade](https://sayandgo.app/about/pt-br/privacidade/), e os pais escolhem o navegador.
+No Chrome atualizado do computador, o Say&Go pode usar o reconhecimento no próprio computador depois de baixar uma vez um pacote de voz em inglês; aí nada vai para a internet. No celular e no tablet (Chrome no Android, qualquer navegador no iPhone e iPad) e em outros navegadores, o serviço de voz do próprio navegador transforma a fala em texto, o que significa que o áudio vai para a empresa desse navegador. Dizemos isso abertamente na [política de privacidade](https://sayandgo.app/about/pt-br/privacidade/), e os pais escolhem o navegador.
 
 ## 3. Existe conta?
 

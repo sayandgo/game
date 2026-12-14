@@ -88,8 +88,8 @@ Say&Go was created by Julia S., a mother of three, with co-founder and CTO Alex 
 - Vocabulary (counted from the game, City and Christmas islands excluded): over 1,100 English words and phrases: road cards and the shared action list the child says out loud, plus sticker names.
 - Content: 40 islands of everyday English, Christmas islands, 4 castles with big bosses, Buddy the puppy, My Island (feed animals, build homes by voice), secret world of letters, magic wand; one or two players. For ages 7+, a night City reached by cable car: a metro map with 30 stations of real-life situations (bakery, doctor, bus, airport...); the stations are closed for now and open later.
 - Parents' section in English, Español, Português (Brasil), Bahasa Indonesia, 简体中文.
-- Privacy: no accounts, no ads, no cookies; the game never records or stores audio. In a recent Chrome it installs the browser's English speech pack (about 60 MB, once) and recognizes speech on the device, sending nothing online; elsewhere the browser's standard speech service is used. To see how much the game is played, it sends anonymous marks to the counting service GoatCounter (game opened, came back on another day, first steps such as the first word or first castle, and the place tag from a link); they carry no names, words or audio.
-- Works without internet after the first visit (a progressive web app; progress is saved on the device). In a recent Chrome, after the English speech pack is installed, even speech recognition works offline; in other browsers speaking needs a connection. Installs via Add to Home screen, no app store.
+- Privacy: no accounts, no ads, no cookies; the game never records or stores audio. In a recent Chrome on a computer (Windows, Mac, Linux) it installs the browser's English speech pack (about 60 MB, once) and recognizes speech on the computer, sending nothing online. On phones and tablets (Chrome on Android, any browser on iPhone and iPad) and in other browsers, the browser's own online speech service (Google or Apple) turns speech into text. To see how much the game is played, it sends anonymous marks to the counting service GoatCounter (game opened, came back on another day, first steps such as the first word or first castle, and the place tag from a link); they carry no names, words or audio.
+- Works without internet after the first visit (a progressive web app; progress is saved on the device). Speaking offline works only in a recent Chrome on a computer, after the English speech pack is installed. On phones the voice needs a connection; offline the child taps the word card instead. Installs via Add to Home screen, no app store.
 - Contact: hello@sayandgo.app · WhatsApp group: https://chat.whatsapp.com/CFPca73gsOlG90FP26WIvW · Telegram: https://t.me/sayandgo
 
 ## FAQ
@@ -428,7 +428,7 @@ No. Children mixing two languages is a normal stage of learning both.
 
 URL: https://sayandgo.app/about/articles/offline-english-game-for-kids/  
 Published: 2026-12-10  
-In short: Say&Go opens without internet after the first visit; the whole game, pictures, sounds and progress live on the device. In a recent Chrome the game can download an English speech pack once, then it hears the child with no internet. In other browsers speech recognition uses an online service, so speaking needs a connection.
+In short: Say&Go opens without internet after the first visit; the whole game, pictures, sounds and progress live on the device. On a computer, a recent Chrome can download an English speech pack once, then it hears the child with no internet. On phones and tablets speech is recognized online (Google on Android, Apple on iPhone), so speaking needs a connection. Offline, the child taps the word card.
 
 Long car rides, flights and weekends at the grandparents' place are good moments for ten minutes of English. They are also often the moments with no Wi-Fi. Here is how offline play works in Say&Go and how to prepare.
 
@@ -442,15 +442,15 @@ You can add it to the home screen. Then it opens from its own icon, full screen,
 
 The game needs to understand what your child says. There are two ways this works:
 
-- **On the device.** Recent versions of Chrome can recognize speech on the device itself. Say&Go can download an English speech pack once (around 60 MB). After that, your child's voice is recognized with no internet at all, and nothing is sent anywhere.
-- **Online.** In other browsers, speech recognition is provided by the browser's own online service. Then speaking needs a connection, even though the rest of the game works offline.
+- **On a computer.** A recent Chrome on Windows, Mac or Linux can recognize speech on the computer itself. Say&Go can download an English speech pack once (around 60 MB). After that, your child's voice is recognized with no internet at all, and nothing is sent anywhere.
+- **On phones and tablets.** Chrome on Android and every browser on iPhone and iPad use the browser's own online service (Google or Apple). Then speaking needs a connection, even though the rest of the game works offline. With no internet the game still plays: your child taps the word card instead of saying it.
 
 #### Getting ready for a trip
 
 1. Open [sayandgo.app](https://sayandgo.app/) at home on Wi-Fi and play one island.
 2. Add the game to the home screen.
-3. In Chrome, let the game set up on-device recognition if it offers it.
-4. Before you leave, turn on airplane mode and check that the game starts and hears your child.
+3. On a computer with Chrome, let the game set up on-device recognition if it offers it.
+4. Before you leave, turn on airplane mode and check that the game starts. On a phone, plan the voice play for when you have mobile data.
 
 [Picture: My Island: homes the child built by voice, and a cow asking for grass]
 
@@ -464,13 +464,13 @@ No internet means no notifications, no videos popping up and no links to wander 
 
 No. Progress is saved on the device whether you are online or not.
 
-#### Does the speech pack take a lot of space?
+#### Does the speech pack work on a phone?
 
-About 60 MB, downloaded once by the browser.
+No. Today only Chrome on a computer can recognize speech without internet. On a phone the game opens and plays offline, but the voice part needs a connection.
 
 #### Which browser is best?
 
-Chrome works best for us, especially for on-device recognition. Other modern browsers work when online.
+On Android, Chrome. On iPhone and iPad, Safari. On a computer, Chrome, which is also the only one that hears the child offline.
 
 
 ## Privacy checklist for kids' learning apps: microphone, accounts, ads
@@ -487,7 +487,7 @@ Ask whether audio is stored, and where. Say&Go does not record or store your chi
 
 #### 2. Where does speech recognition happen?
 
-In a recent Chrome, Say&Go can use on-device recognition after downloading an English speech pack once; then nothing is sent online. In other browsers, the browser's own speech service converts speech to text, which means audio goes to that browser's provider. We say this openly in the [privacy policy](/about/privacy/), and parents can choose the browser.
+In a recent Chrome on a computer, Say&Go can use on-device recognition after downloading an English speech pack once; then nothing is sent online. On phones and tablets (Chrome on Android, any browser on iPhone and iPad) and in other browsers, the browser's own speech service converts speech to text, which means audio goes to that browser's provider. We say this openly in the [privacy policy](/about/privacy/), and parents can choose the browser.
 
 #### 3. Is there an account?
 

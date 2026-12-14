@@ -9,8 +9,8 @@ Publisher: Say&Go (https://sayandgo.app/)
 ## In short
 
 - Say&Go abre sin internet después de la primera visita; todo el juego, las imágenes, los sonidos y los avances quedan en el dispositivo.
-- En un Chrome actualizado el juego puede bajar una vez un paquete de voz en inglés, y después escucha a tu hijo sin internet.
-- En otros navegadores el reconocimiento de voz usa un servicio en línea, así que para hablar hace falta conexión.
+- En una computadora, un Chrome actualizado puede bajar una vez un paquete de voz en inglés, y después escucha a tu hijo sin internet.
+- En teléfonos y tabletas la voz se reconoce en línea (Google en Android, Apple en iPhone), así que para hablar hace falta conexión. Sin internet, tu hijo toca la tarjeta de la palabra.
 
 Los viajes largos en auto, los vuelos y los fines de semana en casa de los abuelos son buenos momentos para diez minutos de inglés. Y muchas veces son justo los momentos sin wifi. Así funciona Say&Go sin conexión y así puedes prepararte.
 
@@ -24,15 +24,15 @@ Lo puedes agregar a la pantalla de inicio. Entonces se abre desde su propio íco
 
 El juego tiene que entender lo que dice tu hijo. Eso funciona de dos maneras:
 
-- **En el dispositivo.** Las versiones recientes de Chrome pueden reconocer la voz en el mismo dispositivo. Say&Go puede bajar una vez un paquete de voz en inglés (unos 60 MB). Después la voz de tu hijo se reconoce sin nada de internet, y no se manda nada a ningún lado.
-- **En línea.** En otros navegadores el reconocimiento de voz lo hace el servicio en línea del propio navegador. Entonces para hablar hace falta conexión, aunque el resto del juego funcione sin internet.
+- **En la computadora.** Un Chrome actualizado en Windows, Mac o Linux puede reconocer la voz en la propia computadora. Say&Go puede bajar una vez un paquete de voz en inglés (unos 60 MB). Después la voz de tu hijo se reconoce sin nada de internet, y no se manda nada a ningún lado.
+- **En teléfonos y tabletas.** Chrome en Android y todos los navegadores de iPhone y iPad usan el servicio en línea del propio navegador (Google o Apple). Entonces para hablar hace falta conexión, aunque el resto del juego funcione sin internet. Sin internet el juego sigue: tu hijo toca la tarjeta de la palabra en vez de decirla.
 
 ## Para preparar un viaje
 
 1. Abre [sayandgo.app](https://sayandgo.app/) en casa con wifi y juega una isla.
 2. Agrega el juego a la pantalla de inicio.
-3. En Chrome, deja que el juego configure el reconocimiento en el dispositivo si te lo ofrece.
-4. Antes de salir, pon el modo avión y fíjate que el juego arranque y escuche a tu hijo.
+3. En una computadora con Chrome, deja que el juego configure el reconocimiento en el dispositivo si te lo ofrece.
+4. Antes de salir, pon el modo avión y fíjate que el juego arranque. En el teléfono, deja la parte de hablar para cuando tengas datos móviles.
 
 ![Mi Isla: casas que el niño construyó con la voz, y una vaca que pide pasto](https://sayandgo.app/about/img/island.webp)
 
@@ -46,10 +46,10 @@ Sin internet no hay notificaciones, ni videos que saltan, ni links para irse a o
 
 No. Los avances se guardan en el dispositivo, con o sin conexión.
 
-### ¿El paquete de voz ocupa mucho lugar?
+### ¿El paquete de voz funciona en el teléfono?
 
-Unos 60 MB, que el navegador baja una sola vez.
+No. Hoy solo Chrome en la computadora reconoce la voz sin internet. En el teléfono el juego abre y funciona sin conexión, pero la parte de hablar necesita internet.
 
 ### ¿Qué navegador conviene?
 
-A nosotros nos funciona mejor Chrome, sobre todo para el reconocimiento en el dispositivo. Otros navegadores modernos funcionan cuando hay conexión.
+En Android, Chrome. En iPhone y iPad, Safari. En la computadora, Chrome, que además es el único que escucha a tu hijo sin internet.

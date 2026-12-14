@@ -20,7 +20,7 @@ Ask whether audio is stored, and where. Say&Go does not record or store your chi
 
 ## 2. Where does speech recognition happen?
 
-In a recent Chrome, Say&Go can use on-device recognition after downloading an English speech pack once; then nothing is sent online. In other browsers, the browser's own speech service converts speech to text, which means audio goes to that browser's provider. We say this openly in the [privacy policy](https://sayandgo.app/about/privacy/), and parents can choose the browser.
+In a recent Chrome on a computer, Say&Go can use on-device recognition after downloading an English speech pack once; then nothing is sent online. On phones and tablets (Chrome on Android, any browser on iPhone and iPad) and in other browsers, the browser's own speech service converts speech to text, which means audio goes to that browser's provider. We say this openly in the [privacy policy](https://sayandgo.app/about/privacy/), and parents can choose the browser.
 
 ## 3. Is there an account?
 

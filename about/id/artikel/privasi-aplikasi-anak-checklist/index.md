@@ -20,7 +20,7 @@ Tanyakan apakah audio disimpan dan di mana. Say&Go tidak merekam atau menyimpan 
 
 ## 2. Di mana pengenalan suara terjadi?
 
-Di Chrome versi terbaru, Say&Go bisa memakai pengenalan suara di perangkat setelah mengunduh paket suara bahasa Inggris sekali; dengan begitu tidak ada yang dikirim ke internet. Di browser lain, layanan suara milik browser mengubah ucapan menjadi teks, artinya audio dikirim ke perusahaan pembuat browser itu. Kami menyebutnya terus terang di [kebijakan privasi](https://sayandgo.app/about/id/privasi/) (dalam bahasa Inggris), dan orang tua yang memilih browsernya.
+Di Chrome versi terbaru di komputer, Say&Go bisa memakai pengenalan suara di komputer itu setelah mengunduh paket suara bahasa Inggris sekali; dengan begitu tidak ada yang dikirim ke internet. Di ponsel dan tablet (Chrome di Android, browser apa pun di iPhone dan iPad) dan di browser lain, layanan suara milik browser mengubah ucapan menjadi teks, artinya audio dikirim ke perusahaan pembuat browser itu. Kami menyebutnya terus terang di [kebijakan privasi](https://sayandgo.app/about/id/privasi/) (dalam bahasa Inggris), dan orang tua yang memilih browsernya.
 
 ## 3. Apakah ada akun?
 
