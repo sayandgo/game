@@ -33,6 +33,7 @@ section{padding:96px 0}
 .b1,.b2{display:inline-flex;align-items:center;justify-content:center;text-align:center;font:700 17px/1.2 'Nunito Sans',sans-serif;text-decoration:none;padding:17px 26px;border-radius:16px;transition:transform .15s,box-shadow .15s,background .15s}
 .b1{background:var(--or);color:#fff;box-shadow:0 10px 24px -8px rgba(194,65,12,.55),inset 0 -3px 0 rgba(0,0,0,.12)}
 .b1:hover{background:var(--or2);transform:translateY(-1px)}
+.b1.wa{background:#128c4a;box-shadow:0 10px 24px -8px rgba(18,140,74,.5),inset 0 -3px 0 rgba(0,0,0,.12)}.b1.wa:hover{background:#0d6e3a}
 .b2{background:#fff;color:var(--ink);border:1.5px solid var(--line)}
 .b2:hover{border-color:var(--ink)}
 .b2.lt{background:transparent;color:#fff;border-color:rgba(255,255,255,.35)}

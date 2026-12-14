@@ -29,5 +29,6 @@ show(pick(),false);
  document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;
   var h=a.getAttribute('href')||'';
   if(h.indexOf('https://sayandgo.app/?ref=schools-')===0)hit('p='+encodeURIComponent('play-from-schools-'+(document.documentElement.lang||'en').slice(0,2))+'&e=true');
+  else if(h.indexOf('https://wa.me/')===0||h.indexOf('https://chat.whatsapp.com/')===0)hit('p='+encodeURIComponent('wa-from-schools')+'&e=true');
   else if(h.indexOf('mailto:')===0)hit('p='+encodeURIComponent('mail-from-schools')+'&e=true');},true);
 })();
