@@ -1,5 +1,5 @@
 {
-const L=["en", "pt", "es", "id"],T={"en": "Say&Go for schools: Holiday English Challenge", "pt": "Say&Go para escolas: Desafio de Férias em Inglês", "es": "Say&Go para escuelas: Desafío de Inglés en Vacaciones", "id": "Say&Go untuk sekolah: Tantangan Bahasa Inggris Liburan"},NAV={"en": "Reserve places", "pt": "Reservar vagas", "es": "Reservar lugares", "id": "Pesan tempat"},CTA={"en": "Reserve places for your school", "pt": "Reservar vagas para a escola", "es": "Reservar lugares para la escuela", "id": "Pesan tempat untuk sekolah"};let cur='en';
+const L=["en", "pt", "es", "id"],T={"en": "Say&Go for schools: Holiday English Challenge", "pt": "Say&Go para escolas: Desafio de Férias em Inglês", "es": "Say&Go para escuelas: Desafío de Inglés en Vacaciones", "id": "Say&Go untuk sekolah: Tantangan Bahasa Inggris Liburan"},NAV={"en": "Reserve places", "pt": "Reservar vagas", "es": "Reservar lugares", "id": "Pesan tempat"},CTA={"en": "Reserve places for your school", "pt": "Reservar vagas para a escola", "es": "Reservar lugares para la escuela", "id": "Pesan tempat untuk sekolah"},WAB={"en": "Write on WhatsApp", "pt": "Escrever no WhatsApp", "es": "Escribir por WhatsApp", "id": "Tulis lewat WhatsApp"};let cur='en';
 const vis=e=>{if(!e)return false;const r=e.getBoundingClientRect();return r.bottom>0&&r.top<innerHeight};
 const upd=()=>{const d=document.querySelector('.lang[data-l="'+cur+'"]');if(!d)return;const h=d.querySelector('.hero');
  const past=h&&h.getBoundingClientRect().bottom<0;const hide=vis(d.querySelector('.ticket'))||vis(d.querySelector('.end'));
@@ -12,6 +12,7 @@ const show=(l,save)=>{document.querySelectorAll('.lang').forEach(d=>d.style.disp
  document.querySelectorAll('[data-set]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===l));
  const n=document.getElementById('navc');n.textContent=NAV[l];n.href='#offer-'+l;
  const m=document.getElementById('mbara');m.textContent=CTA[l];m.href='#offer-'+l;cur=l;upd();
+ const wf=document.getElementById('wfab');if(wf){wf.setAttribute('aria-label',WAB[l]);document.getElementById('wfabl').textContent=WAB[l]}
  if(save){try{localStorage.setItem('sg-lang',l)}catch(e){}}};
 document.querySelectorAll('[data-set]').forEach(b=>b.addEventListener('click',()=>show(b.dataset.set,true)));
 document.querySelectorAll('[data-g]').forEach(b=>b.addEventListener('click',()=>document.getElementById('g-'+b.dataset.g).showModal()));

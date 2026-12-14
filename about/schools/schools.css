@@ -206,6 +206,15 @@ dialog.guide::backdrop{background:rgba(22,32,74,.6)}
  body{padding-bottom:0}
  .end{padding-bottom:110px}
 }
+.wfab{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom));z-index:31;display:flex;align-items:center;gap:10px;height:60px;min-width:60px;padding:0 15px;border-radius:30px;background:#128c4a;color:#fff;text-decoration:none;font:700 16px/1 'Nunito Sans',sans-serif;box-shadow:0 12px 28px -8px rgba(18,140,74,.65);transition:bottom .25s,transform .2s}
+.wfab:hover{transform:translateY(-2px);background:#0d6e3a}
+.wfab:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wfab::before{content:"";position:absolute;inset:0;border-radius:inherit;background:#25d366;z-index:-1;animation:wpulse 2s ease-out infinite}
+.wfab::after{content:"";position:absolute;inset:0;border-radius:inherit;z-index:-2;box-shadow:0 0 0 0 rgba(37,211,102,.55);animation:wring 2s ease-out infinite}
+@keyframes wpulse{0%,100%{opacity:0}50%{opacity:.55}}
+@keyframes wring{0%{box-shadow:0 0 0 0 rgba(37,211,102,.55)}80%,100%{box-shadow:0 0 0 16px rgba(37,211,102,0)}}
+@media (max-width:640px){.wfab{right:14px;bottom:calc(14px + env(safe-area-inset-bottom))}.wfab-l{display:none}.wfab{padding:0}.wfab svg{margin:auto}body.mb .wfab{bottom:calc(92px + env(safe-area-inset-bottom))}}
+@media (prefers-reduced-motion:reduce){.wfab::before,.wfab::after{animation:none}}
 .mbar{display:none;position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:30;transform:translateY(160%);transition:transform .25s}
 .mbar a{flex:1;text-align:center;font:700 17px/1.2 'Nunito Sans',sans-serif;text-decoration:none;color:#fff;background:var(--or);padding:16px;border-radius:16px;box-shadow:0 14px 30px -8px rgba(27,33,64,.45)}
 @media (max-width:360px){.stack{padding:4px 14px}.stack li{gap:12px}.kick{font-size:12px}.lsw button{padding:8px 6px;min-width:40px}.top img{height:30px}h1{font-size:34px}}
