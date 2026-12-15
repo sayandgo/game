@@ -198,6 +198,20 @@ footer a{padding:10px 6px}
 }
 @keyframes pring{0%{box-shadow:0 0 0 0 rgba(255,154,77,.6)}80%,100%{box-shadow:0 0 0 16px rgba(255,154,77,0)}}
 @media (prefers-reduced-motion:reduce){.pfab::before,.pfab::after{animation:none}}
+
+.phone.p2 video{object-position:50% 50%}
+
+.story{display:block;padding:10px 0 38px}
+.pair{position:relative;display:flex;gap:14px;justify-content:center;align-items:flex-start;width:100%}
+.phone{container-type:inline-size;flex:0 0 calc(50% - 7px);width:calc(50% - 7px);max-width:236px;z-index:1}
+.phone.p2{transform:rotate(-2deg);margin-top:28px}
+.phone:not(.p2){transform:rotate(2deg)}
+.bar{left:6cqw;right:6cqw;top:6cqw;gap:1.6cqw}
+.who{left:5cqw;top:11cqw;padding:1cqw 4cqw 1cqw 1cqw;gap:3cqw}
+.who b{font-size:5.2cqw}.who small{font-size:4.2cqw}.av{width:11cqw;height:11cqw;border-width:1.5px}
+.cap{font-size:10.5cqw;padding:3cqw 3.5cqw;border-radius:5cqw;top:auto;bottom:27%}
+.stk{font-size:5.6cqw;padding:2.2cqw 3.6cqw;border-radius:4cqw;bottom:12%}
+.badge{right:-6px;top:-4px}
 .mbar{display:none}
 .earn :focus-visible,.cta :focus-visible{outline-color:#fff}
 .copy{font:800 13px 'Nunito Sans',sans-serif;color:var(--ink);background:#fff;border:1.5px solid var(--line);border-radius:28px;min-height:36px;padding:4px 12px;margin-left:6px;cursor:pointer;vertical-align:middle}.cta .copy{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
@@ -213,7 +227,6 @@ footer a{padding:10px 6px}
  .btns{flex-direction:column}.b1,.b2{width:100%}
  .res{grid-template-columns:1fr 1fr}.res b{font-size:30px}
  .tl li{display:block}.tl li .dot{margin:0 0 10px}.lk{font-size:13px}
- .who b{font-size:11px}.who small{display:block;font-size:9px}.av{width:24px;height:24px}.cap{font-size:17px;padding:6px 8px}.stk{font-size:11px}
  body .mbar{display:flex;position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:30;transform:translateY(160%);transition:transform .25s}
  body.mb .mbar{transform:none}
  .mbar a{flex:1;text-align:center;font:800 17px/1.2 'Nunito Sans',sans-serif;text-decoration:none;color:#fff;background:var(--or);padding:16px;border-radius:20px;box-shadow:0 14px 30px -8px rgba(22,32,74,.45)}
@@ -223,7 +236,7 @@ footer a{padding:10px 6px}
 @media (max-width:640px){
  .hg{display:flex;flex-direction:column;align-items:stretch}.ht{display:contents}.story{flex-direction:column;align-items:center}
  .kick{order:1;align-self:flex-start}.hero h1{order:2}.hero .btns{order:3}.story{order:4;margin:18px 0 0;padding:0}.lead{order:5}.addr{order:6}.wrow{order:7}.status{order:8}.trust{order:9}.wrow .wa{width:100%}
- .phone{width:48%;max-width:200px}.story figcaption{position:static;margin-top:10px}
+ .story figcaption{position:static;margin-top:12px}.badge{width:84px;height:84px;right:-4px;top:-6px}
  .addr{display:flex;flex-wrap:wrap;align-items:center;gap:8px}.addr .copy{margin-left:0}
  .fl{gap:8px}.fl li{flex-direction:row;align-items:center;gap:12px;padding:12px 14px}.fi{width:44px;height:44px;font-size:22px;flex:none}
  .tl{gap:14px}.tl li{display:grid;grid-template-columns:84px 1fr;gap:14px;align-items:start}.tl .tv{height:110px;margin:0}.tl .tx .dot{width:34px;height:34px;font-size:16px;margin:0 0 6px;box-shadow:none}
@@ -231,6 +244,6 @@ footer a{padding:10px 6px}
  .res b{font-size:clamp(22px,7vw,30px)}.il{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-right:-18px;padding-bottom:8px}.il li{flex:0 0 82%;scroll-snap-align:start}.ith{height:150px}
  .fw{grid-template-columns:1fr}
 }
-@media (max-width:380px){.res div{padding:12px 10px}.res b{font-size:20px}.cap{font-size:14px;top:40%;left:5%;right:5%}.strip span{font-size:12px}}
+@media (max-width:380px){.res div{padding:12px 10px}.res b{font-size:20px}.cap{left:5%;right:5%}.strip span{font-size:12px}}
 
 html[data-l=en] .lang{display:none}html[data-l=en] .lang[data-l=en]{display:block}html[data-l=pt] .lang{display:none}html[data-l=pt] .lang[data-l=pt]{display:block}html[data-l=es] .lang{display:none}html[data-l=es] .lang[data-l=es]{display:block}html[data-l=id] .lang{display:none}html[data-l=id] .lang[data-l=id]{display:block}
