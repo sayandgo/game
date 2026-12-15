@@ -18,8 +18,8 @@ const calc=i=>{const n=+i.value,lg=i.dataset.lang,c=i.closest('[data-calc]');c.q
  c.querySelector('.cm').textContent=fmt(Math.round(n*4.99/2*100)/100,lg);c.querySelector('.cy').textContent=fmt(Math.round(n*4.99/2*12*100)/100,lg)};
 document.querySelectorAll('[data-calc] input').forEach(i=>{i.addEventListener('input',()=>calc(i));calc(i);
  i.closest('[data-calc]').querySelectorAll('.chips button').forEach(b=>b.addEventListener('click',()=>{i.value=b.dataset.n;calc(i)}))});
-document.querySelectorAll('.copy').forEach(b=>{const t=b.textContent;b.addEventListener('click',()=>{const ok=()=>{b.textContent=b.dataset.done;setTimeout(()=>b.textContent=t,2000)};
- if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(b.dataset.copy).then(ok,()=>{});else{const r=document.createRange();r.selectNodeContents(b.previousElementSibling);const sl=getSelection();sl.removeAllRanges();sl.addRange(r);}})});
+document.querySelectorAll('.copy').forEach(b=>{const t=b.innerHTML;b.addEventListener('click',()=>{const ok=()=>{b.textContent=b.dataset.done;setTimeout(()=>b.innerHTML=t,2000)};
+ if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(b.dataset.copy).then(ok,()=>{});else{const r=document.createRange();r.selectNodeContents(b);const sl=getSelection();sl.removeAllRanges();sl.addRange(r);}})});
 const show=(l,save)=>{document.documentElement.setAttribute('data-l',l);document.querySelectorAll('.lang').forEach(d=>d.style.display=d.dataset.l===l?'block':'none');
  document.documentElement.lang=l==='pt'?'pt-BR':l;document.title=T[l];cur=l;
  document.querySelectorAll('[data-set]').forEach(b=>b.dataset.set===l?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));
