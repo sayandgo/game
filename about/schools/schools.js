@@ -12,11 +12,17 @@ if(tt)tt.addEventListener('click',()=>scrollTo({top:0,behavior:matchMedia('(pref
 
 const pick=()=>{const h=location.hash.slice(1);if(L.includes(h))return h;try{const s=localStorage.getItem('sg-lang');if(L.includes(s))return s}catch(e){}
  for(const x of navigator.languages||[navigator.language||'en']){const b=String(x).toLowerCase().slice(0,2);if(L.includes(b))return b}return 'en'};
+const MK=["how", "fam", "offer", "faq"];const sn=document.getElementById('secnav');let mlast=-1;
+const menu=l=>{sn.querySelectorAll('a').forEach(a=>{a.href='#m-'+a.dataset.k+'-'+l;a.textContent=a.getAttribute('data-'+l)});mlast=-1};
+let mt=false;const mact=()=>{mt=false;const H=Math.max(sn.parentNode.offsetHeight+30,innerHeight*.3);let on=-1;MK.forEach((k,i)=>{const e=document.getElementById('m-'+k+'-'+cur);if(e&&e.getBoundingClientRect().top<=H)on=i});const en=document.getElementById('m-end-'+cur);if(en&&en.getBoundingClientRect().top<=H+80)on=-1;
+sn.querySelectorAll('a').forEach((a,i)=>{const w=i===on;a.classList.toggle('on',w);if(w)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current')});
+if(on!==mlast){mlast=on;const a=sn.querySelectorAll('a')[on],c=sn.firstChild;if(a&&c&&c.scrollWidth>c.clientWidth)c.scrollTo({left:a.offsetLeft-c.clientWidth/2+a.clientWidth/2,behavior:'smooth'})}};
+addEventListener('scroll',()=>{if(!mt){mt=true;requestAnimationFrame(mact)}},{passive:true});
 const show=(l,save)=>{document.querySelectorAll('.lang').forEach(d=>d.style.display=d.dataset.l===l?'block':'none');
  document.documentElement.lang=l==='pt'?'pt-BR':l;document.title=T[l];
  document.querySelectorAll('[data-set]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===l));
  const n=document.getElementById('navc');n.textContent=NAV[l];n.href='#offer-'+l;
- const m=document.getElementById('mbara');m.textContent=CTA[l];m.href='#offer-'+l;const pf=document.getElementById('mplay');if(pf){pf.href='https://sayandgo.app/?ref=schools-'+l;pf.setAttribute('aria-label',CTA2[l])}cur=l;upd();
+ const m=document.getElementById('mbara');m.textContent=CTA[l];m.href='#offer-'+l;const pf=document.getElementById('mplay');if(pf){pf.href='https://sayandgo.app/?ref=schools-'+l;pf.setAttribute('aria-label',CTA2[l])}cur=l;menu(l);upd();
  if(tt){tt.setAttribute('aria-label',TOP[l]);tt.title=TOP[l]}const wf=document.getElementById('wfab');if(wf){wf.href=WAU[l];wf.setAttribute('aria-label',WAB[l]);document.getElementById('wfabl').textContent=WAB[l];const mw=document.getElementById('mwa');if(mw){mw.href=WAU[l];mw.setAttribute('aria-label',WAB[l])}}
  if(save){try{localStorage.setItem('sg-lang',l)}catch(e){}}};
 document.querySelectorAll('[data-set]').forEach(b=>b.addEventListener('click',()=>show(b.dataset.set,true)));

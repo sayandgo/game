@@ -20,8 +20,14 @@ document.querySelectorAll('[data-calc] input').forEach(i=>{i.addEventListener('i
  i.closest('[data-calc]').querySelectorAll('.chips button').forEach(b=>b.addEventListener('click',()=>{i.value=b.dataset.n;calc(i)}))});
 document.querySelectorAll('.copy').forEach(b=>{const t=b.innerHTML;b.addEventListener('click',()=>{const ok=()=>{b.textContent=b.dataset.done;setTimeout(()=>b.innerHTML=t,2000)};
  if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(b.dataset.copy).then(ok,()=>{});else{const r=document.createRange();r.selectNodeContents(b);const sl=getSelection();sl.removeAllRanges();sl.addRange(r);}})});
+const MK=["earn", "how", "ideas", "faq"];const sn=document.getElementById('secnav');let mlast=-1;
+const menu=l=>{sn.querySelectorAll('a').forEach(a=>{a.href='#m-'+a.dataset.k+'-'+l;a.textContent=a.getAttribute('data-'+l)});mlast=-1};
+let mt=false;const mact=()=>{mt=false;const H=Math.max(sn.parentNode.offsetHeight+30,innerHeight*.3);let on=-1;MK.forEach((k,i)=>{const e=document.getElementById('m-'+k+'-'+cur);if(e&&e.getBoundingClientRect().top<=H)on=i});const en=document.getElementById('m-end-'+cur);if(en&&en.getBoundingClientRect().top<=H+80)on=-1;
+sn.querySelectorAll('a').forEach((a,i)=>{const w=i===on;a.classList.toggle('on',w);if(w)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current')});
+if(on!==mlast){mlast=on;const a=sn.querySelectorAll('a')[on],c=sn.firstChild;if(a&&c&&c.scrollWidth>c.clientWidth)c.scrollTo({left:a.offsetLeft-c.clientWidth/2+a.clientWidth/2,behavior:'smooth'})}};
+addEventListener('scroll',()=>{if(!mt){mt=true;requestAnimationFrame(mact)}},{passive:true});
 const show=(l,save)=>{document.documentElement.setAttribute('data-l',l);document.querySelectorAll('.lang').forEach(d=>d.style.display=d.dataset.l===l?'block':'none');
- document.documentElement.lang=l==='pt'?'pt-BR':l;document.title=T[l];cur=l;
+ document.documentElement.lang=l==='pt'?'pt-BR':l;document.title=T[l];cur=l;menu(l);
  document.querySelectorAll('[data-set]').forEach(b=>b.dataset.set===l?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));
  const pf=document.getElementById('mplay');if(pf){pf.href='https://sayandgo.app/?ref='+(window.__sgFrom||('partners-'+l));pf.setAttribute('aria-label',PL[l])}
  if(tt){tt.setAttribute('aria-label',TP[l]);tt.title=TP[l]}const wf=document.getElementById('wfab');if(wf){wf.href=window.__sgFrom?WU[l].replace('text=','text='+encodeURIComponent('Code: '+window.__sgFrom+'\n')):WU[l];wf.setAttribute('aria-label',WB[l]);document.getElementById('wfabl').textContent=WB[l];const mw=document.getElementById('mwa');if(mw){mw.href=wf.href;mw.setAttribute('aria-label',WB[l])}}
