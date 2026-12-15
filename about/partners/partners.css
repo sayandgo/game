@@ -161,7 +161,7 @@ footer ul{list-style:none;padding:0;margin:6px 0 0;display:flex;flex-wrap:wrap;j
 .copy{min-height:44px}
 .strip span{display:block;min-height:2.6em}
 .chips{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.chips button{min-width:0;padding:6px 4px}
-.two{align-items:start}.card{justify-content:flex-start!important}.get{align-self:start}
+.two{align-items:stretch}.card{justify-content:flex-start!important}.get{align-self:start}
 .fw{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:28px;align-items:start}
 .g4 img.top{aspect-ratio:9/16;object-position:top}.g4 li:first-child img{object-position:center 1.5%}
 .founder .maker{font-size:clamp(24px,2.6vw,30px);max-width:30ch}
