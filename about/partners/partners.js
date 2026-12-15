@@ -25,9 +25,14 @@ const show=(l,save)=>{document.documentElement.setAttribute('data-l',l);document
 document.querySelectorAll('[data-set]').forEach(b=>b.addEventListener('click',e=>{e.preventDefault();history.replaceState(null,'','#'+b.dataset.set);show(b.dataset.set,true);scrollTo(0,0)}));
 addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(L.includes(h))show(h,true)});
 show(pick(),false);if(L.includes(location.hash.slice(1)))scrollTo(0,0);
-const calm=matchMedia('(prefers-reduced-motion: reduce)').matches||(navigator.connection&&navigator.connection.saveData);
-const playV=()=>{document.querySelectorAll('video.hv').forEach(v=>{const on=v.closest('.lang').style.display!=='none';if(on&&!calm){v.play().catch(()=>{})}else v.pause()})};
-playV();document.querySelectorAll('[data-set]').forEach(b=>b.addEventListener('click',()=>setTimeout(playV,0)));addEventListener('hashchange',()=>setTimeout(playV,0));
+const vids=()=>[...document.querySelectorAll('video.hv')];
+const stopAll=(keep)=>vids().forEach(v=>{if(v!==keep)v.pause()});
+const sync=v=>{const ph=v.parentElement,b=ph.querySelector('.snd');ph.classList.toggle('playing',!v.paused);if(b){const on=!v.muted;b.setAttribute('aria-pressed',on?'true':'false');b.setAttribute('aria-label',on?b.dataset.off:b.dataset.on)}};
+vids().forEach(v=>{['play','pause','volumechange'].forEach(e=>v.addEventListener(e,()=>sync(v)));v.addEventListener('click',()=>{if(!v.paused)v.pause()})});
+document.querySelectorAll('.vplay').forEach(b=>b.addEventListener('click',()=>{const v=b.parentElement.querySelector('video');stopAll(v);v.muted=false;v.volume=1;v.play().catch(()=>{})}));
+document.querySelectorAll('.snd').forEach(b=>b.addEventListener('click',()=>{const v=b.parentElement.querySelector('video');v.muted=!v.muted}));
+const quiet=()=>setTimeout(()=>{stopAll();vids().forEach(v=>{v.muted=true;sync(v)})},0);
+document.querySelectorAll('[data-set]').forEach(b=>b.addEventListener('click',quiet));addEventListener('hashchange',quiet);
 }
 (function(){
  var code=null;try{var u=new URL(location.href),f=(u.searchParams.get('from')||'').toLowerCase();
@@ -47,7 +52,7 @@ playV();document.querySelectorAll('[data-set]').forEach(b=>b.addEventListener('c
  hit('p='+encodeURIComponent(location.pathname));
  if(code){var seen=null;try{seen=localStorage.getItem('sg-from-seen-'+code);}catch(e){}
   if(!seen){hit('p='+encodeURIComponent('partners-from-'+code)+'&e=true');try{localStorage.setItem('sg-from-seen-'+code,'1');}catch(e){}}}
- document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;
+ document.addEventListener('click',function(e){var vb=e.target.closest&&e.target.closest('.vplay');if(vb)hit('p='+encodeURIComponent(code?'partners-video-play-'+code:'partners-video-play')+'&e=true');var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;
   var h=a.getAttribute('href')||'';
   if(h.indexOf('https://sayandgo.app/?ref=')===0)hit('p='+encodeURIComponent(code?'play-from-partners-'+code:'play-from-partners-'+(document.documentElement.lang||'en').slice(0,2))+'&e=true');
   else if(h.indexOf('https://chat.whatsapp.com/')===0||h.indexOf('https://wa.me/')===0)hit('p='+encodeURIComponent(code?'wa-from-partners-'+code:'wa-from-partners')+'&e=true');
