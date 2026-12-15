@@ -18,7 +18,7 @@ document.querySelectorAll('.copy').forEach(b=>{const t=b.textContent;b.addEventL
 const show=(l,save)=>{document.documentElement.setAttribute('data-l',l);document.querySelectorAll('.lang').forEach(d=>d.style.display=d.dataset.l===l?'block':'none');
  document.documentElement.lang=l==='pt'?'pt-BR':l;document.title=T[l];cur=l;
  document.querySelectorAll('[data-set]').forEach(b=>b.dataset.set===l?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));
- const pf=document.getElementById('pfab');if(pf){pf.href='https://sayandgo.app/?ref='+(window.__sgFrom||('partners-'+l));pf.setAttribute('aria-label',PL[l])}
+ const pf=document.getElementById('mplay');if(pf){pf.href='https://sayandgo.app/?ref='+(window.__sgFrom||('partners-'+l));pf.setAttribute('aria-label',PL[l])}
  const wf=document.getElementById('wfab');if(wf){wf.href=window.__sgFrom?WU[l].replace('text=','text='+encodeURIComponent('Code: '+window.__sgFrom+'\n')):WU[l];wf.setAttribute('aria-label',WB[l]);document.getElementById('wfabl').textContent=WB[l]}
  for(const id of ['navc','mbara']){const a=document.getElementById(id);a.textContent=N[l];a.href=window.__sgFrom?M[l].replace('body=','body='+encodeURIComponent('Code: '+window.__sgFrom+'\r\n')):M[l]}upd();
  if(save){try{localStorage.setItem('sg-plang',l)}catch(e){}}};
