@@ -19,7 +19,7 @@ const show=(l,save)=>{document.documentElement.setAttribute('data-l',l);document
  document.documentElement.lang=l==='pt'?'pt-BR':l;document.title=T[l];cur=l;
  document.querySelectorAll('[data-set]').forEach(b=>b.dataset.set===l?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));
  const wf=document.getElementById('wfab');if(wf){wf.setAttribute('aria-label',WB[l]);document.getElementById('wfabl').textContent=WB[l]}
- for(const id of ['navc','mbara']){const a=document.getElementById(id);a.textContent=N[l];a.href=M[l]}upd();
+ for(const id of ['navc','mbara']){const a=document.getElementById(id);a.textContent=N[l];a.href=window.__sgFrom?M[l].replace('body=','body='+encodeURIComponent('Code: '+window.__sgFrom+'\r\n')):M[l]}upd();
  if(save){try{localStorage.setItem('sg-plang',l)}catch(e){}}};
 document.querySelectorAll('[data-set]').forEach(b=>b.addEventListener('click',e=>{e.preventDefault();history.replaceState(null,'','#'+b.dataset.set);show(b.dataset.set,true);scrollTo(0,0)}));
 addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(L.includes(h))show(h,true)});
@@ -28,15 +28,26 @@ const calm=matchMedia('(prefers-reduced-motion: reduce)').matches||(navigator.co
 const playV=()=>{document.querySelectorAll('video.hv').forEach(v=>{const on=v.closest('.lang').style.display!=='none';if(on&&!calm){v.play().catch(()=>{})}else v.pause()})};
 playV();document.querySelectorAll('[data-set]').forEach(b=>b.addEventListener('click',()=>setTimeout(playV,0)));addEventListener('hashchange',()=>setTimeout(playV,0));
 }
-(function(){if(location.hostname!=='sayandgo.app')return;
+(function(){
+ var code=null;try{var u=new URL(location.href),f=(u.searchParams.get('from')||'').toLowerCase();
+  if(/^[a-z0-9-]{1,24}$/.test(f))code=f;
+  if(u.searchParams.has('from')){u.searchParams.delete('from');history.replaceState(null,'',u.pathname+u.search+u.hash);}}catch(e){}
+ if(!code){try{var k=sessionStorage.getItem('sg-from');if(k&&/^[a-z0-9-]{1,24}$/.test(k))code=k;}catch(e){}}
+ if(code){try{sessionStorage.setItem('sg-from',code);}catch(e){}
+  document.querySelectorAll('a[href^="https://sayandgo.app/?ref=partners-"]').forEach(function(a){a.href='https://sayandgo.app/?ref='+code;});
+  document.querySelectorAll('a[href^="mailto:"]').forEach(function(a){var h=a.getAttribute('href');if(h.indexOf('body=')>0&&h.indexOf('Code%3A')<0)a.setAttribute('href',h.replace('body=','body='+encodeURIComponent('Code: '+code+'\r\n')));});}
+ window.__sgFrom=code;
+ if(location.hostname!=='sayandgo.app')return;
  var U='https://sayandgo.goatcounter.com/count';
  function hit(q){var u=U+'?'+q+'&rnd='+Math.random().toString(36).slice(2);
   try{if(window.fetch){fetch(u,{mode:'no-cors',keepalive:true,credentials:'omit'}).catch(function(){});return;}}catch(e){}
   var i=new Image();i.src=u;}
  hit('p='+encodeURIComponent(location.pathname));
+ if(code){var seen=null;try{seen=localStorage.getItem('sg-from-seen-'+code);}catch(e){}
+  if(!seen){hit('p='+encodeURIComponent('partners-from-'+code)+'&e=true');try{localStorage.setItem('sg-from-seen-'+code,'1');}catch(e){}}}
  document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;
   var h=a.getAttribute('href')||'';
-  if(h.indexOf('https://sayandgo.app/?ref=partners-')===0)hit('p='+encodeURIComponent('play-from-partners-'+(document.documentElement.lang||'en').slice(0,2))+'&e=true');
-  else if(h.indexOf('https://chat.whatsapp.com/')===0||h.indexOf('https://wa.me/')===0)hit('p='+encodeURIComponent('wa-from-partners')+'&e=true');
-  else if(h.indexOf('mailto:')===0)hit('p='+encodeURIComponent('mail-from-partners')+'&e=true');},true);
+  if(h.indexOf('https://sayandgo.app/?ref=')===0)hit('p='+encodeURIComponent(code?'play-from-partners-'+code:'play-from-partners-'+(document.documentElement.lang||'en').slice(0,2))+'&e=true');
+  else if(h.indexOf('https://chat.whatsapp.com/')===0||h.indexOf('https://wa.me/')===0)hit('p='+encodeURIComponent(code?'wa-from-partners-'+code:'wa-from-partners')+'&e=true');
+  else if(h.indexOf('mailto:')===0)hit('p='+encodeURIComponent(code?'mail-from-partners-'+code:'mail-from-partners')+'&e=true');},true);
 })();
