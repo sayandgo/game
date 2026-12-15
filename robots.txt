@@ -3,6 +3,7 @@
 User-agent: *
 Allow: /
 Disallow: /about/changelog/v1/
+Disallow: /about/pitch/SayAndGo-pitch-
 
 User-agent: Googlebot
 User-agent: Bingbot
@@ -22,6 +23,7 @@ User-agent: DuckAssistBot
 User-agent: CCBot
 Allow: /
 Disallow: /about/changelog/v1/
+Disallow: /about/pitch/SayAndGo-pitch-
 
 
 Sitemap: https://sayandgo.app/sitemap.xml
