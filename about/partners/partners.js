@@ -24,7 +24,7 @@ const show=(l,save)=>{document.documentElement.setAttribute('data-l',l);document
  document.documentElement.lang=l==='pt'?'pt-BR':l;document.title=T[l];cur=l;
  document.querySelectorAll('[data-set]').forEach(b=>b.dataset.set===l?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));
  const pf=document.getElementById('mplay');if(pf){pf.href='https://sayandgo.app/?ref='+(window.__sgFrom||('partners-'+l));pf.setAttribute('aria-label',PL[l])}
- if(tt){tt.setAttribute('aria-label',TP[l]);tt.title=TP[l]}const wf=document.getElementById('wfab');if(wf){wf.href=window.__sgFrom?WU[l].replace('text=','text='+encodeURIComponent('Code: '+window.__sgFrom+'\n')):WU[l];wf.setAttribute('aria-label',WB[l]);document.getElementById('wfabl').textContent=WB[l]}
+ if(tt){tt.setAttribute('aria-label',TP[l]);tt.title=TP[l]}const wf=document.getElementById('wfab');if(wf){wf.href=window.__sgFrom?WU[l].replace('text=','text='+encodeURIComponent('Code: '+window.__sgFrom+'\n')):WU[l];wf.setAttribute('aria-label',WB[l]);document.getElementById('wfabl').textContent=WB[l];const mw=document.getElementById('mwa');if(mw){mw.href=wf.href;mw.setAttribute('aria-label',WB[l])}}
  for(const id of ['navc','mbara']){const a=document.getElementById(id);a.textContent=N[l];a.href=window.__sgFrom?M[l].replace('body=','body='+encodeURIComponent('Code: '+window.__sgFrom+'\r\n')):M[l]}upd();
  if(save){try{localStorage.setItem('sg-plang',l)}catch(e){}}};
 document.querySelectorAll('[data-set]').forEach(b=>b.addEventListener('click',e=>{e.preventDefault();history.replaceState(null,'','#'+b.dataset.set);show(b.dataset.set,true);scrollTo(0,0)}));
