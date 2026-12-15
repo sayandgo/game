@@ -36,6 +36,10 @@ section{padding:96px 0}
 .b1.wa{background:#128c4a;box-shadow:0 10px 24px -8px rgba(18,140,74,.5),inset 0 -3px 0 rgba(0,0,0,.12)}.b1.wa:hover{background:#0d6e3a}
 .b2{background:#fff;color:var(--ink);border:1.5px solid var(--line)}
 .b2:hover{border-color:var(--ink)}
+.b2.gp{gap:8px;padding:15px 28px 15px 20px;border:0;color:#fff;background:radial-gradient(120% 160% at 50% 0%,#b8ffbf 0%,#5fe06f 30%,#28b448 70%,#1a9a3a 100%);box-shadow:0 10px 24px -8px rgba(26,154,58,.6),inset 0 -3px 0 #1a8a36}
+.b2.gp:hover{filter:brightness(1.06);transform:translateY(-1px);border-color:transparent}
+.b2.gp svg{width:28px;height:28px;filter:drop-shadow(0 2px 0 #13702e)}
+.b2.gp b{font:900 18px/1 'Arial Rounded MT Bold','Trebuchet MS',system-ui,sans-serif;letter-spacing:.08em;text-shadow:0 2px 0 #13702e}
 .b2.lt{background:transparent;color:#fff;border-color:rgba(255,255,255,.35)}
 .b2.lt:hover{border-color:#fff}
 .wide{width:100%}
@@ -202,6 +206,16 @@ dialog.guide::backdrop{background:rgba(22,32,74,.6)}
  .gd{padding:22px}
  .gd-top{top:-22px}
  body .mbar{display:flex}
+ .hero .btns{display:none}
+ .hero-in{display:flex;flex-direction:column;gap:0;align-items:stretch}.hero-t{display:contents}
+ .hero .kick{order:1;align-self:flex-start}.hero h1{order:2}.phones{order:3;margin:10px auto 22px}.hero .lead{order:4}.hero .trust{order:5}
+ body .mbar{gap:0;border-radius:99px;overflow:hidden;box-shadow:0 14px 30px -8px rgba(27,33,64,.45);border:3px solid #fff;background:#fff}
+ body .mbar a{border-radius:0;box-shadow:none}
+ .mbar .mplay{flex:0 0 31%;display:flex;align-items:center;justify-content:center;gap:4px;padding:0 8px;color:#fff;background:radial-gradient(120% 140% at 50% 0%,#b8ffbf 0%,#5fe06f 30%,#28b448 70%,#1a9a3a 100%);box-shadow:inset 0 -4px 0 #1a8a36}
+ .mbar .mplay svg{width:26px;height:26px;flex:none;filter:drop-shadow(0 2px 0 #13702e)}
+ .mbar .mplay b{font:900 15px/1 'Arial Rounded MT Bold','Trebuchet MS',system-ui,sans-serif;letter-spacing:.06em;text-shadow:0 2px 0 #13702e}
+ .mbar .mgo{flex:1;border-left:3px solid #fff;box-shadow:inset 0 -4px 0 rgba(0,0,0,.14);font:800 17px/1.2 'Nunito Sans',sans-serif;padding:14px 8px;display:flex;align-items:center;justify-content:center}
+ .mbar a:focus-visible{outline:3px solid var(--gold);outline-offset:-4px}
  body.mb .mbar{transform:none}
  body{padding-bottom:0}
  .end{padding-bottom:110px}
