@@ -21,8 +21,8 @@ addEventListener('scroll',()=>{if(!mt){mt=true;requestAnimationFrame(mact)}},{pa
 const show=(l,save)=>{document.querySelectorAll('.lang').forEach(d=>d.style.display=d.dataset.l===l?'block':'none');
  document.documentElement.lang=l==='pt'?'pt-BR':l;document.title=T[l];
  document.querySelectorAll('[data-set]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===l));
- const n=document.getElementById('navc');n.textContent=NAV[l];n.href=WAU[l];
- const m=document.getElementById('mbara');m.textContent=CTA[l];m.href=WAU[l];const pf=document.getElementById('mplay');if(pf){pf.href='https://sayandgo.app/?ref=clinics-'+l;pf.setAttribute('aria-label',CTA2[l])}cur=l;menu(l);upd();
+ const n=document.getElementById('navc');n.textContent=NAV[l];n.href='#m-dl-'+l;
+ const m=document.getElementById('mbara');m.textContent=CTA[l];m.href='#m-dl-'+l;const pf=document.getElementById('mplay');if(pf){pf.href='https://sayandgo.app/?ref=clinics-'+l;pf.setAttribute('aria-label',CTA2[l])}cur=l;menu(l);upd();
  if(tt){tt.setAttribute('aria-label',TOP[l]);tt.title=TOP[l]}const wf=document.getElementById('wfab');if(wf){wf.href=WAU[l];wf.setAttribute('aria-label',WAB[l]);document.getElementById('wfabl').textContent=WAB[l];const mw=document.getElementById('mwa');if(mw){mw.href=WAU[l];mw.setAttribute('aria-label',WAB[l])}}
  if(save){try{localStorage.setItem('sg-lang',l)}catch(e){}}};
 document.querySelectorAll('[data-set]').forEach(b=>b.addEventListener('click',()=>show(b.dataset.set,true)));
