@@ -20,7 +20,7 @@ sn.querySelectorAll('a').forEach((a,i)=>{const w=i===on;a.classList.toggle('on',
 if(on!==mlast){mlast=on;const a=sn.querySelectorAll('a')[on],c=sn.firstChild;if(a&&c&&c.scrollWidth>c.clientWidth)c.scrollTo({left:a.offsetLeft-c.clientWidth/2+a.clientWidth/2,behavior:'smooth'})}};
 addEventListener('scroll',()=>{if(!mt){mt=true;requestAnimationFrame(mact)}},{passive:true});
 const show=(l,save)=>{document.querySelectorAll('.lang').forEach(d=>d.style.display=d.dataset.l===l?'block':'none');
- document.documentElement.lang=l==='pt'?'pt-BR':l;document.title=T[l];
+ document.documentElement.lang={'pt':'pt-BR','es-mx':'es-MX','es-ar':'es-AR'}[l]||l;document.title=T[l];
  document.querySelectorAll('[data-set]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===l));
  const n=document.getElementById('navc');n.textContent=NAV[l];n.href='#m-dl-'+l;
  const m=document.getElementById('mbara');m.textContent=CTA[l];m.href='#m-dl-'+l;const pf=document.getElementById('mplay');if(pf){pf.href='https://sayandgo.app/?ref=clinics-'+l;pf.setAttribute('aria-label',CTA2[l])}cur=l;menu(l);upd();

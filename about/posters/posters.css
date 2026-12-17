@@ -406,3 +406,9 @@ textarea.pni{resize:none;min-height:76px}
 .ft-bot nav{display:flex;gap:22px}.ft-bot a{color:#aeb8e6;text-decoration:none}
 @media (max-width:900px){.ft-g{grid-template-columns:1fr 1fr;gap:36px 28px}.ft-brand{grid-column:1/-1}}
 @media (max-width:640px){.end{padding:52px 0 110px}.ft-brand .b2{display:block;text-align:center}.ft-g{padding-bottom:40px}}
+
+.whoc .wl{margin:0 0 22px;font:600 clamp(22px,2.4vw,28px)/1.25 'Fredoka',sans-serif;color:var(--ink)}
+.wst{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 20px;margin:0 0 18px}
+.wst b{display:block;font:600 30px/1.1 'Fredoka',sans-serif;color:var(--or);margin-bottom:6px}
+.wst span{font-size:16px;line-height:1.45;color:var(--mute)}
+.whoc .wp{margin:0;font-size:15.5px;color:var(--mute)}
