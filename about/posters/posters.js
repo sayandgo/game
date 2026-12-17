@@ -41,7 +41,7 @@ const pfit=(c,x,mw)=>{while(x.length>1&&c.measureText(x).width>mw)x=x.slice(0,-1
 const pwrap=(c,s,mw)=>{const ls=[];let cur='';for(const w of s.split(' ')){const n=cur?cur+' '+w:w;if(!cur||c.measureText(n).width<=mw)cur=n;else{ls.push(cur);cur=w}}if(cur)ls.push(cur);return ls};
 const pdraw=async(t,l,name,cv,ct)=>{const im=await pimg(t,l),W=im.naturalWidth,H=im.naturalHeight;cv.width=W;cv.height=H;const c=cv.getContext('2d');c.drawImage(im,0,0);
  try{await document.fonts.load('600 40px Fredoka',name+ct)}catch(e){}
- const mw=W*.38,rx=W*.9332,by=H*.9555,top=ct?W*.0225:W*.02519,mid=W*.0225,min=W*.0165,cf=W*.0185,cl=ct?cf*1.5:0,F=s=>'600 '+s+'px Fredoka, sans-serif';
+ const mw=W*.38,rx=W*.9332,BL=[H*.9363,H*.9555,H*.9746];let nl=0;const top=(ct||name.indexOf('\n')>0)?W*.0225:W*.02519,mid=W*.0225,min=W*.0165,cf=W*.0185,F=s=>'600 '+s+'px Fredoka, sans-serif';
  c.textAlign='right';c.textBaseline='alphabetic';c.beginPath();c.rect(W*.545,H*.8976,W*.455,H*.1024);c.clip();
  if(name){c.fillStyle='#ff7a1a';const raw=name.split('\n').slice(0,2);let ls=raw,fs=top;
   const fits=(arr,s)=>{c.font=F(s);return arr.every(x=>c.measureText(x).width<=mw)};
@@ -49,8 +49,8 @@ const pdraw=async(t,l,name,cv,ct)=>{const im=await pimg(t,l),W=im.naturalWidth,H
   else{for(fs=top;fs>=min&&!fits(raw,fs);fs-=W*.0012);}
   c.font=F(fs);if(ls.length>2){ls=ls.slice(0,2);ls[1]=ls[1]+'…'}
   ls=ls.map(x=>x.endsWith('…')?pfit(c,x.slice(0,-1),mw-fs)+'…':pfit(c,x,mw));
-  ls.forEach((x,i)=>c.fillText(x,rx,by-cl-(ls.length-1-i)*fs*1.2))}
- if(ct){c.fillStyle='#1b2140';c.font='600 '+cf+'px Fredoka, sans-serif';c.fillText(pfit(c,ct,mw),rx,by)}};
+  ls.forEach((x,i)=>c.fillText(x,rx,BL[i]));nl=ls.length}
+ if(ct){c.fillStyle='#1b2140';c.font='600 '+cf+'px Fredoka, sans-serif';c.fillText(pfit(c,ct,mw),rx,BL[nl])}};
 const pdfb=(jpg,w,h)=>{const e=new TextEncoder(),parts=[],offs=[];let len=0;const add=b=>{parts.push(b);len+=b.length},s=x=>add(e.encode(x));
  s(PC+'PDF-1.4\n');const obj=(n,b)=>{offs[n]=len;s(n+' 0 obj\n'+b+'\nendobj\n')};
  obj(1,'<< /Type /Catalog /Pages 2 0 R >>');obj(2,'<< /Type /Pages /Kids [3 0 R] /Count 1 >>');
