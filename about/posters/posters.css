@@ -412,3 +412,8 @@ textarea.pni{resize:none;min-height:76px}
 .wst b{display:block;font:600 30px/1.1 'Fredoka',sans-serif;color:var(--or);margin-bottom:6px}
 .wst span{font-size:16px;line-height:1.45;color:var(--mute)}
 .whoc .wp{margin:0;font-size:15.5px;color:var(--mute)}
+
+.pv{height:auto}.hph{margin:0;border-radius:26px;overflow:hidden;box-shadow:0 40px 70px -34px rgba(27,33,64,.5);background:#efe6d6}
+.hph img{display:block;width:100%;height:auto}
+@media (max-width:900px){.pv{max-width:560px}}
+@media (min-width:981px){.hero .pv{margin-bottom:76px}}
