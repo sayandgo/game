@@ -379,3 +379,4 @@ body.lbon{overflow:hidden}
 .pst .zoom .zi{display:none}
 textarea.pni{resize:none;min-height:76px}
 .pnm .pcl{margin-top:14px}
+@media (max-width:360px){.top .wrap{padding:0 12px;gap:8px}.lsw{gap:1px;padding:2px}.lsw button{min-width:34px;padding:8px 3px;font-size:12px}}
