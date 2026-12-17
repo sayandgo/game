@@ -417,3 +417,10 @@ textarea.pni{resize:none;min-height:76px}
 .hph img{display:block;width:100%;height:auto}
 @media (max-width:900px){.pv{max-width:560px}}
 @media (min-width:981px){.hero .pv{margin-bottom:76px}}
+
+@media (min-width:981px){.hero .pv{margin-bottom:0}.hero-in{align-items:stretch}.pv,.pv .hph{height:100%}.pv .hph img{height:100%;object-fit:cover}}
+
+.hph picture{display:block}
+@media (min-width:981px){.hph picture{height:100%}}
+
+@media (min-width:981px){.hero-in{align-items:center}.pv,.pv .hph,.hph picture{height:auto}.pv .hph img{height:auto;object-fit:fill}.hero .pv{margin-bottom:76px}}
