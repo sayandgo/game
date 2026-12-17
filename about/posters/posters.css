@@ -435,3 +435,12 @@ textarea.pni{resize:none;min-height:76px}
 .lcs .lci{display:block;width:100%;height:auto;aspect-ratio:600/315;object-fit:cover;background:#efe6d6;border-bottom:1px solid var(--line)}
 .lcs .lct{display:flex;flex:1;flex-direction:column;justify-content:space-between;gap:14px;padding:16px 18px 16px}
 @media(max-width:520px){.lcs a{flex-direction:column;align-items:stretch}.lcs .lct{flex-direction:row;align-items:center;justify-content:space-between}}
+/* article cards on phones: compact row with a small thumbnail */
+@media(max-width:520px){
+.lcs{gap:10px}
+.lcs a{flex-direction:row;align-items:center;gap:0;border-radius:18px}
+.lcs .lci{flex:none;width:88px;height:88px;aspect-ratio:1/1;object-fit:cover;object-position:100% 50%;border-bottom:0;border-right:1px solid var(--line)}
+.lcs .lct{padding:10px 14px 10px 14px;flex-direction:row;align-items:center;justify-content:space-between;gap:10px}
+.lcs a{font-size:15px;line-height:1.28}
+.lcs svg{width:20px;height:20px}
+}
