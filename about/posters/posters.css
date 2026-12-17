@@ -444,3 +444,5 @@ textarea.pni{resize:none;min-height:76px}
 .lcs a{font-size:15px;line-height:1.28}
 .lcs svg{width:20px;height:20px}
 }
+.lcs picture{display:contents}
+@media(max-width:520px){.lcs .lci{object-position:center}}
