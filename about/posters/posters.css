@@ -390,3 +390,19 @@ textarea.pni{resize:none;min-height:76px}
 @media (max-width:640px){.pv .pst{margin-left:-142px}}
 @media (max-width:360px){.pv .pst{margin-left:-125px}}
 .pv .pst{border:1px solid #e9dfcc;box-shadow:0 30px 60px -28px rgba(27,33,64,.5)}
+.end{padding-top:44px;padding-bottom:36px}@media (max-width:640px){.end{padding-top:36px;padding-bottom:110px}}
+.end .addr{margin-top:0}
+.end .coop2{font:600 clamp(20px,2.6vw,26px)/1.35 'Fredoka',sans-serif;color:#fff;margin:0 0 18px}.end .coop2 a{color:#ffd23f;text-decoration:underline;text-underline-offset:4px;white-space:nowrap}
+
+.end{text-align:left;padding:72px 0 28px}
+.end .ft{max-width:1120px}
+.ft-g{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:40px 48px;padding-bottom:56px}
+.ft-mot{margin:0 0 22px;font:600 15px 'Fredoka',sans-serif;color:#ffd23f;letter-spacing:.02em}
+.ft-h{margin:0 0 22px;font:600 clamp(26px,3vw,36px)/1.15 'Fredoka',sans-serif;color:#fff;max-width:14em}
+.ft-k{margin:0 0 16px;font:800 12.5px 'Nunito Sans',sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#8f9bd6}
+.ft-c ul{list-style:none;margin:0;padding:0;display:grid;gap:11px}
+.ft-c a{color:#e3e7fb;text-decoration:none;font-size:15.5px}.ft-c a:hover,.ft-bot a:hover{color:#ffd23f}
+.ft-bot{display:flex;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;padding-top:22px;border-top:1px solid rgba(255,255,255,.14);font-size:13.5px;color:#8f9bd6}
+.ft-bot nav{display:flex;gap:22px}.ft-bot a{color:#aeb8e6;text-decoration:none}
+@media (max-width:900px){.ft-g{grid-template-columns:1fr 1fr;gap:36px 28px}.ft-brand{grid-column:1/-1}}
+@media (max-width:640px){.end{padding:52px 0 110px}.ft-brand .b2{display:block;text-align:center}.ft-g{padding-bottom:40px}}
