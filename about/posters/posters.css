@@ -424,3 +424,14 @@ textarea.pni{resize:none;min-height:76px}
 @media (min-width:981px){.hph picture{height:100%}}
 
 @media (min-width:981px){.hero-in{align-items:center}.pv,.pv .hph,.hph picture{height:auto}.pv .hph img{height:auto;object-fit:fill}.hero .pv{margin-bottom:76px}}
+/* steps: light row with connectors instead of beige pills */
+.sts{gap:0;margin:30px 0 14px;align-items:center}
+.sts li{background:none;border:0;border-radius:0;padding:0;gap:12px;font-size:18px;color:var(--ink)}
+.sts li+li::before{content:"";display:block;width:44px;height:2px;margin:0 20px;border-radius:2px;background:linear-gradient(90deg,#efd9b6,#f4b36b)}
+.sts .stn{width:32px;height:32px;font-size:16px;box-shadow:0 4px 10px -4px rgba(217,98,23,.55)}
+@media (max-width:760px){.sts{flex-direction:column;align-items:flex-start;gap:12px;width:max-content;max-width:100%;margin-left:auto;margin-right:auto}.sts li+li::before{display:none}.sts li{font-size:17px}}
+/* article cards with cover images */
+.lcs a{padding:0;gap:0;overflow:hidden;justify-content:flex-start}
+.lcs .lci{display:block;width:100%;height:auto;aspect-ratio:600/315;object-fit:cover;background:#efe6d6;border-bottom:1px solid var(--line)}
+.lcs .lct{display:flex;flex:1;flex-direction:column;justify-content:space-between;gap:14px;padding:16px 18px 16px}
+@media(max-width:520px){.lcs a{flex-direction:column;align-items:stretch}.lcs .lct{flex-direction:row;align-items:center;justify-content:space-between}}
