@@ -40,13 +40,14 @@ const PC=String.fromCharCode(37),pbase={};
 const pimg=(t,l)=>{const k=t+l;if(!pbase[k])pbase[k]=new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=no;i.src='base-'+t+'-'+l+'.jpg'});return pbase[k]};
 const pfit=(c,x,mw)=>{while(x.length>1&&c.measureText(x).width>mw)x=x.slice(0,-1);return x};
 const pwrap=(c,s,mw)=>{const ls=[];let cur='';for(const w of s.split(' ')){const n=cur?cur+' '+w:w;if(!cur||c.measureText(n).width<=mw)cur=n;else{ls.push(cur);cur=w}}if(cur)ls.push(cur);return ls};
+const pbal=(c,s,mw)=>{const w=s.split(' ');if(w.length<2)return null;let best=null,bw=1e9;for(let i=1;i<w.length;i++){const a=w.slice(0,i).join(' '),b=w.slice(i).join(' '),m=Math.max(c.measureText(a).width,c.measureText(b).width);if(m<bw){bw=m;best=[a,b]}}return bw<=mw?best:null};
 const pdraw=async(t,l,name,cv,ct)=>{const im=await pimg(t,l),W=im.naturalWidth,H=im.naturalHeight;cv.width=W;cv.height=H;const c=cv.getContext('2d');c.drawImage(im,0,0);
  try{await document.fonts.load('600 40px Fredoka',name+ct)}catch(e){}
  const mw=W*.38,rx=W*.9332,BL=[H*.9363,H*.9555,H*.9746];let nl=0;const top=(ct||name.indexOf('\n')>0)?W*.0225:W*.02519,mid=W*.0225,min=W*.0165,cf=W*.0185,F=s=>'600 '+s+'px Fredoka, sans-serif';
  c.textAlign='right';c.textBaseline='alphabetic';c.beginPath();c.rect(W*.545,H*.8976,W*.455,H*.1024);c.clip();
  if(name){c.fillStyle='#ff7a1a';const raw=name.split('\n').slice(0,2);let ls=raw,fs=top;
   const fits=(arr,s)=>{c.font=F(s);return arr.every(x=>c.measureText(x).width<=mw)};
-  if(raw.length===1){if(fits(raw,W*.0205)){for(fs=top;fs>=W*.0205&&!fits(raw,fs);fs-=W*.0012);}else{fs=mid;c.font=F(fs);ls=pwrap(c,raw[0],mw)}}
+  if(raw.length===1){if(fits(raw,W*.0205)){for(fs=top;fs>=W*.0205&&!fits(raw,fs);fs-=W*.0012);}else{fs=mid;c.font=F(fs);ls=pwrap(c,raw[0],mw);if(ls.length===2){const bl=pbal(c,raw[0],mw);if(bl)ls=bl}}}
   else{for(fs=top;fs>=min&&!fits(raw,fs);fs-=W*.0012);}
   c.font=F(fs);if(ls.length>2){ls=ls.slice(0,2);ls[1]=ls[1]+'…'}
   ls=ls.map(x=>x.endsWith('…')?pfit(c,x.slice(0,-1),mw-fs)+'…':pfit(c,x,mw));
