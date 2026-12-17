@@ -78,7 +78,7 @@ addEventListener('hashchange',()=>setTimeout(prefresh,0));
 document.addEventListener('click',async e=>{const a=e.target.closest&&e.target.closest('.dlc .b1');if(!a)return;const name=pname(),ct=pcont();if(!name&&!ct)return;e.preventDefault();
  const t=a.closest('.dlc').dataset.t,cv=document.createElement('canvas');try{await pdraw(t,cur,name,cv,ct)}catch(x){location.href=a.getAttribute('href');return}
  cv.toBlob(async bl=>{const pdf=pdfb(new Uint8Array(await bl.arrayBuffer()),cv.width,cv.height),u=URL.createObjectURL(pdf),d=document.createElement('a');
-  d.href=u;d.download='say-and-go-poster-'+(t==='club'?'club':'waiting-room')+'-'+pslug((name||ct).replace('\n',' '))+'-'+cur+'.pdf';document.body.appendChild(d);d.click();d.remove();setTimeout(()=>URL.revokeObjectURL(u),5000)},'image/jpeg',.92)});
+  d.href=u;d.download='say-and-go-poster-'+(t==='club'?'club':t==='cafe'?'cafe':'waiting-room')+'-'+pslug((name||ct).replace('\n',' '))+'-'+cur+'.pdf';document.body.appendChild(d);d.click();d.remove();setTimeout(()=>URL.revokeObjectURL(u),5000)},'image/jpeg',.92)});
 show(pick(),false);
 }
 (function(){if(location.hostname!=='sayandgo.app')return;
@@ -89,7 +89,7 @@ show(pick(),false);
  hit('p='+encodeURIComponent(location.pathname));
  document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;
   var h=a.getAttribute('href')||'';
-  if(/\.pdf$/.test(h)){var m=h.match(/poster-(waiting-room|club)-([\w-]+)\.pdf/);if(m)hit('p='+encodeURIComponent('poster-download-'+(a.dataset.named==='1'?'named-':'')+m[1]+'-'+m[2])+'&e=true');}
+  if(/\.pdf$/.test(h)){var m=h.match(/poster-(waiting-room|club|cafe)-([\w-]+)\.pdf/);if(m)hit('p='+encodeURIComponent('poster-download-'+(a.dataset.named==='1'?'named-':'')+m[1]+'-'+m[2])+'&e=true');}
   else if(h.indexOf('https://sayandgo.app/?ref=posters-')===0)hit('p='+encodeURIComponent('play-from-posters-'+(function(l){l=(l||'en').toLowerCase();return l.indexOf('es-')===0?l:l.slice(0,2)})(document.documentElement.lang))+'&e=true');
   else if(h.indexOf('https://wa.me/')===0||h.indexOf('https://chat.whatsapp.com/')===0)hit('p='+encodeURIComponent('wa-from-posters')+'&e=true');
   else if(h.indexOf('mailto:')===0)hit('p='+encodeURIComponent('mail-from-posters')+'&e=true');},true);
