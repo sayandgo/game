@@ -910,7 +910,14 @@ details.langs[open] .lg-ch{transform:rotate(-135deg) translate(-2px,-2px)}
 .play-br{background:#fff;color:var(--ink);border:2px solid var(--ink);padding:8px 14px;margin-right:8px;box-shadow:3px 3px 0 var(--ink)}
 @media (max-width:1180px){.play-br{display:none}}
 .art-cta .cta-br{margin-left:8px}
-@media (max-width:560px){.art-cta .cta-br{margin:10px 0 0}.fin-text .ctas{gap:12px}}
+@media (max-width:560px){
+.ctas:has(.cta-br){flex-wrap:nowrap;gap:10px}
+.ctas:has(.cta-br) .cta{flex:1 1 0;min-width:0;box-sizing:border-box;padding:14px 8px;font-size:18px;text-align:center;white-space:nowrap}
+.ctas:has(.cta-br) .fl{width:23px;height:15px;margin-right:6px;vertical-align:-2px}
+.art-cta .cta{box-sizing:border-box;width:calc(50% - 7px);padding:14px 6px;font-size:18px;text-align:center;white-space:nowrap}
+.art-cta .cta-br{margin:0}
+.art-cta .cta .fl{width:23px;height:15px;margin-right:6px;vertical-align:-2px}
+}
 
 .fl{display:inline-block;vertical-align:-3px;margin-right:9px;width:27px;height:18px;border-radius:3px}
 .play .fl{width:21px;height:14px;vertical-align:-2px;margin-right:7px}
