@@ -1,4 +1,4 @@
-# Say&Go kini punya versi untuk belajar bahasa Portugis lisan
+# Say&Go kini mengajarkan bahasa Portugis Brasil lisan
 
 > Versi baru Say&Go membantu anak 4 sampai 7 tahun belajar bicara bahasa Portugis Brasil: lihat gambar, dengar kata, ucapkan, lalu pahlawan berlari.
 

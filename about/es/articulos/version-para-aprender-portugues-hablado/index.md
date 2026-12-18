@@ -1,4 +1,4 @@
-# Say&Go ahora tiene una versión para aprender portugués hablado
+# Say&Go ahora enseña portugués de Brasil hablado
 
 > Una nueva versión de Say&Go ayuda a niños de 4 a 7 años a hablar portugués de Brasil igual: ven la imagen, oyen la palabra, la dicen, y el héroe sigue corriendo.
 

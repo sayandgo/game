@@ -1,4 +1,4 @@
-# O Say&Go agora tem uma versão para aprender português falado
+# O Say&Go agora ensina português do Brasil falado
 
 > Uma nova versão do Say&Go ajuda crianças de 4 a 7 anos a aprender a falar português do Brasil do mesmo jeito: vê a figura, ouve a palavra, fala, e o herói corre.
 

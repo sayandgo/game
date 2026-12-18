@@ -1,4 +1,4 @@
-# Say&Go now has a version for learning spoken Portuguese
+# Say&Go now teaches spoken Brazilian Portuguese
 
 > A new version of Say&Go helps children aged 4 to 7 learn to speak Brazilian Portuguese the same way: see a picture, hear the word, say it, and the hero runs on.
 
