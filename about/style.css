@@ -904,3 +904,10 @@ details.langs[open] .lg-ch{transform:rotate(-135deg) translate(-2px,-2px)}
 .pk-jpg small{font-weight:600;opacity:.75;margin-left:2px}
 .pk-jpg:hover,.pk-jpg:focus-visible{background:var(--red)}
 @media (max-width:560px){.pk-jpg small{display:none}}
+
+.cta-br{background:#fff;color:var(--ink);border:3px solid var(--ink);padding:13px 26px;box-shadow:4px 4px 0 var(--ink)}
+.cta-br:after{display:none}
+.play-br{background:#fff;color:var(--ink);border:2px solid var(--ink);padding:8px 14px;margin-right:8px;box-shadow:3px 3px 0 var(--ink)}
+@media (max-width:1180px){.play-br{display:none}}
+.art-cta .cta-br{margin-left:8px}
+@media (max-width:560px){.art-cta .cta-br{margin:10px 0 0}.fin-text .ctas{gap:12px}}
