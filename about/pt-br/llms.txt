@@ -25,6 +25,7 @@ This file covers https://sayandgo.app/about/pt-br/. Índice principal do site: h
 - [Dez minutos por dia: uma rotina de inglês para crianças de 4 a 7](https://sayandgo.app/about/pt-br/artigos/rotina-de-ingles-de-10-minutos-por-dia/index.md): Um plano semanal simples para pais ocupados: dez minutos de fala, duas frases em casa, uma apresentação no fim de semana e o que fazer nos dias ruins.
 - [Por que fazemos o Say&Go: a história de uma mãe e uma missão](https://sayandgo.app/about/pt-br/artigos/por-que-fazemos-o-say-and-go/index.md): Como uma mãe de três criou um jogo de voz para os filhos falarem inglês, e por que o Say&Go quer que toda criança com celular pratique falar todo dia.
 - [Tempo de tela dos 4 aos 7 anos: quando um app ajuda e quando não](https://sayandgo.app/about/pt-br/artigos/tempo-de-tela-para-criancas-de-4-a-7-anos/index.md): Quanto tempo de tela é aceitável dos 4 aos 7 anos, o que a OMS e os pediatras dizem de fato e um teste simples para separar um app de aprendizado de um passatempo.
+- [O Say&Go agora tem uma versão para aprender português falado](https://sayandgo.app/about/pt-br/artigos/versao-para-aprender-portugues-falado/index.md): Uma nova versão do Say&Go ajuda crianças de 4 a 7 anos a aprender a falar português do Brasil do mesmo jeito: vê a figura, ouve a palavra, fala, e o herói corre.
 
 ## Optional
 - [Índice principal do site](https://sayandgo.app/llms.txt)
