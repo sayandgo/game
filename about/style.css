@@ -911,3 +911,7 @@ details.langs[open] .lg-ch{transform:rotate(-135deg) translate(-2px,-2px)}
 @media (max-width:1180px){.play-br{display:none}}
 .art-cta .cta-br{margin-left:8px}
 @media (max-width:560px){.art-cta .cta-br{margin:10px 0 0}.fin-text .ctas{gap:12px}}
+
+.fl{display:inline-block;vertical-align:-3px;margin-right:9px;width:27px;height:18px;border-radius:3px}
+.play .fl{width:21px;height:14px;vertical-align:-2px;margin-right:7px}
+@media (max-width:560px){.play .fl{display:none}}
