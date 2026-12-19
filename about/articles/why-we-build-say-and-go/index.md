@@ -11,7 +11,7 @@ Publisher: Say&Go (https://sayandgo.app/)
 - Our mission: make communication easy around the world and build a more intelligent, connected and empowered world, starting with children.
 - Say&Go began as a simple game Julia S. made for her own children after the family moved to a new country.
 - In Brazil, Mexico and Indonesia alone there are about 36 million children aged 4 to 7, and most have nobody to practice English with at home.
-- The first 10 islands and a castle are free for every family, with no ads and no accounts, on the phone a family already has.
+- The first island, the Christmas island and Santa's village are free for every family, with no ads and no accounts, and more islands open with an access code, on the phone a family already has.
 
 Say&Go is a voice game for children aged 4 to 7. A picture appears on the road, the narrator says the word, and the hero runs on only when the child says it out loud. This article is about why we build it and who it is for.
 
@@ -49,7 +49,7 @@ Say&Go is built for exactly this gap: a child who cannot read yet, a parent who 
 
 - **Speaking is the controller.** The child says each word, then short phrases, then whole sentences, to move the hero on.
 - **No reading needed.** Every word comes with a picture and a clear voice.
-- **Free for every family:** the first 10 islands and a castle, with no ads and nothing to buy inside them. Through schools and partners, children who need it most will get full access free.
+- **Free to start for every family:** the first island, the Christmas island and Santa's village, with no ads and nothing to buy inside the game. More islands open with an access code. Through schools and partners, children who need it most will get full access free.
 - **Safe by design.** No accounts, no names, the game does not record or keep a child's voice, and progress stays on the device.
 - **Works offline** after the first visit and installs to the home screen like an app.
 - **Parents see progress** in their own language: English, Português, Español, Bahasa Indonesia or 简体中文.

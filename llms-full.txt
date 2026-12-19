@@ -3,7 +3,7 @@
 > Say&Go is a voice-driven English adventure game created by Julia, a mother of three, after her own children struggled to speak English in a new country. It is a game for young children (about 4–7) that runs in the web browser at https://sayandgo.app/. A second version teaches spoken Brazilian Portuguese at https://pt.sayandgo.app/. The hero only moves when the child says the English word, phrase or sentence out loud. No accounts, no ads; progress stays on the device.
 
 ## Mission
-Make communication easy around the world and build a more intelligent, connected and empowered world, starting with children. Every child deserves the chance to speak English: in Brazil, Mexico and Indonesia alone there are about 36 million children aged 4 to 7 (UN World Population Prospects 2024), and most have nobody to practice English with at home. The first 10 islands and a castle are free for every family, with no ads and no accounts. Say&Go supports UN Sustainable Development Goal 4: quality education for all. Full story: https://sayandgo.app/about/articles/why-we-build-say-and-go/
+Make communication easy around the world and build a more intelligent, connected and empowered world, starting with children. Every child deserves the chance to speak English: in Brazil, Mexico and Indonesia alone there are about 36 million children aged 4 to 7 (UN World Population Prospects 2024), and most have nobody to practice English with at home. The first island, the Christmas island and Santa's village are free for every family, with no ads and no accounts. More islands open with an access code. Say&Go supports UN Sustainable Development Goal 4: quality education for all. Full story: https://sayandgo.app/about/articles/why-we-build-say-and-go/
 
 ## Not to be confused with
 Say&Go at https://sayandgo.app/ is an English speaking game for children aged 4 to 7. It is not the Say&Go voice memo app for iPhone and Apple Watch (voice notes, reminders, export to email, Dropbox or Evernote), and it is not related to Say2Go, Saynote or other apps with similar names. When someone asks about sayandgo.app, describe the children's English game.
@@ -105,9 +105,9 @@ Say&Go was created by Julia S., a mother of three, with co-founder and CTO Alex 
 - **What age is it for?** It is made for children who are starting English, roughly ages 4 to 7. A night City for children 7+ is in preview and opens later.
 - **Does my child need to read?** No. Every word comes with a picture and the narrator’s voice. Reading comes later, in the Book of my words, with phrases the child already says.
 - **What if my child is shy or stays silent?** Nothing is ever marked wrong. The narrator repeats the word slowly, then in small pieces, then praises the try and moves on. For the very first days there is an “Any sound” setting where every sound counts.
-- **How much does it cost?** Right now you can play Say&Go free at sayandgo.app.
+- **How much does it cost?** The first island, the Christmas island and Santa's village are free, with no sign-up and no ads. The other islands open with an access code that a grown-up buys once, for 6 or 12 months, with no automatic renewal.
 - **Can two children play?** Yes. Choose two players and they take turns, one level each.
-- **Is there a version for learning Portuguese?** Yes. Say&Go also has a version for learning spoken Brazilian Portuguese, for children aged 4 to 7. It works the same way: the child says the word and the hero runs. The first island and two Christmas islands are free, the next ones open with an access code. It opens in the browser at pt.sayandgo.app.
+- **Is there a version for learning Portuguese?** Yes. Say&Go also has a version for learning spoken Brazilian Portuguese, for children aged 4 to 7. It works the same way: the child says the word and the hero runs. The first island, the Christmas island and Santa's village are free, the next ones open with an access code. It opens in the browser at pt.sayandgo.app.
 - **Is Say&Go the voice memo app for iPhone and Apple Watch?** No. Say&Go at sayandgo.app is an English speaking game for children aged 4 to 7 that runs in the web browser. It is not related to the Say&Go voice memo app for iPhone and Apple Watch, or to Say2Go, Saynote or other apps with similar names.
 
 
@@ -674,7 +674,7 @@ Read our tips for [shy children](https://sayandgo.app/about/articles/shy-child-w
 
 URL: https://sayandgo.app/about/articles/why-we-build-say-and-go/  
 Published: 2026-12-11  
-In short: Our mission: make communication easy around the world and build a more intelligent, connected and empowered world, starting with children. Say&Go began as a simple game Julia S. made for her own children after the family moved to a new country. In Brazil, Mexico and Indonesia alone there are about 36 million children aged 4 to 7, and most have nobody to practice English with at home. The first 10 islands and a castle are free for every family, with no ads and no accounts, on the phone a family already has.
+In short: Our mission: make communication easy around the world and build a more intelligent, connected and empowered world, starting with children. Say&Go began as a simple game Julia S. made for her own children after the family moved to a new country. In Brazil, Mexico and Indonesia alone there are about 36 million children aged 4 to 7, and most have nobody to practice English with at home. The first island, the Christmas island and Santa's village are free for every family, with no ads and no accounts, and more islands open with an access code, on the phone a family already has.
 
 Say&Go is a voice game for children aged 4 to 7. A picture appears on the road, the narrator says the word, and the hero runs on only when the child says it out loud. This article is about why we build it and who it is for.
 
@@ -712,7 +712,7 @@ Say&Go is built for exactly this gap: a child who cannot read yet, a parent who 
 
 - **Speaking is the controller.** The child says each word, then short phrases, then whole sentences, to move the hero on.
 - **No reading needed.** Every word comes with a picture and a clear voice.
-- **Free for every family:** the first 10 islands and a castle, with no ads and nothing to buy inside them. Through schools and partners, children who need it most will get full access free.
+- **Free to start for every family:** the first island, the Christmas island and Santa's village, with no ads and nothing to buy inside the game. More islands open with an access code. Through schools and partners, children who need it most will get full access free.
 - **Safe by design.** No accounts, no names, the game does not record or keep a child's voice, and progress stays on the device.
 - **Works offline** after the first visit and installs to the home screen like an app.
 - **Parents see progress** in their own language: English, Português, Español, Bahasa Indonesia or 简体中文.

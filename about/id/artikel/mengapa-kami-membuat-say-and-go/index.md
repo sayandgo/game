@@ -11,7 +11,7 @@ Publisher: Say&Go (https://sayandgo.app/)
 - Misi kami: membuat komunikasi mudah di seluruh dunia dan membangun dunia yang lebih cerdas, terhubung dan berdaya, dimulai dari anak-anak.
 - Say&Go berawal dari game sederhana yang dibuat Julia S. untuk anak-anaknya setelah keluarganya pindah negara.
 - Di Brasil, Meksiko dan Indonesia saja ada sekitar 36 juta anak usia 4 sampai 7 tahun, dan kebanyakan tidak punya teman berlatih bahasa Inggris di rumah.
-- 10 pulau pertama dan satu kastel gratis untuk setiap keluarga, tanpa iklan dan tanpa akun, di HP yang sudah dimiliki keluarga.
+- Pulau pertama, pulau Natal dan desa Sinterklas gratis untuk setiap keluarga, tanpa iklan dan tanpa akun, dan pulau lainnya dibuka dengan kode akses, di HP yang sudah dimiliki keluarga.
 
 Say&Go adalah game suara untuk anak usia 4 sampai 7 tahun. Sebuah gambar muncul di jalan, narator mengucapkan katanya, dan tokohnya baru berlari setelah anak mengucapkannya dengan suara. Artikel ini menceritakan mengapa kami membuatnya dan untuk siapa.
 
@@ -49,7 +49,7 @@ Say&Go dibuat tepat untuk celah ini: anak yang belum bisa membaca, orang tua yan
 
 - **Berbicara adalah pengendalinya.** Anak mengucapkan setiap kata, lalu frasa pendek, lalu kalimat utuh, agar tokohnya maju.
 - **Tidak perlu bisa membaca.** Setiap kata dilengkapi gambar dan suara yang jelas.
-- **Gratis untuk setiap keluarga:** 10 pulau pertama dan satu kastel, tanpa iklan dan tanpa pembelian di dalamnya. Lewat sekolah dan mitra, anak yang paling membutuhkan akan mendapat akses penuh gratis.
+- **Gratis untuk mulai, untuk setiap keluarga:** pulau pertama, pulau Natal dan desa Sinterklas, tanpa iklan dan tanpa pembelian di dalam game. Pulau lainnya dibuka dengan kode akses. Lewat sekolah dan mitra, anak yang paling membutuhkan akan mendapat akses penuh gratis.
 - **Aman sejak awal.** Tanpa akun, tanpa nama, game tidak merekam atau menyimpan suara anak, dan kemajuan tersimpan di perangkat.
 - **Bisa tanpa internet** setelah kunjungan pertama dan bisa dipasang di layar utama seperti aplikasi.
 - **Orang tua melihat kemajuan** dalam bahasanya sendiri: Bahasa Indonesia, English, Português, Español atau 简体中文.

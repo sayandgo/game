@@ -11,7 +11,7 @@ Publisher: Say&Go (https://sayandgo.app/)
 - Nuestra misión: hacer que comunicarse sea fácil en todo el mundo y construir un mundo más inteligente, conectado y con más oportunidades, empezando por los niños.
 - Say&Go empezó como un juego sencillo que Julia S. hizo para sus hijos después de que la familia se mudó de país.
 - Solo en Brasil, México e Indonesia hay cerca de 36 millones de niños de 4 a 7 años, y la mayoría no tiene con quién practicar inglés en casa.
-- Las primeras 10 islas y un castillo son gratis para cada familia, sin anuncios ni cuenta, en el celular que la familia ya tiene.
+- La primera isla, la isla de Navidad y la aldea de Papá Noel son gratis para cada familia, sin anuncios ni cuenta, y las demás islas se abren con un código de acceso, en el celular que la familia ya tiene.
 
 Say&Go es un juego de voz para niños de 4 a 7 años. Aparece una imagen en el camino, el narrador dice la palabra y el héroe solo avanza cuando el niño la dice en voz alta. Este artículo cuenta por qué lo hacemos y para quién.
 
@@ -49,7 +49,7 @@ Say&Go está hecho justo para ese vacío: un niño que todavía no lee, padres q
 
 - **Hablar es el control.** El niño dice cada palabra, luego frases cortas y luego oraciones completas para que el héroe avance.
 - **No necesita leer.** Cada palabra viene con una imagen y una voz clara.
-- **Gratis para cada familia:** las primeras 10 islas y un castillo, sin anuncios y sin nada que comprar dentro. A través de escuelas y aliados, los niños que más lo necesitan tendrán acceso completo gratis.
+- **Gratis para empezar, para cada familia:** la primera isla, la isla de Navidad y la aldea de Papá Noel, sin anuncios y sin nada que comprar dentro del juego. Las demás islas se abren con un código de acceso. A través de escuelas y aliados, los niños que más lo necesitan tendrán acceso completo gratis.
 - **Seguro desde el diseño.** Sin cuentas, sin nombres, el juego no graba ni guarda la voz del niño, y el progreso queda en el dispositivo.
 - **Funciona sin conexión** después de la primera visita y se instala en la pantalla principal como una app.
 - **Los padres ven el progreso** en su idioma: Español, English, Português, Bahasa Indonesia o 简体中文.
