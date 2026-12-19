@@ -1,4 +1,4 @@
-const V='sayandgo-v15.5.9',CORE=['privacy.html','manifest.webmanifest','icon4-192.png','notify-192.png','notify-badge-96.png'],WAIT=3500,DEAD=30000,LAST=60000;
+const V='sayandgo-v16',CORE=['privacy.html','manifest.webmanifest','icon4-192.png','notify-192.png','notify-badge-96.png'],WAIT=3500,DEAD=30000,LAST=60000;
 /* the page is fetched once and kept under both of its names; the large icons are the phone's business, not the cache's.
    'no-cache' asks the server whether anything changed instead of downloading it all again */
 const fresh=u=>new Request(u,{cache:'no-cache'});
@@ -57,9 +57,12 @@ function pick(m,n){
   const key=keys[i%keys.length],line=t[key]||FALL[key]||FALL.d1;
   return {key,line,go:/^n/.test(key)?'night':/^i/.test(key)?'isle':'remind'};
 }
+/* a new island is out (the game writes t.nw and nwAt): said once, in place of a daily reminder, never at night */
+async function nwPick(m,n){try{const min=typeof m.m==='number'?m.m:n&&n.min||0;if((m.k||'daily')!=='daily'||!n||!n.t||!n.t.nw||!n.nwAt||Date.now()<n.nwAt||min>=(n.night||NIGHT))return null;
+  const c=await caches.open(NOTE),r=await c.match('push-nw');if(r&&await r.text()===String(n.nwAt))return null;await c.put('push-nw',new Response(String(n.nwAt)));return {key:'nw',line:n.t.nw,go:'remind'};}catch(_){return null;}}
 self.addEventListener('push',e=>{
   let m={};try{m=e.data?e.data.json():{};}catch(_){m={};}
-  e.waitUntil(note().then(n=>{const p=pick(m,n);
+  e.waitUntil(note().then(async n=>{const p=await nwPick(m,n)||pick(m,n);
     return Promise.all([self.registration.showNotification(p.line[0],{body:p.line[1],icon:'notify-192.png',badge:'notify-badge-96.png',tag:'sayandgo',renotify:false,lang:n&&n.lang||'en',data:{go:p.go,test:m.k==='test'}}),m.k==='test'?0:tally('sent')]);}));
 });
 /* a tap opens the game, or brings back the copy that is already open (two copies would fight over the microphone) */
