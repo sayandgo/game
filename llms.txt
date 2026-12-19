@@ -41,6 +41,7 @@ Say&Go was created by Julia S., a mother of three, with co-founder and CTO Alex 
 - [Why we build Say&Go: a mother's story and a mission](https://sayandgo.app/about/articles/why-we-build-say-and-go/): How a mother of three made a voice game so her kids could speak English, and why Say&Go wants every child with a phone to practice speaking every day.
 - [Screen time for kids 4 to 7: when an app helps and when it doesn't](https://sayandgo.app/about/articles/screen-time-for-kids-4-to-7/): How much screen time is fine at 4 to 7, what the WHO and pediatricians actually say, and a simple test to tell a learning app from a time sink.
 - [Say&Go now teaches spoken Brazilian Portuguese](https://sayandgo.app/about/articles/say-and-go-spoken-portuguese/): A new version of Say&Go helps children aged 4 to 7 learn to speak Brazilian Portuguese the same way: see a picture, hear the word, say it, and the hero runs on.
+- [Why Say&Go puts speaking first, before tapping and reading](https://sayandgo.app/about/articles/why-speaking-comes-first/): Most English apps for children teach by tapping and reading. In Say&Go the child's voice is the only control, so a 4 to 7 year old plays without reading or typing.
 
 ### Em português (Brasil)
 - [Como ensinar inglês para uma criança de 4 anos que ainda não lê](https://sayandgo.app/about/pt-br/artigos/como-ensinar-ingles-para-crianca-de-4-anos/): Guia prático para pais: como crianças pequenas aprendem inglês ouvindo e falando, com imagens, prática curta todo dia e sem precisar ler ou escrever.
@@ -56,6 +57,7 @@ Say&Go was created by Julia S., a mother of three, with co-founder and CTO Alex 
 - [Por que fazemos o Say&Go: a história de uma mãe e uma missão](https://sayandgo.app/about/pt-br/artigos/por-que-fazemos-o-say-and-go/): Como uma mãe de três criou um jogo de voz para os filhos falarem inglês, e por que o Say&Go quer que toda criança com celular pratique falar todo dia.
 - [Tempo de tela dos 4 aos 7 anos: quando um app ajuda e quando não](https://sayandgo.app/about/pt-br/artigos/tempo-de-tela-para-criancas-de-4-a-7-anos/): Quanto tempo de tela é aceitável dos 4 aos 7 anos, o que a OMS e os pediatras dizem de fato e um teste simples para separar um app de aprendizado de um passatempo.
 - [O Say&Go agora ensina português do Brasil falado](https://sayandgo.app/about/pt-br/artigos/versao-para-aprender-portugues-falado/): Uma nova versão do Say&Go ajuda crianças de 4 a 7 anos a aprender a falar português do Brasil do mesmo jeito: vê a figura, ouve a palavra, fala, e o herói corre.
+- [Por que o Say&Go põe a fala primeiro, antes de tocar e ler](https://sayandgo.app/about/pt-br/artigos/por-que-falar-primeiro/): Muitos apps de inglês para crianças ensinam tocando e lendo. No Say&Go a voz da criança é o único controle, e uma criança de 4 a 7 anos joga sem ler nem digitar.
 
 ### En español (Latinoamérica)
 - [Cómo enseñarle inglés a un niño de 4 años que todavía no lee](https://sayandgo.app/about/es/articulos/como-ensenar-ingles-a-un-nino-de-4-anos/): Guía práctica para padres: cómo los niños pequeños aprenden inglés escuchando y hablando, con imágenes, práctica corta todos los días y sin leer ni escribir.
@@ -71,6 +73,7 @@ Say&Go was created by Julia S., a mother of three, with co-founder and CTO Alex 
 - [Por qué hacemos Say&Go: la historia de una mamá y una misión](https://sayandgo.app/about/es/articulos/por-que-hacemos-say-and-go/): Cómo una mamá de tres creó un juego de voz para que sus hijos hablaran inglés, y por qué Say&Go quiere que cada niño con un celular practique hablar a diario.
 - [Pantallas de 4 a 7 años: cuándo una app ayuda y cuándo no](https://sayandgo.app/about/es/articulos/tiempo-de-pantalla-para-ninos-de-4-a-7-anos/): Cuánto tiempo de pantalla está bien de 4 a 7 años, qué dicen de verdad la OMS y los pediatras, y una prueba simple para saber si una app enseña o solo entretiene.
 - [Say&Go ahora enseña portugués de Brasil hablado](https://sayandgo.app/about/es/articulos/version-para-aprender-portugues-hablado/): Una nueva versión de Say&Go ayuda a niños de 4 a 7 años a hablar portugués de Brasil igual: ven la imagen, oyen la palabra, la dicen, y el héroe sigue corriendo.
+- [Por qué Say&Go pone el habla primero, antes de tocar y leer](https://sayandgo.app/about/es/articulos/por-que-hablar-primero/): Muchas apps de inglés para niños enseñan tocando y leyendo. En Say&Go la voz del niño es el único control, y un niño de 4 a 7 años juega sin leer ni escribir.
 
 ### Bahasa Indonesia
 - [Cara mengajar bahasa Inggris anak 4 tahun yang belum bisa membaca](https://sayandgo.app/about/id/artikel/cara-mengajar-bahasa-inggris-anak-4-tahun/): Panduan praktis untuk orang tua: anak kecil belajar bahasa Inggris dengan mendengar dan bicara, lewat gambar, latihan singkat setiap hari, tanpa membaca.
@@ -86,6 +89,7 @@ Say&Go was created by Julia S., a mother of three, with co-founder and CTO Alex 
 - [Mengapa kami membuat Say&Go: kisah seorang ibu dan sebuah misi](https://sayandgo.app/about/id/artikel/mengapa-kami-membuat-say-and-go/): Bagaimana seorang ibu tiga anak membuat game suara agar anak-anaknya bisa bicara bahasa Inggris, dan mengapa Say&Go ingin setiap anak berlatih bicara tiap hari.
 - [Waktu layar anak 4 sampai 7 tahun: kapan aplikasi membantu](https://sayandgo.app/about/id/artikel/waktu-layar-anak-usia-4-sampai-7-tahun/): Berapa lama waktu layar yang wajar di usia 4 sampai 7, apa kata WHO dan dokter anak, dan tes sederhana untuk membedakan aplikasi belajar dari pembuang waktu.
 - [Say&Go kini mengajarkan bahasa Portugis Brasil lisan](https://sayandgo.app/about/id/artikel/versi-belajar-bahasa-portugis-lisan/): Versi baru Say&Go membantu anak 4 sampai 7 tahun belajar bicara bahasa Portugis Brasil: lihat gambar, dengar kata, ucapkan, lalu pahlawan berlari.
+- [Mengapa Say&Go mengutamakan bicara, sebelum mengetuk dan membaca](https://sayandgo.app/about/id/artikel/mengapa-bicara-dulu/): Banyak aplikasi Inggris anak mengajar lewat mengetuk dan membaca. Di Say&Go suara anak adalah satu-satunya kontrol, jadi anak 4 sampai 7 tahun main tanpa membaca.
 
 ## Facts
 - Teaching steps: single words → two-word phrases → whole sentences; adaptive level (Auto); spaced review; hints fade to picture only; slow model and syllables instead of "wrong".

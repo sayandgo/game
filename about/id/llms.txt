@@ -26,6 +26,7 @@ This file covers https://sayandgo.app/about/id/. Indeks utama situs: https://say
 - [Mengapa kami membuat Say&Go: kisah seorang ibu dan sebuah misi](https://sayandgo.app/about/id/artikel/mengapa-kami-membuat-say-and-go/index.md): Bagaimana seorang ibu tiga anak membuat game suara agar anak-anaknya bisa bicara bahasa Inggris, dan mengapa Say&Go ingin setiap anak berlatih bicara tiap hari.
 - [Waktu layar anak 4 sampai 7 tahun: kapan aplikasi membantu](https://sayandgo.app/about/id/artikel/waktu-layar-anak-usia-4-sampai-7-tahun/index.md): Berapa lama waktu layar yang wajar di usia 4 sampai 7, apa kata WHO dan dokter anak, dan tes sederhana untuk membedakan aplikasi belajar dari pembuang waktu.
 - [Say&Go kini mengajarkan bahasa Portugis Brasil lisan](https://sayandgo.app/about/id/artikel/versi-belajar-bahasa-portugis-lisan/index.md): Versi baru Say&Go membantu anak 4 sampai 7 tahun belajar bicara bahasa Portugis Brasil: lihat gambar, dengar kata, ucapkan, lalu pahlawan berlari.
+- [Mengapa Say&Go mengutamakan bicara, sebelum mengetuk dan membaca](https://sayandgo.app/about/id/artikel/mengapa-bicara-dulu/index.md): Banyak aplikasi Inggris anak mengajar lewat mengetuk dan membaca. Di Say&Go suara anak adalah satu-satunya kontrol, jadi anak 4 sampai 7 tahun main tanpa membaca.
 
 ## Optional
 - [Indeks utama situs](https://sayandgo.app/llms.txt)

@@ -26,6 +26,7 @@ This file covers https://sayandgo.app/about/pt-br/. Índice principal do site: h
 - [Por que fazemos o Say&Go: a história de uma mãe e uma missão](https://sayandgo.app/about/pt-br/artigos/por-que-fazemos-o-say-and-go/index.md): Como uma mãe de três criou um jogo de voz para os filhos falarem inglês, e por que o Say&Go quer que toda criança com celular pratique falar todo dia.
 - [Tempo de tela dos 4 aos 7 anos: quando um app ajuda e quando não](https://sayandgo.app/about/pt-br/artigos/tempo-de-tela-para-criancas-de-4-a-7-anos/index.md): Quanto tempo de tela é aceitável dos 4 aos 7 anos, o que a OMS e os pediatras dizem de fato e um teste simples para separar um app de aprendizado de um passatempo.
 - [O Say&Go agora ensina português do Brasil falado](https://sayandgo.app/about/pt-br/artigos/versao-para-aprender-portugues-falado/index.md): Uma nova versão do Say&Go ajuda crianças de 4 a 7 anos a aprender a falar português do Brasil do mesmo jeito: vê a figura, ouve a palavra, fala, e o herói corre.
+- [Por que o Say&Go põe a fala primeiro, antes de tocar e ler](https://sayandgo.app/about/pt-br/artigos/por-que-falar-primeiro/index.md): Muitos apps de inglês para crianças ensinam tocando e lendo. No Say&Go a voz da criança é o único controle, e uma criança de 4 a 7 anos joga sem ler nem digitar.
 
 ## Optional
 - [Índice principal do site](https://sayandgo.app/llms.txt)
