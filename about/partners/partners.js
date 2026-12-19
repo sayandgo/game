@@ -15,7 +15,7 @@ if(tt)tt.addEventListener('click',()=>scrollTo({top:0,behavior:matchMedia('(pref
 const fmt=(v,lg)=>{const c=Math.round(v*100)%100!==0;return 'US$'+v.toLocaleString(lg==='es'?'es-MX':lg,{minimumFractionDigits:c?2:0,maximumFractionDigits:c?2:0})};
 const calc=i=>{const n=+i.value,lg=i.dataset.lang,c=i.closest('[data-calc]');c.querySelector('.cn').textContent=n;i.style.setProperty('--p',((n-5)/195*100)+'%');
  c.querySelectorAll('.chips button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.n===n?'true':'false'));
- c.querySelector('.cm').textContent=fmt(Math.round(n*4.99/2*100)/100,lg);c.querySelector('.cy').textContent=fmt(Math.round(n*4.99/2*12*100)/100,lg)};
+ c.querySelector('.cm').textContent=fmt(Math.round(n*19.99/2*100)/100,lg);c.querySelector('.cy').textContent=fmt(Math.round(n*29.99/2*100)/100,lg)};
 document.querySelectorAll('[data-calc] input').forEach(i=>{i.addEventListener('input',()=>calc(i));calc(i);
  i.closest('[data-calc]').querySelectorAll('.chips button').forEach(b=>b.addEventListener('click',()=>{i.value=b.dataset.n;calc(i)}))});
 document.querySelectorAll('.copy').forEach(b=>{const t=b.innerHTML;b.addEventListener('click',()=>{const ok=()=>{b.textContent=b.dataset.done;setTimeout(()=>b.innerHTML=t,2000)};
