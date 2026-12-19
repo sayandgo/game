@@ -1,6 +1,6 @@
 # Say&Go
 
-> Say&Go is a voice-driven English adventure game created by Julia, a mother of three, after her own children struggled to speak English in a new country. It is a game for young children (about 4–7) that runs in the web browser at https://sayandgo.app/. The hero only moves when the child says the English word, phrase or sentence out loud. No accounts, no ads; progress stays on the device.
+> Say&Go is a voice-driven English adventure game created by Julia, a mother of three, after her own children struggled to speak English in a new country. It is a game for young children (about 4–7) that runs in the web browser at https://sayandgo.app/. A second version teaches spoken Brazilian Portuguese at https://pt.sayandgo.app/. The hero only moves when the child says the English word, phrase or sentence out loud. No accounts, no ads; progress stays on the device.
 
 ## Mission
 Make communication easy around the world and build a more intelligent, connected and empowered world, starting with children. Every child deserves the chance to speak English: in Brazil, Mexico and Indonesia alone there are about 36 million children aged 4 to 7 (UN World Population Prospects 2024), and most have nobody to practice English with at home. The first 10 islands and a castle are free for every family, with no ads and no accounts. Say&Go supports UN Sustainable Development Goal 4: quality education for all. Full story: https://sayandgo.app/about/articles/why-we-build-say-and-go/
@@ -107,6 +107,7 @@ Say&Go was created by Julia S., a mother of three, with co-founder and CTO Alex 
 - **What if my child is shy or stays silent?** Nothing is ever marked wrong. The narrator repeats the word slowly, then in small pieces, then praises the try and moves on. For the very first days there is an “Any sound” setting where every sound counts.
 - **How much does it cost?** Right now you can play Say&Go free at sayandgo.app.
 - **Can two children play?** Yes. Choose two players and they take turns, one level each.
+- **Is there a version for learning Portuguese?** Yes. Say&Go also has a version for learning spoken Brazilian Portuguese, for children aged 4 to 7. It works the same way: the child says the word and the hero runs. The first island and two Christmas islands are free, the next ones open with an access code. It opens in the browser at pt.sayandgo.app.
 - **Is Say&Go the voice memo app for iPhone and Apple Watch?** No. Say&Go at sayandgo.app is an English speaking game for children aged 4 to 7 that runs in the web browser. It is not related to the Say&Go voice memo app for iPhone and Apple Watch, or to Say2Go, Saynote or other apps with similar names.
 
 

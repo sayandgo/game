@@ -923,3 +923,21 @@ details.langs[open] .lg-ch{transform:rotate(-135deg) translate(-2px,-2px)}
 .play .fl{width:21px;height:14px;vertical-align:-2px;margin-right:7px}
 @media (max-width:560px){.play .fl{display:none}}
 @media (max-width:560px){.tbl table{font-size:13px;line-height:1.35}.tbl th,.tbl td{padding:8px 6px}.tbl th:first-child,.tbl td:first-child{width:24%}}
+
+.twolang .lg-cards{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:22px}
+.lg-card{display:flex;gap:16px;align-items:center;background:#fff;border:2px solid var(--ink);border-radius:22px;box-shadow:5px 5px 0 var(--ink);padding:16px}
+.lg-pic{flex:0 0 31%}.lg-pic img{width:100%;height:auto;border-radius:14px;border:2px solid var(--ink);display:block}
+.lg-tx h3{margin:0 0 6px;font-size:22px;display:flex;align-items:center;gap:8px}.lg-tx p{margin:0 0 12px}
+.lg-more{display:inline-block;margin:10px 0 0 4px;font-weight:700}
+@media (max-width:760px){.twolang .lg-cards{grid-template-columns:1fr}.lg-pic{flex-basis:30%}.lg-tx h3{font-size:19px}}
+.twolang .lg-card{align-items:stretch;gap:20px;padding:18px}
+.twolang .lg-pic{flex:0 0 34%;display:flex;align-items:center}
+.twolang .lg-tx{display:flex;flex-direction:column;align-items:flex-start;flex:1;min-width:0;padding:6px 0}
+.twolang .lg-tx h3{display:block;margin:0 0 8px;font-size:24px;line-height:1.15}
+.twolang .lg-tx p{flex:1;margin:0 0 16px;font-size:17px;line-height:1.5}
+.twolang .lg-tx .cta{padding:14px 22px;font-size:18px}
+.twolang .lg-tx .lg-more{margin:12px 0 0}
+.twolang .lg-tx .fl{width:24px;height:16px;margin-right:6px;vertical-align:-2px}
+@media (max-width:760px){.twolang .lg-card{padding:14px;gap:14px}.twolang .lg-pic{flex-basis:32%}.twolang .lg-tx h3{font-size:20px}.twolang .lg-tx p{font-size:15.5px}.twolang .lg-tx .cta{width:100%;box-sizing:border-box;text-align:center;padding:13px 10px;font-size:17px}}
+.twolang .lg-pic{align-items:flex-start}.twolang .lg-pic img{aspect-ratio:3/4;object-fit:cover;object-position:50% 30%}
+.twolang .lg-tx .lg-more{font:800 16px var(--sans);color:var(--ink);text-decoration:underline;text-decoration-color:var(--red);text-underline-offset:4px}
