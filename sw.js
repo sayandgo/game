@@ -1,4 +1,4 @@
-const V='sayandgo-v16.3.0',CORE=['privacy.html','manifest.webmanifest','icon4-192.png','notify-192.png','notify-badge-96.png'],WAIT=3500,DEAD=30000,LAST=60000;
+const V='sayandgo-v16.4.0',CORE=['privacy.html','manifest.webmanifest','icon4-192.png','notify-192.png','notify-badge-96.png'],WAIT=3500,DEAD=30000,LAST=60000;
 /* the page is fetched once and kept under both of its names; the large icons are the phone's business, not the cache's.
    'no-cache' asks the server whether anything changed instead of downloading it all again */
 const fresh=u=>new Request(u,{cache:'no-cache'});
@@ -13,7 +13,8 @@ self.addEventListener('fetch',e=>{
   const r=e.request;if(r.method!=='GET'||new URL(r.url).origin!==location.origin)return;
   if(/\/e\/[0-9a-f-]+\.webp$/.test(new URL(r.url).pathname)){const ac=new AbortController(),t=setTimeout(()=>ac.abort(),20000);e.respondWith(caches.open(PICS).then(c=>c.match(r).then(m=>m||fetch(r,{signal:ac.signal}).then(res=>{if(res.ok)c.put(r,res.clone()).catch(()=>{});return res;}))).finally(()=>clearTimeout(t)));return;}
   const page=r.mode==='navigate';
-  const saved=()=>caches.match(r,{cacheName:V,ignoreSearch:page}).then(m=>m||(page?caches.match('index.html',{cacheName:V}):undefined)).catch(()=>undefined);
+  /* a page: only the one saved copy, which every good load renews (a slow start must not show the copy from install time) */
+  const saved=()=>(page?caches.match('index.html',{cacheName:V}):caches.match(r,{cacheName:V})).catch(()=>undefined);
   let put=Promise.resolve();
   /* every request has an end: a new version cannot take over while this worker still has one unfinished, and a request
      that hangs would hold the update back for minutes. With a saved copy to fall back on it is given up after DEAD,
@@ -24,9 +25,9 @@ self.addEventListener('fetch',e=>{
   const net=fetch(r,{signal:stop.signal}).then(async res=>{
     if(res.type!=='basic')return res;
     const body=await res.arrayBuffer(),full=()=>new Response(body.byteLength?body:null,{status:res.status,statusText:res.statusText,headers:res.headers});
-    if(res.ok){const cp=full();
+    if(res.ok){const cp=full(),cp2=page?full():null;
       /* a worker that has been replaced must not bring its old cache back */
-      put=caches.has(V).then(y=>y&&caches.open(V).then(c=>c.put(r,cp))).catch(()=>{});}
+      put=caches.has(V).then(y=>y&&caches.open(V).then(c=>page?Promise.all([c.put('index.html',cp2),c.put('./',cp)]):c.put(r,cp))).catch(()=>{});}
     return full();});
   net.then(()=>clearTimeout(end),()=>clearTimeout(end));
   e.waitUntil(net.then(()=>put,()=>{}));
