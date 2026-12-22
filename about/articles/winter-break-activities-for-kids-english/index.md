@@ -73,7 +73,7 @@ A break is also when screen time creeps up. Decide the rule before the break: ho
 
 ## Back to school: keep one small thing
 
-The words fade fastest in the first weeks after a break. Keep one small habit when school starts, even five minutes after dinner or on the way to kindergarten. Our [ten-minute routine](https://sayandgo.app/about/articles/ten-minutes-a-day-english-routine-for-kids/) shows a simple school-week version.
+The words fade fastest in the first weeks after a break. Keep one small habit when school starts, even five minutes after dinner or on the way to kindergarten. Our [ten-minute routine](https://sayandgo.app/about/articles/ten-minutes-a-day-english-routine-for-kids/) shows a simple school-week version. If your child has gone quiet in English, see [back to school after winter break](https://sayandgo.app/about/articles/back-to-school-after-winter-break-english/).
 
 ## Questions parents ask
 

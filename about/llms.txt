@@ -28,6 +28,7 @@ This file covers https://sayandgo.app/about/. Main index for the whole site: htt
 - [Say&Go now teaches spoken Brazilian Portuguese](https://sayandgo.app/about/articles/say-and-go-spoken-portuguese/index.md): A new version of Say&Go helps children aged 4 to 7 learn to speak Brazilian Portuguese the same way: see a picture, hear the word, say it, and the hero runs on.
 - [Why Say&Go puts speaking first, before tapping and reading](https://sayandgo.app/about/articles/why-speaking-comes-first/index.md): Most English apps for children teach by tapping and reading. In Say&Go the child's voice is the only control, so a 4 to 7 year old plays without reading or typing.
 - [Winter break activities for kids: a 10-minute English plan](https://sayandgo.app/about/articles/winter-break-activities-for-kids-english/index.md): Indoor and rainy-day ideas for a winter break with a 4 to 7 year old, a ten-minute English routine, Christmas words, and how to keep it going at school.
+- [Back to school after winter break: help your child speak English again](https://sayandgo.app/about/articles/back-to-school-after-winter-break-english/index.md): Did your child go quiet in English over the holidays? A calm 7-day plan, eight phrases for the first day back, and a short note you can send to the teacher.
 
 ## Optional
 - [Main index for the whole site](https://sayandgo.app/llms.txt)
