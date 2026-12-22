@@ -42,6 +42,7 @@ Say&Go was created by Julia S., a mother of three, with co-founder and CTO Alex 
 - [Screen time for kids 4 to 7: when an app helps and when it doesn't](https://sayandgo.app/about/articles/screen-time-for-kids-4-to-7/): How much screen time is fine at 4 to 7, what the WHO and pediatricians actually say, and a simple test to tell a learning app from a time sink.
 - [Say&Go now teaches spoken Brazilian Portuguese](https://sayandgo.app/about/articles/say-and-go-spoken-portuguese/): A new version of Say&Go helps children aged 4 to 7 learn to speak Brazilian Portuguese the same way: see a picture, hear the word, say it, and the hero runs on.
 - [Why Say&Go puts speaking first, before tapping and reading](https://sayandgo.app/about/articles/why-speaking-comes-first/): Most English apps for children teach by tapping and reading. In Say&Go the child's voice is the only control, so a 4 to 7 year old plays without reading or typing.
+- [Winter break activities for kids: a 10-minute English plan](https://sayandgo.app/about/articles/winter-break-activities-for-kids-english/): Indoor and rainy-day ideas for a winter break with a 4 to 7 year old, a ten-minute English routine, Christmas words, and how to keep it going at school.
 
 ### Em português (Brasil)
 - [Como ensinar inglês para uma criança de 4 anos que ainda não lê](https://sayandgo.app/about/pt-br/artigos/como-ensinar-ingles-para-crianca-de-4-anos/): Guia prático para pais: como crianças pequenas aprendem inglês ouvindo e falando, com imagens, prática curta todo dia e sem precisar ler ou escrever.
@@ -58,6 +59,7 @@ Say&Go was created by Julia S., a mother of three, with co-founder and CTO Alex 
 - [Tempo de tela dos 4 aos 7 anos: quando um app ajuda e quando não](https://sayandgo.app/about/pt-br/artigos/tempo-de-tela-para-criancas-de-4-a-7-anos/): Quanto tempo de tela é aceitável dos 4 aos 7 anos, o que a OMS e os pediatras dizem de fato e um teste simples para separar um app de aprendizado de um passatempo.
 - [O Say&Go agora ensina português do Brasil falado](https://sayandgo.app/about/pt-br/artigos/versao-para-aprender-portugues-falado/): Uma nova versão do Say&Go ajuda crianças de 4 a 7 anos a aprender a falar português do Brasil do mesmo jeito: vê a figura, ouve a palavra, fala, e o herói corre.
 - [Por que o Say&Go põe a fala primeiro, antes de tocar e ler](https://sayandgo.app/about/pt-br/artigos/por-que-falar-primeiro/): Muitos apps de inglês para crianças ensinam tocando e lendo. No Say&Go a voz da criança é o único controle, e uma criança de 4 a 7 anos joga sem ler nem digitar.
+- [Atividades para crianças nas férias: plano de inglês de 10 min](https://sayandgo.app/about/pt-br/artigos/atividades-para-criancas-nas-ferias-ingles/): Ideias para as férias em casa com uma criança de 4 a 7 anos: brincadeiras sem material, dez minutos de inglês por dia e como manter o hábito depois.
 
 ### En español (Latinoamérica)
 - [Cómo enseñarle inglés a un niño de 4 años que todavía no lee](https://sayandgo.app/about/es/articulos/como-ensenar-ingles-a-un-nino-de-4-anos/): Guía práctica para padres: cómo los niños pequeños aprenden inglés escuchando y hablando, con imágenes, práctica corta todos los días y sin leer ni escribir.
@@ -74,6 +76,7 @@ Say&Go was created by Julia S., a mother of three, with co-founder and CTO Alex 
 - [Pantallas de 4 a 7 años: cuándo una app ayuda y cuándo no](https://sayandgo.app/about/es/articulos/tiempo-de-pantalla-para-ninos-de-4-a-7-anos/): Cuánto tiempo de pantalla está bien de 4 a 7 años, qué dicen de verdad la OMS y los pediatras, y una prueba simple para saber si una app enseña o solo entretiene.
 - [Say&Go ahora enseña portugués de Brasil hablado](https://sayandgo.app/about/es/articulos/version-para-aprender-portugues-hablado/): Una nueva versión de Say&Go ayuda a niños de 4 a 7 años a hablar portugués de Brasil igual: ven la imagen, oyen la palabra, la dicen, y el héroe sigue corriendo.
 - [Por qué Say&Go pone el habla primero, antes de tocar y leer](https://sayandgo.app/about/es/articulos/por-que-hablar-primero/): Muchas apps de inglés para niños enseñan tocando y leyendo. En Say&Go la voz del niño es el único control, y un niño de 4 a 7 años juega sin leer ni escribir.
+- [Actividades para niños en vacaciones en casa: inglés en 10 min](https://sayandgo.app/about/es/articulos/actividades-para-ninos-en-vacaciones-en-casa-ingles/): Ideas para las vacaciones en casa con un niño de 4 a 7 años: juegos sin material, diez minutos de inglés al día y cómo mantener el hábito al volver a clases.
 
 ### Bahasa Indonesia
 - [Cara mengajar bahasa Inggris anak 4 tahun yang belum bisa membaca](https://sayandgo.app/about/id/artikel/cara-mengajar-bahasa-inggris-anak-4-tahun/): Panduan praktis untuk orang tua: anak kecil belajar bahasa Inggris dengan mendengar dan bicara, lewat gambar, latihan singkat setiap hari, tanpa membaca.
@@ -90,6 +93,7 @@ Say&Go was created by Julia S., a mother of three, with co-founder and CTO Alex 
 - [Waktu layar anak 4 sampai 7 tahun: kapan aplikasi membantu](https://sayandgo.app/about/id/artikel/waktu-layar-anak-usia-4-sampai-7-tahun/): Berapa lama waktu layar yang wajar di usia 4 sampai 7, apa kata WHO dan dokter anak, dan tes sederhana untuk membedakan aplikasi belajar dari pembuang waktu.
 - [Say&Go kini mengajarkan bahasa Portugis Brasil lisan](https://sayandgo.app/about/id/artikel/versi-belajar-bahasa-portugis-lisan/): Versi baru Say&Go membantu anak 4 sampai 7 tahun belajar bicara bahasa Portugis Brasil: lihat gambar, dengar kata, ucapkan, lalu pahlawan berlari.
 - [Mengapa Say&Go mengutamakan bicara, sebelum mengetuk dan membaca](https://sayandgo.app/about/id/artikel/mengapa-bicara-dulu/): Banyak aplikasi Inggris anak mengajar lewat mengetuk dan membaca. Di Say&Go suara anak adalah satu-satunya kontrol, jadi anak 4 sampai 7 tahun main tanpa membaca.
+- [Kegiatan anak libur sekolah di rumah: bahasa Inggris 10 menit](https://sayandgo.app/about/id/artikel/kegiatan-anak-libur-sekolah-di-rumah-bahasa-inggris/): Ide libur sekolah di rumah untuk anak 4 sampai 7 tahun: permainan tanpa alat, sepuluh menit bahasa Inggris sehari, dan cara menjaga kebiasaan saat sekolah mulai.
 
 ## Facts
 - Teaching steps: single words → two-word phrases → whole sentences; adaptive level (Auto); spaced review; hints fade to picture only; slow model and syllables instead of "wrong".
@@ -954,3 +958,95 @@ No. The game does not record or keep a child's voice. Details are on the [privac
 #### Can it replace lessons?
 
 No. It adds daily speaking practice, and works well next to a teacher or a school course.
+
+
+## Winter break activities for kids: a 10-minute English plan
+
+URL: https://sayandgo.app/about/articles/winter-break-activities-for-kids-english/  
+Published: 2026-12-22  
+In short: Ten minutes of English a day fits into any winter break and does not need supplies. Mix a short game session with real-life words: baking, bath time, the car, the Christmas tree. Keep one small habit after the break so the words do not fade by February.
+
+Winter break is long, the weather is bad and everyone is a bit tired of each other. Most parents are looking for the same thing: something indoors, quick to start, and not just another hour of videos. If your child is 4 to 7, ten minutes of speaking English a day can be one calm part of the day, and it costs nothing.
+
+This plan is for the whole break. It works for two weeks or for three days, at home or at grandma's.
+
+#### Why a break is a good time for English
+
+During school weeks there is little room for anything extra. On a break the day has gaps: after breakfast, before lunch, when it is already dark at five. A short, fixed moment in those gaps is easier to keep than a new rule.
+
+Small children also learn words best when they say them out loud and use them soon after. A break gives you time to do both, because you are at home together. We wrote more about this in [why kids should say English words out loud](https://sayandgo.app/about/articles/why-kids-should-say-english-out-loud/).
+
+#### The ten-minute break routine
+
+Pick one moment and keep it every day, for example right after breakfast.
+
+- **Minutes 1 to 10:** your child plays one or two runs of [Say&Go](https://sayandgo.app/). The hero only moves when your child says the word, so there is nothing to read or tap. Stay nearby, but let the game wait for your child.
+- **After 12 minutes** the game suggests a stretch. Take the hint and stop while it is still fun.
+- **Two minutes later in the day:** use one or two of the same words in real life.
+
+The first island, the Christmas island and Santa's village are free, with no sign-up and no ads. The Christmas places have words like Santa and the Christmas tree, so they fit the season.
+
+#### Real-life English that needs no supplies
+
+Most of this is things you do anyway.
+
+- **Baking:** "More milk, please." "Where is the sugar?" "It is hot!" Let your child ask for each thing in English before you hand it over.
+- **Bath time:** "Where is the soap?" "Water, please."
+- **In the car or on the train:** "Look, a red car!" "Look, a big dog!" Spotting and naming is a game on its own.
+- **Santa says:** you say "Santa says touch your nose", your child does it. Then swap, and let your child be Santa. Three or four words are enough.
+- **Show-and-tell:** once a day your child shows you a toy and says what it is. You pretend not to know and ask again.
+
+#### Rainy-day and indoor ideas
+
+Not every day goes to plan. When everyone is stuck inside:
+
+1. A blanket fort. Name what goes in: "pillow", "blanket", "light".
+2. Cut paper stars and say the colours as you hang them up.
+3. Build a snow scene from cotton and tell your child where each thing goes: "on", "in", "next to".
+4. A picture walk. Look through photos on a phone and say the words you know.
+
+None of these need correct grammar. A word said out loud counts.
+
+#### A sample break plan
+
+| Day | Play | In real life |
+|---|---|---|
+| Mon | 10 min after breakfast | 2 phrases while baking |
+| Tue | 10 min | 2 phrases at bath time |
+| Wed | 10 min | Santa says, 4 words |
+| Thu | 10 min | Name things in the car |
+| Fri | 10 min | Child shows a toy and says its name |
+| Sat | Free | Show-and-tell for grandparents |
+| Sun | Rest | Nothing |
+
+Tired, sick or in the middle of a family party? Skip a day. One missed day does not matter.
+
+#### Keeping a healthy balance with screens
+
+A break is also when screen time creeps up. Decide the rule before the break: how many sessions a day, and where the tablet or phone lives at night. The game's built-in stretch suggestion after 12 minutes helps, and the parents' section shows what your child practiced, so you can see it was words and not just tapping. More in [screen time for kids 4 to 7](https://sayandgo.app/about/articles/screen-time-for-kids-4-to-7/).
+
+#### Back to school: keep one small thing
+
+The words fade fastest in the first weeks after a break. Keep one small habit when school starts, even five minutes after dinner or on the way to kindergarten. Our [ten-minute routine](https://sayandgo.app/about/articles/ten-minutes-a-day-english-routine-for-kids/) shows a simple school-week version.
+
+#### Questions parents ask
+
+#### How much English should a 5-year-old do on winter break?
+
+Ten minutes a day is plenty. Short and daily works better than one long session, and the rest of the day can be ordinary family time with a few English words mixed in.
+
+#### Is Say&Go free over the holidays?
+
+The first island, the Christmas island and Santa's village are free to play, with no sign-up and no ads. More islands open with an access code.
+
+#### Can my child play while we travel?
+
+Yes, with one catch. Say&Go can be added to the home screen and opens without internet after your first visit. On a phone or tablet, listening to your child still needs a connection, so with no signal your child taps the word card instead. On a computer with a recent Chrome, a speech pack can be downloaded once and then works offline. Details in [English game for kids that works offline](https://sayandgo.app/about/articles/offline-english-game-for-kids/).
+
+#### What if my child refuses to play?
+
+Try another time of day, play a round together first, or switch to a real-life game like Santa says. Our tips for [shy children](https://sayandgo.app/about/articles/shy-child-wont-speak-english/) help here too.
+
+#### My child cannot read yet. Is that a problem?
+
+No. Every word comes with a picture and a clear voice, and your child answers by speaking. Here is [how to teach English to a 4-year-old who cannot read yet](https://sayandgo.app/about/articles/teach-english-to-a-4-year-old/).
