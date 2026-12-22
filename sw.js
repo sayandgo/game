@@ -1,6 +1,7 @@
-const V='sayandgo-v16.4.4',CORE=['privacy.html','manifest.webmanifest','icon4-192.png','notify-192.png','notify-badge-96.png'],WAIT=3500,DEAD=30000,LAST=60000;
+const V='sayandgo-v16.5.0',CORE=['privacy.html','manifest.webmanifest','icon4-192.png','notify-192.png','notify-badge-96.png'],WAIT=3500,DEAD=30000,LAST=60000;
 /* the page is fetched once and kept under both of its names; the large icons are the phone's business, not the cache's.
    'no-cache' asks the server whether anything changed instead of downloading it all again */
+const HOME=new URL('./',self.location).pathname,GAME=[HOME,HOME+'index.html'];
 const fresh=u=>new Request(u,{cache:'no-cache'});
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>fetch(fresh('./')).then(res=>{if(!res.ok)throw new Error('no page');
   return Promise.all([c.put('index.html',res.clone()),c.put('./',res),c.addAll(CORE.map(fresh))]);})).then(()=>self.skipWaiting()));});
@@ -13,6 +14,13 @@ self.addEventListener('fetch',e=>{
   const r=e.request;if(r.method!=='GET'||new URL(r.url).origin!==location.origin)return;
   if(/\/e\/[0-9a-f-]+\.webp$/.test(new URL(r.url).pathname)){const ac=new AbortController(),t=setTimeout(()=>ac.abort(),20000);e.respondWith(caches.open(PICS).then(c=>c.match(r).then(m=>m||fetch(r,{signal:ac.signal}).then(res=>{if(res.ok)c.put(r,res.clone()).catch(()=>{});return res;}))).finally(()=>clearTimeout(t)));return;}
   const page=r.mode==='navigate';
+  /* only the game's own address: any other page of the site (/about/, a partner's short link) goes past this worker,
+     otherwise it would be saved over the game's offline copy */
+  const path=new URL(r.url).pathname;
+  /* the policy keeps its own saved copy for the time without a network; this answer is never stored */
+  if(page&&path===HOME+'privacy.html'){const ac=new AbortController(),t=setTimeout(()=>ac.abort(),20000);
+    e.respondWith(fetch(r,{signal:ac.signal}).catch(()=>caches.match('privacy.html',{cacheName:V}).then(m=>m||Response.error())).finally(()=>clearTimeout(t)));return;}
+  if(page&&!GAME.includes(path))return;
   /* a page: only the one saved copy, which every good load renews (a slow start must not show the copy from install time) */
   const saved=()=>(page?caches.match('index.html',{cacheName:V}):caches.match(r,{cacheName:V})).catch(()=>undefined);
   let put=Promise.resolve();
