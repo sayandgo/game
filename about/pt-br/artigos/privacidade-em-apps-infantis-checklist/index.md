@@ -42,7 +42,7 @@ Procure uma opção clara para apagar. Na área dos pais do Say&Go você pode ze
 
 ## 7. Meu filho pode comprar coisas?
 
-Compras devem ficar atrás de uma porta para adultos. A área dos adultos do Say&Go fica atrás de uma conta de somar simples, e a criança nunca vê um preço no jogo.
+Compras devem ficar atrás de uma porta para adultos. No Say&Go, a janela com preços só abre depois de um toque em algo pago, como uma ilha fechada. Para pagar, o adulto precisa resolver antes uma conta de somar simples.
 
 ## Um jeito rápido de conferir qualquer app
 

@@ -49,7 +49,7 @@ Say&Go está hecho justo para ese vacío: un niño que todavía no lee, padres q
 
 - **Hablar es el control.** El niño dice cada palabra, luego frases cortas y luego oraciones completas para que el héroe avance.
 - **No necesita leer.** Cada palabra viene con una imagen y una voz clara.
-- **Gratis para empezar, para cada familia:** la primera isla, la isla de Navidad y la aldea de Papá Noel, sin anuncios y sin nada que comprar dentro del juego. Las demás islas se abren con un código de acceso. A través de escuelas y aliados, los niños que más lo necesitan tendrán acceso completo gratis.
+- **Gratis para empezar, para cada familia:** la primera isla, la isla de Navidad y la aldea de Papá Noel, sin anuncios. Las demás islas se abren con un código de acceso. El pago está detrás de una suma para adultos, así que el niño no compra nada por accidente. A través de escuelas y aliados, los niños que más lo necesitan tendrán acceso completo gratis.
 - **Seguro desde el diseño.** Sin cuentas, sin nombres, el juego no graba ni guarda la voz del niño, y el progreso queda en el dispositivo.
 - **Funciona sin conexión** después de la primera visita y se instala en la pantalla principal como una app.
 - **Los padres ven el progreso** en su idioma: Español, English, Português, Bahasa Indonesia o 简体中文.

@@ -40,7 +40,7 @@ La mayoría de las apps para niños pequeños falla en al menos dos de estos pun
 | Un video empieza solo después del otro | El niño decide qué pasa después |
 | El niño mira en silencio | El niño habla, responde, explica |
 | Sin fin: no hay una parada natural | Sesiones cortas con un final claro |
-| Anuncios y botones de "comprar más" | Nada que comprar en medio del juego |
+| Anuncios y botones de "comprar más" | Sin anuncios, y solo el adulto puede comprar |
 | Se olvida en cuanto se apaga | Las palabras e ideas vuelven en casa |
 
 ## La tele de fondo también cuenta
@@ -65,7 +65,7 @@ También somos padres, así que hicimos el juego con estas reglas en mente:
 
 - **El niño habla todo el tiempo.** El héroe solo avanza cuando el niño dice la palabra. No hay nada que pasar tocando. Aquí te contamos [por qué importa decir las palabras en voz alta](https://sayandgo.app/about/es/articulos/por-que-los-ninos-deben-decir-el-ingles-en-voz-alta/).
 - **Se termina.** Después de 12 minutos de juego, el propio juego propone una pausa.
-- **Sin anuncios y nada que comprar dentro del juego.**
+- **Sin anuncios, y el niño no puede comprar nada por accidente.** El pago está detrás de una suma para adultos.
 - **Los padres ven la imagen real.** La sección para padres muestra los minutos jugados, las palabras dichas y qué tan bien conoce cada palabra.
 
 ![La sección para padres: minutos de juego e intentos hablados](https://sayandgo.app/about/img/p-progress.webp)

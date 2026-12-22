@@ -49,7 +49,7 @@ Say&Go is built for exactly this gap: a child who cannot read yet, a parent who 
 
 - **Speaking is the controller.** The child says each word, then short phrases, then whole sentences, to move the hero on.
 - **No reading needed.** Every word comes with a picture and a clear voice.
-- **Free to start for every family:** the first island, the Christmas island and Santa's village, with no ads and nothing to buy inside the game. More islands open with an access code. Through schools and partners, children who need it most will get full access free.
+- **Free to start for every family:** the first island, the Christmas island and Santa's village, with no ads. More islands open with an access code. Payment is behind a short sum for adults, so a child cannot buy anything by accident. Through schools and partners, children who need it most will get full access free.
 - **Safe by design.** No accounts, no names, the game does not record or keep a child's voice, and progress stays on the device.
 - **Works offline** after the first visit and installs to the home screen like an app.
 - **Parents see progress** in their own language: English, Português, Español, Bahasa Indonesia or 简体中文.

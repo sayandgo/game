@@ -34,7 +34,7 @@ Game perlu memahami apa yang diucapkan anak. Ada dua cara:
 3. Di komputer dengan Chrome, izinkan game menyiapkan pengenalan suara di perangkat kalau ditawarkan.
 4. Sebelum berangkat, nyalakan mode pesawat dan pastikan game terbuka. Di ponsel, simpan bagian bicara untuk saat ada data seluler.
 
-![My Island: rumah yang dibangun anak dengan suara, dan sapi yang meminta rumput](https://sayandgo.app/about/img/island.webp)
+![My Island: kelinci meminta wortel, dan anak mengucapkan katanya](https://sayandgo.app/about/img/island.webp)
 
 ## Offline juga berarti lebih tenang
 

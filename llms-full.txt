@@ -112,7 +112,7 @@ Say&Go was created by Julia S., a mother of three, with co-founder and CTO Alex 
 - **What age is it for?** It is made for children who are starting English, roughly ages 4 to 7. A night City for children 7+ is in preview and opens later.
 - **Does my child need to read?** No. Every word comes with a picture and the narrator’s voice. Reading comes later, in the Book of my words, with phrases the child already says.
 - **What if my child is shy or stays silent?** Nothing is ever marked wrong. The narrator repeats the word slowly, then in small pieces, then praises the try and moves on. For the very first days there is an “Any sound” setting where every sound counts.
-- **How much does it cost?** The first island, the Christmas island and Santa's village are free, with no sign-up and no ads. The other islands open with an access code that a grown-up buys once, for 6 or 12 months, with no automatic renewal.
+- **How much does it cost?** The first island, the Christmas island and Santa's village are free, with no sign-up and no ads. The other islands, and new buildings and animal friends on My Island, open with an access code. A grown-up buys it with a one-time payment, for 6 or 12 months, with no automatic renewal.
 - **Can two children play?** Yes. Choose two players and they take turns, one level each.
 - **Is there a version for learning Portuguese?** Yes. Say&Go also has a version for learning spoken Brazilian Portuguese, for children aged 4 to 7. It works the same way: the child says the word and the hero runs. The first island, the Christmas island and Santa's village are free, the next ones open with an access code. It opens in the browser at pt.sayandgo.app.
 - **Is Say&Go the voice memo app for iPhone and Apple Watch?** No. Say&Go at sayandgo.app is an English speaking game for children aged 4 to 7 that runs in the web browser. It is not related to the Say&Go voice memo app for iPhone and Apple Watch, or to Say2Go, Saynote or other apps with similar names.
@@ -468,7 +468,7 @@ The game needs to understand what your child says. There are two ways this works
 3. On a computer with Chrome, let the game set up on-device recognition if it offers it.
 4. Before you leave, turn on airplane mode and check that the game starts. On a phone, plan the voice play for when you have mobile data.
 
-[Picture: My Island: homes the child built by voice, and a cow asking for grass]
+[Picture: My Island: a rabbit asks for a carrot, and the child says the word]
 
 #### Why offline also means calmer
 
@@ -525,7 +525,7 @@ Look for a clear delete option. In Say&Go's parents' section you can reset one p
 
 #### 7. Can my child buy things?
 
-Purchases should be behind a grown-up gate. Say&Go's grown-up section is behind a simple sum, and a child never sees a price in the game.
+Purchases should be behind a grown-up gate. In Say&Go a window with prices opens only after a tap on something paid, such as a closed island. To pay, a grown-up has to solve a simple sum first.
 
 #### A quick way to check any app
 
@@ -719,7 +719,7 @@ Say&Go is built for exactly this gap: a child who cannot read yet, a parent who 
 
 - **Speaking is the controller.** The child says each word, then short phrases, then whole sentences, to move the hero on.
 - **No reading needed.** Every word comes with a picture and a clear voice.
-- **Free to start for every family:** the first island, the Christmas island and Santa's village, with no ads and nothing to buy inside the game. More islands open with an access code. Through schools and partners, children who need it most will get full access free.
+- **Free to start for every family:** the first island, the Christmas island and Santa's village, with no ads. More islands open with an access code. Payment is behind a short sum for adults, so a child cannot buy anything by accident. Through schools and partners, children who need it most will get full access free.
 - **Safe by design.** No accounts, no names, the game does not record or keep a child's voice, and progress stays on the device.
 - **Works offline** after the first visit and installs to the home screen like an app.
 - **Parents see progress** in their own language: English, Português, Español, Bahasa Indonesia or 简体中文.
@@ -781,7 +781,7 @@ Most apps for small children fail at least two of these. You can check any app a
 | Video plays by itself, one after another | The child decides what happens next |
 | The child watches silently | The child speaks, answers, explains |
 | Endless: no natural end | Short sessions with a clear stop |
-| Ads and "buy more" buttons | Nothing to buy mid-game |
+| Ads and "buy more" buttons | No ads, and buying is only for adults |
 | Forgotten as soon as it's off | Words and ideas come back at home |
 
 #### Background screens count too
@@ -806,7 +806,7 @@ We are parents too, so we built the game with these rules in mind:
 
 - **The child talks the whole time.** The hero moves only when the child says the word. There is nothing to tap through. Here is [why saying words out loud matters](https://sayandgo.app/about/articles/why-kids-should-say-english-out-loud/).
 - **It stops.** After 12 minutes of play the game suggests a break.
-- **No ads and nothing to buy inside the game.**
+- **No ads, and a child cannot buy anything by accident.** Payment is behind a short sum for adults.
 - **Parents see the real picture.** The parents' section shows minutes played, words said and how well each word is known.
 
 [Picture: The parents' section: minutes of play and spoken tries]

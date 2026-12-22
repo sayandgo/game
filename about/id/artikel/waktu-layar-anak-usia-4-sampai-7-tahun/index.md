@@ -40,7 +40,7 @@ Sebagian besar aplikasi untuk anak kecil gagal di setidaknya dua hal ini. Anda b
 | Video berputar sendiri, satu demi satu | Anak menentukan apa yang terjadi berikutnya |
 | Anak menonton diam saja | Anak bicara, menjawab, menjelaskan |
 | Tanpa akhir: tidak ada titik berhenti alami | Sesi singkat dengan akhir yang jelas |
-| Iklan dan tombol "beli lagi" | Tidak ada yang dijual di tengah game |
+| Iklan dan tombol "beli lagi" | Tanpa iklan, dan hanya orang dewasa yang bisa membeli |
 | Langsung terlupa begitu dimatikan | Kata dan ide muncul lagi di rumah |
 
 ## TV yang menyala di latar juga dihitung
@@ -65,7 +65,7 @@ Kami juga orang tua, jadi kami membuat game ini dengan aturan-aturan tersebut:
 
 - **Anak bicara sepanjang waktu.** Tokohnya baru bergerak saat anak mengucapkan katanya. Tidak ada yang bisa dilewati dengan mengetuk. Baca [kenapa mengucapkan kata dengan suara itu penting](https://sayandgo.app/about/id/artikel/kenapa-anak-harus-mengucapkan-bahasa-inggris/).
 - **Ada akhirnya.** Setelah 12 menit bermain, game menyarankan istirahat.
-- **Tanpa iklan dan tidak ada yang dijual di dalam game.**
+- **Tanpa iklan, dan anak tidak bisa membeli apa pun tanpa sengaja.** Pembayaran ada di balik soal penjumlahan untuk orang dewasa.
 - **Orang tua melihat gambaran yang sebenarnya.** Bagian orang tua menunjukkan menit bermain, kata yang diucapkan dan seberapa baik setiap kata sudah dikuasai.
 
 ![Bagian orang tua: menit bermain dan percobaan bicara](https://sayandgo.app/about/img/p-progress.webp)

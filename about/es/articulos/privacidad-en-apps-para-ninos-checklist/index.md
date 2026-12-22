@@ -42,7 +42,7 @@ Busca una opción clara para borrar. En la sección para padres de Say&Go puedes
 
 ## 7. ¿Mi hijo puede comprar cosas?
 
-Las compras tienen que estar detrás de una puerta para adultos. La sección para grandes de Say&Go está detrás de una suma simple, y el niño nunca ve un precio en el juego.
+Las compras tienen que estar detrás de una puerta para adultos. En Say&Go, la ventana con precios se abre solo al tocar algo de pago, como una isla cerrada. Para pagar, el adulto tiene que resolver antes una suma simple.
 
 ## Una forma rápida de revisar cualquier app
 

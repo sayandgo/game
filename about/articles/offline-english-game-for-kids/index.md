@@ -34,7 +34,7 @@ The game needs to understand what your child says. There are two ways this works
 3. On a computer with Chrome, let the game set up on-device recognition if it offers it.
 4. Before you leave, turn on airplane mode and check that the game starts. On a phone, plan the voice play for when you have mobile data.
 
-![My Island: homes the child built by voice, and a cow asking for grass](https://sayandgo.app/about/img/island.webp)
+![My Island: a rabbit asks for a carrot, and the child says the word](https://sayandgo.app/about/img/island.webp)
 
 ## Why offline also means calmer
 

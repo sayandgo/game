@@ -42,7 +42,7 @@ Look for a clear delete option. In Say&Go's parents' section you can reset one p
 
 ## 7. Can my child buy things?
 
-Purchases should be behind a grown-up gate. Say&Go's grown-up section is behind a simple sum, and a child never sees a price in the game.
+Purchases should be behind a grown-up gate. In Say&Go a window with prices opens only after a tap on something paid, such as a closed island. To pay, a grown-up has to solve a simple sum first.
 
 ## A quick way to check any app
 

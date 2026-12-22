@@ -34,7 +34,7 @@ O jogo precisa entender o que a criança fala. Isso funciona de dois jeitos:
 3. No computador com Chrome, deixe o jogo configurar o reconhecimento no aparelho se ele oferecer.
 4. Antes de sair, ligue o modo avião e confira se o jogo abre. No celular, deixe a parte de falar para quando tiver dados móveis.
 
-![Minha Ilha: casas que a criança construiu com a voz, e uma vaca pedindo capim](https://sayandgo.app/about/img/island.webp)
+![Minha Ilha: um coelho pede uma cenoura, e a criança diz a palavra](https://sayandgo.app/about/img/island.webp)
 
 ## Offline também é mais tranquilo
 

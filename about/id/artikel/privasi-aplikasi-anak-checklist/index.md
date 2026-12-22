@@ -42,7 +42,7 @@ Cari pilihan hapus yang jelas. Di bagian orang tua Say&Go Anda bisa mengatur ula
 
 ## 7. Bisakah anak saya membeli sesuatu?
 
-Pembelian harus berada di balik gerbang orang dewasa. Bagian orang dewasa di Say&Go ada di balik soal penjumlahan sederhana, dan anak tidak pernah melihat harga di dalam game.
+Pembelian harus berada di balik gerbang orang dewasa. Di Say&Go, jendela harga hanya terbuka setelah ada ketukan pada sesuatu yang berbayar, misalnya pulau yang terkunci. Untuk membayar, orang dewasa harus menjawab soal penjumlahan sederhana dulu.
 
 ## Cara cepat mengecek aplikasi apa pun
 

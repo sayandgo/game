@@ -40,7 +40,7 @@ Most apps for small children fail at least two of these. You can check any app a
 | Video plays by itself, one after another | The child decides what happens next |
 | The child watches silently | The child speaks, answers, explains |
 | Endless: no natural end | Short sessions with a clear stop |
-| Ads and "buy more" buttons | Nothing to buy mid-game |
+| Ads and "buy more" buttons | No ads, and buying is only for adults |
 | Forgotten as soon as it's off | Words and ideas come back at home |
 
 ## Background screens count too
@@ -65,7 +65,7 @@ We are parents too, so we built the game with these rules in mind:
 
 - **The child talks the whole time.** The hero moves only when the child says the word. There is nothing to tap through. Here is [why saying words out loud matters](https://sayandgo.app/about/articles/why-kids-should-say-english-out-loud/).
 - **It stops.** After 12 minutes of play the game suggests a break.
-- **No ads and nothing to buy inside the game.**
+- **No ads, and a child cannot buy anything by accident.** Payment is behind a short sum for adults.
 - **Parents see the real picture.** The parents' section shows minutes played, words said and how well each word is known.
 
 ![The parents' section: minutes of play and spoken tries](https://sayandgo.app/about/img/p-progress.webp)
