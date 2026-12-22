@@ -448,6 +448,11 @@
     <image:image><image:loc>https://sayandgo.app/about/pt-br/artigos/img/atividades-para-criancas-nas-ferias-ingles.jpg</image:loc></image:image>
   </url>
   <url>
+    <loc>https://sayandgo.app/about/pt-br/artigos/curso-de-ingles-para-criancas-ou-jogo-em-casa/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <image:image><image:loc>https://sayandgo.app/about/pt-br/artigos/img/curso-de-ingles-para-criancas-ou-jogo-em-casa.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://sayandgo.app/about/es/articulos/como-ensenar-ingles-a-un-nino-de-4-anos/</loc>
     <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://sayandgo.app/about/articles/teach-english-to-a-4-year-old/"/>
@@ -746,5 +751,10 @@
     <xhtml:link rel="alternate" hreflang="id" href="https://sayandgo.app/about/id/artikel/kegiatan-anak-libur-sekolah-di-rumah-bahasa-inggris/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sayandgo.app/about/articles/winter-break-activities-for-kids-english/"/>
     <image:image><image:loc>https://sayandgo.app/about/id/artikel/img/kegiatan-anak-libur-sekolah-di-rumah-bahasa-inggris.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://sayandgo.app/about/id/artikel/kegiatan-liburan-anak-di-rumah/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <image:image><image:loc>https://sayandgo.app/about/id/artikel/img/kegiatan-liburan-anak-di-rumah.jpg</image:loc></image:image>
   </url>
 </urlset>

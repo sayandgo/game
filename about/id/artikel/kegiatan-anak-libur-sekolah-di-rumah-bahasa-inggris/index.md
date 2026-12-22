@@ -44,7 +44,7 @@ Sebagian besar sudah Anda lakukan.
 
 ## Ide untuk hari hujan dan di dalam rumah
 
-Tidak semua hari berjalan sesuai rencana. Saat semua terjebak di rumah:
+Tidak semua hari berjalan sesuai rencana. Untuk permainan yang lebih banyak, lihat [10 kegiatan liburan anak di rumah](https://sayandgo.app/about/id/artikel/kegiatan-liburan-anak-di-rumah/). Saat semua terjebak di rumah:
 
 1. Membuat benteng dari bantal dan selimut. Sebut apa saja yang masuk: "pillow", "blanket", "light".
 2. Gunting bintang dari kertas dan sebut warnanya saat menggantungnya.
