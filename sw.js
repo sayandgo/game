@@ -1,4 +1,4 @@
-const V='sayandgo-v16.9.0',CORE=['privacy.html','manifest.webmanifest','icon4-192.png','notify-192.png','notify-badge-96.png'],WAIT=3500,DEAD=30000,LAST=60000;
+const V='sayandgo-v17.0.0',CORE=['privacy.html','manifest.webmanifest','icon4-192.png','notify-192.png','notify-badge-96.png'],WAIT=3500,DEAD=30000,LAST=60000;
 /* the page is fetched once and kept under both of its names; the large icons are the phone's business, not the cache's.
    'no-cache' asks the server whether anything changed instead of downloading it all again */
 const HOME=new URL('./',self.location).pathname,GAME=[HOME,HOME+'index.html'];
@@ -20,6 +20,8 @@ self.addEventListener('fetch',e=>{
   /* the policy keeps its own saved copy for the time without a network; this answer is never stored */
   if(page&&path===HOME+'privacy.html'){const ac=new AbortController(),t=setTimeout(()=>ac.abort(),20000);
     e.respondWith(fetch(r,{signal:ac.signal}).catch(()=>caches.match('privacy.html',{cacheName:V}).then(m=>m||Response.error())).finally(()=>clearTimeout(t)));return;}
+  /* the version number is always asked from the site itself (the game compares it with its own) */
+  if(path===HOME+'ver.txt')return;
   if(page&&!GAME.includes(path))return;
   /* a page: only the one saved copy, which every good load renews (a slow start must not show the copy from install time) */
   const saved=()=>(page?caches.match('index.html',{cacheName:V}):caches.match(r,{cacheName:V})).catch(()=>undefined);
@@ -30,7 +32,9 @@ self.addEventListener('fetch',e=>{
   const stop=new AbortController();
   let end=setTimeout(()=>saved().then(m=>{if(m)stop.abort();else end=setTimeout(()=>stop.abort(),LAST-DEAD);}),DEAD);
   /* the whole answer is taken in before it is passed on, so the page never gets half a file */
-  const net=fetch(r,{signal:stop.signal}).then(async res=>{
+  /* the page is asked past the browser's own copy ('no-cache': the server says whether it changed), or a new version
+     could hide behind a ten-minute-old answer */
+  const net=fetch(page?fresh(r.url):r,{signal:stop.signal}).then(async res=>{
     if(res.type!=='basic')return res;
     const body=await res.arrayBuffer(),full=()=>new Response(body.byteLength?body:null,{status:res.status,statusText:res.statusText,headers:res.headers});
     if(res.ok){const cp=full(),cp2=page?full():null;
