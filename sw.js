@@ -1,10 +1,11 @@
-const V='sayandgo-v17.0.0',CORE=['privacy.html','manifest.webmanifest','icon4-192.png','notify-192.png','notify-badge-96.png'],WAIT=3500,DEAD=30000,LAST=60000;
-/* the page is fetched once and kept under both of its names; the large icons are the phone's business, not the cache's.
+const V='sayandgo-v17.1.0',CORE=['privacy.html','manifest.webmanifest','icon4-192.png','notify-192.png','notify-badge-96.png'],WAIT=3500,DEAD=30000,LAST=60000;
+/* the page is fetched once and kept once, as index.html: both of its names are answered from that copy (it used to be kept twice, 3 MB
+   for nothing); the large icons are the phone's business, not the cache's.
    'no-cache' asks the server whether anything changed instead of downloading it all again */
 const HOME=new URL('./',self.location).pathname,GAME=[HOME,HOME+'index.html'];
 const fresh=u=>new Request(u,{cache:'no-cache'});
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>fetch(fresh('./')).then(res=>{if(!res.ok)throw new Error('no page');
-  return Promise.all([c.put('index.html',res.clone()),c.put('./',res),c.addAll(CORE.map(fresh))]);})).then(()=>self.skipWaiting()));});
+  return Promise.all([c.put('index.html',res),c.addAll(CORE.map(fresh))]);})).then(()=>self.skipWaiting()));});
 /* word pictures (e/*.webp) live in a cache of their own that outlives versions: raise PICS when a picture changes */
 const PICS='sayandgo-pics-1';
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==V&&k!==NOTE&&k!==PICS).map(k=>caches.delete(k)))).then(()=>self.clients.claim()));});
@@ -37,9 +38,9 @@ self.addEventListener('fetch',e=>{
   const net=fetch(page?fresh(r.url):r,{signal:stop.signal}).then(async res=>{
     if(res.type!=='basic')return res;
     const body=await res.arrayBuffer(),full=()=>new Response(body.byteLength?body:null,{status:res.status,statusText:res.statusText,headers:res.headers});
-    if(res.ok){const cp=full(),cp2=page?full():null;
+    if(res.ok){const cp=full();
       /* a worker that has been replaced must not bring its old cache back */
-      put=caches.has(V).then(y=>y&&caches.open(V).then(c=>page?Promise.all([c.put('index.html',cp2),c.put('./',cp)]):c.put(r,cp))).catch(()=>{});}
+      put=caches.has(V).then(y=>y&&caches.open(V).then(c=>c.put(page?'index.html':r,cp))).catch(()=>{});}
     return full();});
   net.then(()=>clearTimeout(end),()=>clearTimeout(end));
   e.waitUntil(net.then(()=>put,()=>{}));
