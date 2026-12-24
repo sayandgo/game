@@ -60,7 +60,7 @@ Nuestro trabajo apoya el Objetivo de Desarrollo Sostenible 4 de la ONU: educaci�
 
 ## Quién lo hace
 
-Say&Go lo hacen **Julia S.**, fundadora y creadora, y **Alex Z.**, cofundador y CTO. Niños en 26 países ya lo han jugado.
+Say&Go lo hacen **Julia S.**, fundadora y creadora, y **Alex Z.**, cofundador y CTO. Niños en 30+ países ya lo han jugado.
 
 ## Hacia dónde vamos
 
