@@ -29,7 +29,7 @@ No tienes que explicar gramática, corregir la pronunciación ni hablar en ingl�
 
 El lado del niño en Say&Go es todo en inglés. La sección para padres no: está en español, portugués, inglés, indonesio o chino, así que puedes leer en tu idioma lo que practicó tu hijo. Para entrar escribes el resultado de una suma simple, así los niños no entran sin querer.
 
-![La sección para padres: frases para usar hoy en casa](https://sayandgo.app/about/img/p-today.webp)
+![La sección para padres: Para practicar juntos, las palabras para repetir en casa](https://sayandgo.app/about/img/par-es-progress2.webp)
 
 ## Un plan simple para la semana
 

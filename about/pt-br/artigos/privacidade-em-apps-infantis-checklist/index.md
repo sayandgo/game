@@ -38,7 +38,7 @@ O microfone deve ouvir só quando precisa. No Say&Go ele fica ligado apenas enqu
 
 Procure uma opção clara para apagar. Na área dos pais do Say&Go você pode zerar o progresso de um jogador ou apagar todos os dados que o jogo guardou.
 
-![A página de privacidade dentro da área dos pais](https://sayandgo.app/about/img/p-privacy.webp)
+![A página de privacidade dentro da área dos pais](https://sayandgo.app/about/img/par-pt-privacy.webp)
 
 ## 7. Meu filho pode comprar coisas?
 

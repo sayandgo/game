@@ -29,7 +29,7 @@ Anda tidak perlu menjelaskan tata bahasa, mengoreksi pelafalan atau bicara bahas
 
 Sisi anak di Say&Go sepenuhnya dalam bahasa Inggris. Bagian orang tua tersedia dalam bahasa Indonesia, Inggris, Spanyol, Portugis, dan Mandarin. Untuk masuk, Anda mengetik hasil soal penjumlahan sederhana, jadi anak tidak masuk tanpa sengaja.
 
-![Bagian orang tua: frasa untuk dipakai di rumah hari ini](https://sayandgo.app/about/img/p-today.webp)
+![Bagian orang tua: Berlatih bersama, kata-kata untuk diulang di rumah](https://sayandgo.app/about/img/par-id-progress2.webp)
 
 ## Rencana sederhana untuk satu minggu
 

@@ -38,7 +38,7 @@ The microphone should listen only when needed. In Say&Go it is on only while the
 
 Look for a clear delete option. In Say&Go's parents' section you can reset one player's progress or delete all data the game stored.
 
-![The privacy page inside the parents' section](https://sayandgo.app/about/img/p-privacy.webp)
+![The privacy page inside the parents' section](https://sayandgo.app/about/img/par-en-privacy.webp)
 
 ## 7. Can my child buy things?
 

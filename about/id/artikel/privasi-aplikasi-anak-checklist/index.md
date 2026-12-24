@@ -38,7 +38,7 @@ Mikrofon seharusnya hanya mendengar saat perlu. Di Say&Go mikrofon hanya menyala
 
 Cari pilihan hapus yang jelas. Di bagian orang tua Say&Go Anda bisa mengatur ulang kemajuan satu pemain atau menghapus semua data yang disimpan game.
 
-![Halaman privasi di dalam bagian orang tua](https://sayandgo.app/about/img/p-privacy.webp)
+![Halaman privasi di dalam bagian orang tua](https://sayandgo.app/about/img/par-id-privacy.webp)
 
 ## 7. Bisakah anak saya membeli sesuatu?
 

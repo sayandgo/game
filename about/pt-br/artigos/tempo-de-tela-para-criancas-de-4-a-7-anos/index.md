@@ -68,7 +68,7 @@ Também somos pais, então fizemos o jogo com essas regras em mente:
 - **Sem anúncios, e a criança não compra nada sem querer.** O pagamento fica atrás de uma conta para adultos.
 - **Os pais veem o quadro real.** A área dos pais mostra os minutos jogados, as palavras faladas e o quanto cada palavra já é conhecida.
 
-![A área dos pais: minutos de jogo e tentativas faladas](https://sayandgo.app/about/img/p-progress.webp)
+![A área dos pais: minutos de jogo e tentativas faladas](https://sayandgo.app/about/img/par-pt-today.webp)
 
 ## Como deixar o tempo de tela mais tranquilo em casa
 

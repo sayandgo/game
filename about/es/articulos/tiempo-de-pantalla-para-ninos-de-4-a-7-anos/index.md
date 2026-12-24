@@ -68,7 +68,7 @@ También somos padres, así que hicimos el juego con estas reglas en mente:
 - **Sin anuncios, y el niño no puede comprar nada por accidente.** El pago está detrás de una suma para adultos.
 - **Los padres ven la imagen real.** La sección para padres muestra los minutos jugados, las palabras dichas y qué tan bien conoce cada palabra.
 
-![La sección para padres: minutos de juego e intentos hablados](https://sayandgo.app/about/img/p-progress.webp)
+![La sección para padres: minutos de juego e intentos hablados](https://sayandgo.app/about/img/par-es-today.webp)
 
 ## Cómo hacer que el tiempo de pantalla sea más tranquilo en casa
 

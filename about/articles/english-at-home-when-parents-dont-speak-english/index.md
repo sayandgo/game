@@ -29,7 +29,7 @@ You don't need to explain grammar, correct pronunciation or speak English all da
 
 The child's side of Say&Go is all English. The parents' section is not: it is in English, Spanish, Portuguese, Indonesian or Chinese, so you can read what your child practiced in your own language. To open it, you type the answer to a simple sum, so children don't wander in.
 
-![The parents' section: phrases to use at home today](https://sayandgo.app/about/img/p-today.webp)
+![The parents' section: Practice together, the words to repeat at home](https://sayandgo.app/about/img/par-en-progress2.webp)
 
 ## A simple plan for the week
 

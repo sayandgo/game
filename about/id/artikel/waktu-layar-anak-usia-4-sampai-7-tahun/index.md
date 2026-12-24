@@ -68,7 +68,7 @@ Kami juga orang tua, jadi kami membuat game ini dengan aturan-aturan tersebut:
 - **Tanpa iklan, dan anak tidak bisa membeli apa pun tanpa sengaja.** Pembayaran ada di balik soal penjumlahan untuk orang dewasa.
 - **Orang tua melihat gambaran yang sebenarnya.** Bagian orang tua menunjukkan menit bermain, kata yang diucapkan dan seberapa baik setiap kata sudah dikuasai.
 
-![Bagian orang tua: menit bermain dan percobaan bicara](https://sayandgo.app/about/img/p-progress.webp)
+![Bagian orang tua: menit bermain dan percobaan bicara](https://sayandgo.app/about/img/par-id-today.webp)
 
 ## Cara membuat waktu layar lebih tenang di rumah
 

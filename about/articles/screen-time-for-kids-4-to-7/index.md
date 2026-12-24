@@ -68,7 +68,7 @@ We are parents too, so we built the game with these rules in mind:
 - **No ads, and a child cannot buy anything by accident.** Payment is behind a short sum for adults.
 - **Parents see the real picture.** The parents' section shows minutes played, words said and how well each word is known.
 
-![The parents' section: minutes of play and spoken tries](https://sayandgo.app/about/img/p-progress.webp)
+![The parents' section: minutes of play and spoken tries](https://sayandgo.app/about/img/par-en-today.webp)
 
 ## How to make screen time calmer at home
 

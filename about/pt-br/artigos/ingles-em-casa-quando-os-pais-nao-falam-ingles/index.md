@@ -29,7 +29,7 @@ Você não precisa explicar gramática, corrigir pronúncia nem falar inglês o 
 
 O lado da criança no Say&Go é todo em inglês. A área dos pais não: ela está em português, espanhol, inglês, indonésio ou chinês, então você lê o que seu filho praticou na sua língua. Para entrar, você digita o resultado de uma conta de somar simples, assim as crianças não abrem por acaso.
 
-![A área dos pais: frases para usar em casa hoje](https://sayandgo.app/about/img/p-today.webp)
+![A área dos pais: Para praticar juntos, as palavras para repetir em casa](https://sayandgo.app/about/img/par-pt-progress2.webp)
 
 ## Um plano simples para a semana
 

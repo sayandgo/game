@@ -38,7 +38,7 @@ El micrófono tendría que escuchar solo cuando hace falta. En Say&Go está ence
 
 Busca una opción clara para borrar. En la sección para padres de Say&Go puedes borrar los avances de un jugador o borrar todos los datos que guardó el juego.
 
-![La página de privacidad dentro de la sección para padres](https://sayandgo.app/about/img/p-privacy.webp)
+![La página de privacidad dentro de la sección para padres](https://sayandgo.app/about/img/par-es-privacy.webp)
 
 ## 7. ¿Mi hijo puede comprar cosas?
 
