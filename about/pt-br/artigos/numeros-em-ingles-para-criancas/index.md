@@ -115,7 +115,7 @@ Não precisa esperar. Use os dois idiomas com os mesmos objetos: "três, three".
 
 ### Preciso ensinar a escrever os números por extenso?
 
-Para quem ainda não lê, não. *Eight* e *two* se escrevem de um jeito e se falam de outro. Deixe a escrita para a escola e fique com a fala.
+Para quem ainda não lê, não. *Eight* e *two* se escrevem de um jeito e se falam de outro. Deixe a escrita para a escola e fique com a fala. Se a curiosidade dela for pelas letras, veja o nosso guia do [alfabeto em inglês](https://sayandgo.app/about/pt-br/artigos/alfabeto-em-ingles-para-criancas/).
 
 ### Minha pronúncia é ruim. Posso ensinar mesmo assim?
 
