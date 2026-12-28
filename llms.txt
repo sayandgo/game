@@ -112,7 +112,7 @@ Say&Go was created by Julia S., a mother of three, with co-founder and CTO Alex 
 ## FAQ
 - **What is Say&Go?** Say&Go is an English adventure game for young children that runs in the browser. The hero moves forward only when the child says the English word, phrase or sentence out loud.
 - **What age is it for?** It is made for children who are starting English, roughly ages 4 to 7. A night City for children 7+ is in preview and opens later.
-- **Does my child need to read?** No. Every word comes with a picture and the narrator’s voice. Reading comes later, in the Book of my words, with phrases the child already says.
+- **Does my child need to read?** No. Every word comes with a picture and the narrator’s voice. Reading comes later, in My Book, with phrases the child already says.
 - **What if my child is shy or stays silent?** Nothing is ever marked wrong. The narrator repeats the word slowly, then in small pieces, then praises the try and moves on. For the very first days there is an “Any sound” setting where every sound counts.
 - **How much does it cost?** The first island, the Christmas island and Santa's village are free, with no sign-up and no ads. The other islands, and new buildings and animal friends on My Island, open with an access code. A grown-up buys it with a one-time payment, for 6 or 12 months, with no automatic renewal. With a code, one new island opens each day, once the child has at least one star on the island before it.
 - **Can two children play?** Yes. Choose two players and they take turns, one level each.

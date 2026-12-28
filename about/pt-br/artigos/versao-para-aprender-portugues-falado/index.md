@@ -34,6 +34,9 @@ A ideia não mudou. Uma figura aparece na estrada, o narrador diz a palavra e o 
 - Duas ilhas de Natal, **Feliz Natal** e **Vila do Papai Noel**, estão abertas para todas as crianças nas festas.
 - As ilhas novas chegam uma de cada vez, e uma ilha nova abre depois que a criança vence a anterior.
 - Os adultos têm uma seção própria com as palavras que a criança falou hoje e o que dizer junto em casa.
+- **Minha Ilha** também fala português: o coelho pede “Cenoura!”, a criança fala, e o herói dá a cenoura para ele.
+
+![Minha Ilha em português: o coelho pede “Cenoura!”](https://sayandgo.app/about/img/pt-island.webp)
 
 ## Grátis e pago
 

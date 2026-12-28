@@ -36,7 +36,7 @@ Repita a palavra você mesma, devagar e com alegria, e siga em frente. A palavra
 
 "Fala apple" é uma prova. "Pede para o Buddy pular!" é uma brincadeira. No Say&Go, o cachorrinho Buddy faz truques quando a criança pede, e em My Island os bichos só ganham comida quando a criança fala o nome dela.
 
-![O cachorrinho Buddy espera a criança pedir um truque](https://sayandgo.app/about/img/house.webp)
+![O cachorrinho Buddy frita um ovo porque a criança pediu](https://sayandgo.app/about/img/house.webp)
 
 ## 6. Brinquem juntos e troquem de papel
 

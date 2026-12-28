@@ -36,7 +36,7 @@ Repite la palabra tú, despacio y con alegría, y sigue. La palabra va a volver 
 
 "Di apple" es un examen. "¡Pídele a Buddy que salte!" es un juego. En Say&Go el perrito Buddy hace trucos cuando el niño se los pide, y en My Island los animales reciben su comida solo cuando el niño dice cómo se llama.
 
-![El perrito Buddy espera que el niño le pida un truco](https://sayandgo.app/about/img/house.webp)
+![El perrito Buddy cocina un huevo porque el niño se lo pidió](https://sayandgo.app/about/img/house.webp)
 
 ## 6. Jueguen juntos y cambien de rol
 

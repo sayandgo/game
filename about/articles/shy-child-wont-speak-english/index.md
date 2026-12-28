@@ -36,7 +36,7 @@ Repeat the word yourself, slowly and happily, and move on. The word will come ba
 
 "Say apple" is a test. "Tell Buddy to jump!" is a game. In Say&Go, Buddy the puppy does tricks when the child asks, and on My Island the animals get their food only when the child names it.
 
-![Buddy the puppy waits for the child to ask for a trick](https://sayandgo.app/about/img/house.webp)
+![Buddy the puppy cooks an egg because the child asked him to](https://sayandgo.app/about/img/house.webp)
 
 ## 6. Play together and swap roles
 

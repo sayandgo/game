@@ -110,7 +110,7 @@ Tidak apa-apa. Pilih layar yang membuat anak ikut aktif, dan tentukan kapan sele
 
 [Say&Go](https://sayandgo.app/) kami buat untuk momen seperti itu. Tokohnya baru berjalan kalau anak mengucapkan katanya dalam bahasa Inggris, dan setelah 12 menit game mengajak anak meregangkan badan. Pulau pertama gratis, tanpa daftar dan tanpa iklan.
 
-![Kamar Buddy: anak menyapa anjingnya dan bermain dengan suara](https://sayandgo.app/about/img/house.webp)
+![Dapur Buddy: anak meminta dengan suara, dan Buddy memasak](https://sayandgo.app/about/img/house.webp)
 
 Kalau Anda ingin rencana harian yang lebih teratur, lihat [rencana bahasa Inggris 10 menit untuk libur sekolah](https://sayandgo.app/about/id/artikel/kegiatan-anak-libur-sekolah-di-rumah-bahasa-inggris/).
 

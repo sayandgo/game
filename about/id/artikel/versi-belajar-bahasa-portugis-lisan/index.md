@@ -34,6 +34,9 @@ Idenya tidak berubah. Sebuah gambar muncul di jalan, narator mengucapkan kata, d
 - Dua pulau Natal, **Feliz Natal** dan **Vila do Papai Noel**, terbuka untuk semua anak selama liburan.
 - Pulau baru datang satu per satu, dan pulau baru terbuka setelah anak memenangkan pulau sebelumnya.
 - Orang dewasa punya bagian sendiri dengan kata yang diucapkan anak hari ini dan apa yang bisa diucapkan bersama di rumah.
+- **My Island** juga berbahasa Portugis: kelinci meminta “Cenoura!” (wortel), anak mengucapkannya, dan tokohnya memberi makan kelinci.
+
+![My Island dalam bahasa Portugis: kelinci meminta “Cenoura!”](https://sayandgo.app/about/img/pt-island.webp)
 
 ## Gratis dan berbayar
 

@@ -633,7 +633,7 @@ footer .refs a{color:var(--soft)}
 .world-say{margin:18px -20px 6px}.world-say .say-row li:before{content:"";display:none}
 .world-say .say-row li{font-size:19px;padding:7px 16px}
 .world-gal{margin-top:22px}
-@media (min-width:701px){.world-gal{grid-template-columns:repeat(4,1fr)}}
+@media (min-width:701px){.world-gal{grid-template-columns:repeat(3,1fr);max-width:800px;margin-left:auto;margin-right:auto}}
 .city-soon{font:800 22px var(--sans);text-align:center;margin:18px 0 0}.city-soon span{color:var(--blue)}
 .clip>*:nth-child(n+2){display:none!important}
 

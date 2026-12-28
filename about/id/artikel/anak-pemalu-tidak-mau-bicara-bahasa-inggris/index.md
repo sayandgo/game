@@ -36,7 +36,7 @@ Ulangi kata itu sendiri, pelan dan gembira, lalu lanjut. Kata itu akan kembali d
 
 "Bilang apple" adalah ujian. "Suruh Buddy melompat!" adalah permainan. Di Say&Go, Buddy si anak anjing beraksi saat anak memintanya, dan di My Island hewan-hewan baru mendapat makanan saat anak menyebut nama makanannya.
 
-![Buddy si anak anjing menunggu anak meminta satu aksi](https://sayandgo.app/about/img/house.webp)
+![Buddy si anak anjing memasak telur karena anak memintanya](https://sayandgo.app/about/img/house.webp)
 
 ## 6. Bermain bersama dan bertukar peran
 

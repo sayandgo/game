@@ -34,6 +34,9 @@ The idea has not changed. A picture appears on the road, the narrator says the w
 - Two Christmas islands, **Feliz Natal** and **Vila do Papai Noel**, are open to every child for the holidays.
 - New islands arrive one at a time, and a new island opens after the child wins the one before it.
 - Grown-ups have their own section with the words the child said today and what to say together at home.
+- **My Island** speaks Portuguese too: the rabbit asks for “Cenoura!”, the child says it, and the hero feeds the rabbit.
+
+![My Island in Portuguese: the rabbit asks for a carrot, “Cenoura!”](https://sayandgo.app/about/img/pt-island.webp)
 
 ## Free and paid
 

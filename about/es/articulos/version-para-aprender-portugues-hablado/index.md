@@ -34,6 +34,9 @@ La idea no cambió. Aparece una imagen en el camino, el narrador dice la palabra
 - Dos islas de Navidad, **Feliz Natal** y **Vila do Papai Noel**, están abiertas para todos los niños durante las fiestas.
 - Las islas nuevas llegan de una en una, y una isla nueva se abre cuando el niño gana la anterior.
 - Los adultos tienen su propia sección con las palabras que el niño dijo hoy y qué decir juntos en casa.
+- **Mi Isla** también habla portugués: el conejo pide “Cenoura!” (zanahoria), el niño lo dice y el héroe le da de comer.
+
+![Mi Isla en portugués: el conejo pide “Cenoura!”](https://sayandgo.app/about/img/pt-island.webp)
 
 ## Gratis y de pago
 
