@@ -29,6 +29,7 @@ This file covers https://sayandgo.app/about/id/. Indeks utama situs: https://say
 - [Mengapa Say&Go mengutamakan bicara, sebelum mengetuk dan membaca](https://sayandgo.app/about/id/artikel/mengapa-bicara-dulu/index.md): Banyak aplikasi Inggris anak mengajar lewat mengetuk dan membaca. Di Say&Go suara anak adalah satu-satunya kontrol, jadi anak 4 sampai 7 tahun main tanpa membaca.
 - [Kegiatan anak libur sekolah di rumah: bahasa Inggris 10 menit](https://sayandgo.app/about/id/artikel/kegiatan-anak-libur-sekolah-di-rumah-bahasa-inggris/index.md): Ide libur sekolah di rumah untuk anak 4 sampai 7 tahun: permainan tanpa alat, sepuluh menit bahasa Inggris sehari, dan cara menjaga kebiasaan saat sekolah mulai.
 - [10 kegiatan liburan anak di rumah, tanpa beli alat](https://sayandgo.app/about/id/artikel/kegiatan-liburan-anak-di-rumah/index.md): Bingung mengisi liburan anak di rumah? 10 ide untuk usia 4 sampai 7 tahun: untuk hari hujan, saat anak penuh energi, dan saat Anda butuh 15 menit tenang.
+- [20 nama hewan dalam bahasa Inggris untuk anak dan cara membacanya](https://sayandgo.app/about/id/artikel/nama-hewan-dalam-bahasa-inggris-untuk-anak/index.md): Daftar 20 nama hewan dalam bahasa Inggris dengan arti dan cara membacanya, bunyi yang sering keliru, serta lima permainan untuk anak 4 sampai 7 tahun.
 
 ## Optional
 - [Indeks utama situs](https://sayandgo.app/llms.txt)

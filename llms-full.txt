@@ -44,6 +44,7 @@ Say&Go was created by Julia S., a mother of three, with co-founder and CTO Alex 
 - [Why Say&Go puts speaking first, before tapping and reading](https://sayandgo.app/about/articles/why-speaking-comes-first/): Most English apps for children teach by tapping and reading. In Say&Go the child's voice is the only control, so a 4 to 7 year old plays without reading or typing.
 - [Winter break activities for kids: a 10-minute English plan](https://sayandgo.app/about/articles/winter-break-activities-for-kids-english/): Indoor and rainy-day ideas for a winter break with a 4 to 7 year old, a ten-minute English routine, Christmas words, and how to keep it going at school.
 - [Back to school after winter break: help your child speak English again](https://sayandgo.app/about/articles/back-to-school-after-winter-break-english/): Did your child go quiet in English over the holidays? A calm 7-day plan, eight phrases for the first day back, and a short note you can send to the teacher.
+- [100th day of school ideas: 100 English words your child can say](https://sayandgo.app/about/articles/100th-day-of-school-ideas-english-words/): When the 100th day of school is, seven easy ideas for ages 4 to 7, and a ready list of 100 English words to say out loud. Handy if English is new at home.
 
 ### Em português (Brasil)
 - [Como ensinar inglês para uma criança de 4 anos que ainda não lê](https://sayandgo.app/about/pt-br/artigos/como-ensinar-ingles-para-crianca-de-4-anos/): Guia prático para pais: como crianças pequenas aprendem inglês ouvindo e falando, com imagens, prática curta todo dia e sem precisar ler ou escrever.
@@ -64,6 +65,7 @@ Say&Go was created by Julia S., a mother of three, with co-founder and CTO Alex 
 - [Curso de inglês infantil ou jogo em casa? Como escolher](https://sayandgo.app/about/pt-br/artigos/curso-de-ingles-para-criancas-ou-jogo-em-casa/): O que um curso de inglês para crianças faz bem, o que dá para fazer em casa de graça e o que perguntar na aula experimental. Para pais de crianças de 4 a 7 anos.
 - [Números em inglês para crianças: como ensinar de 1 a 10 brincando](https://sayandgo.app/about/pt-br/artigos/numeros-em-ingles-para-criancas/): Como falar os números em inglês de 1 a 10, os erros mais comuns de quem fala português e cinco brincadeiras sem imprimir nada. Para crianças de 4 a 7 anos.
 - [Alfabeto em inglês para crianças: nomes, sons e brincadeiras](https://sayandgo.app/about/pt-br/artigos/alfabeto-em-ingles-para-criancas/): Como falar o alfabeto em inglês, a diferença entre o nome e o som das letras, as vogais que confundem e cinco brincadeiras para crianças de 4 a 7 anos.
+- [Cores em inglês para crianças: pronúncia, frases e brincadeiras](https://sayandgo.app/about/pt-br/artigos/cores-em-ingles-para-criancas/): As cores em inglês com pronúncia, a ordem certa em red apple, os erros de quem fala português e seis brincadeiras em casa para crianças de 4 a 7 anos.
 
 ### En español (Latinoamérica)
 - [Cómo enseñarle inglés a un niño de 4 años que todavía no lee](https://sayandgo.app/about/es/articulos/como-ensenar-ingles-a-un-nino-de-4-anos/): Guía práctica para padres: cómo los niños pequeños aprenden inglés escuchando y hablando, con imágenes, práctica corta todos los días y sin leer ni escribir.
@@ -81,6 +83,7 @@ Say&Go was created by Julia S., a mother of three, with co-founder and CTO Alex 
 - [Say&Go ahora enseña portugués de Brasil hablado](https://sayandgo.app/about/es/articulos/version-para-aprender-portugues-hablado/): Una nueva versión de Say&Go ayuda a niños de 4 a 7 años a hablar portugués de Brasil igual: ven la imagen, oyen la palabra, la dicen, y el héroe sigue corriendo.
 - [Por qué Say&Go pone el habla primero, antes de tocar y leer](https://sayandgo.app/about/es/articulos/por-que-hablar-primero/): Muchas apps de inglés para niños enseñan tocando y leyendo. En Say&Go la voz del niño es el único control, y un niño de 4 a 7 años juega sin leer ni escribir.
 - [Actividades para niños en vacaciones en casa: inglés en 10 min](https://sayandgo.app/about/es/articulos/actividades-para-ninos-en-vacaciones-en-casa-ingles/): Ideas para las vacaciones en casa con un niño de 4 a 7 años: juegos sin material, diez minutos de inglés al día y cómo mantener el hábito al volver a clases.
+- [Regreso a clases en enero: 12 frases en inglés para la mañana](https://sayandgo.app/about/es/articulos/regreso-a-clases-enero-ingles-para-ninos/): Cómo volver a la rutina después de las vacaciones y sumar un poco de inglés sin quitarle tiempo a nadie: 12 frases para la mañana y un plan de cinco días.
 
 ### Bahasa Indonesia
 - [Cara mengajar bahasa Inggris anak 4 tahun yang belum bisa membaca](https://sayandgo.app/about/id/artikel/cara-mengajar-bahasa-inggris-anak-4-tahun/): Panduan praktis untuk orang tua: anak kecil belajar bahasa Inggris dengan mendengar dan bicara, lewat gambar, latihan singkat setiap hari, tanpa membaca.
@@ -99,6 +102,7 @@ Say&Go was created by Julia S., a mother of three, with co-founder and CTO Alex 
 - [Mengapa Say&Go mengutamakan bicara, sebelum mengetuk dan membaca](https://sayandgo.app/about/id/artikel/mengapa-bicara-dulu/): Banyak aplikasi Inggris anak mengajar lewat mengetuk dan membaca. Di Say&Go suara anak adalah satu-satunya kontrol, jadi anak 4 sampai 7 tahun main tanpa membaca.
 - [Kegiatan anak libur sekolah di rumah: bahasa Inggris 10 menit](https://sayandgo.app/about/id/artikel/kegiatan-anak-libur-sekolah-di-rumah-bahasa-inggris/): Ide libur sekolah di rumah untuk anak 4 sampai 7 tahun: permainan tanpa alat, sepuluh menit bahasa Inggris sehari, dan cara menjaga kebiasaan saat sekolah mulai.
 - [10 kegiatan liburan anak di rumah, tanpa beli alat](https://sayandgo.app/about/id/artikel/kegiatan-liburan-anak-di-rumah/): Bingung mengisi liburan anak di rumah? 10 ide untuk usia 4 sampai 7 tahun: untuk hari hujan, saat anak penuh energi, dan saat Anda butuh 15 menit tenang.
+- [20 nama hewan dalam bahasa Inggris untuk anak dan cara membacanya](https://sayandgo.app/about/id/artikel/nama-hewan-dalam-bahasa-inggris-untuk-anak/): Daftar 20 nama hewan dalam bahasa Inggris dengan arti dan cara membacanya, bunyi yang sering keliru, serta lima permainan untuk anak 4 sampai 7 tahun.
 
 ## Facts
 - Teaching steps: single words → two-word phrases → whole sentences; adaptive level (Auto); spaced review; hints fade to picture only; slow model and syllables instead of "wrong".
@@ -1174,3 +1178,121 @@ Take the pressure off, give it time and tell the teacher. These [seven gentle id
 #### When does school start after winter break?
 
 It depends on your district. Many US schools return in the first week of January, and some a week later. Check the calendar on your district's website.
+
+
+## 100th day of school ideas: 100 English words your child can say
+
+URL: https://sayandgo.app/about/articles/100th-day-of-school-ideas-english-words/  
+Published: 2026-12-28  
+In short: Many US schools reach day 100 in the first half of February. Your school calendar has the exact date. You don't need a costume or a trip to the craft store. Counting 100 small things or saying 100 words is enough. Below is a list of 100 everyday words, in ten groups of ten. Say one group a day and you are done in ten days.
+
+A note comes home in the backpack: "Please bring 100 of something on the 100th day of school!" If you grew up in another country, you may read it twice. A hundred what? And why?
+
+It is a sweet tradition. Young classes in the US count the school days one by one, and day 100 is a small party for how far everyone has come. Children bring 100 buttons or 100 cereal pieces, some dress up as very old people, and there is a lot of counting.
+
+Here is what to expect, plus one idea we like for children who are still learning English: 100 words, said out loud.
+
+#### When is the 100th day of school in 2027?
+
+There is no national date. It depends on when your school year started and how many days off and snow days you have had. For many schools it falls in the first half of February. Schools that began in early August can get there in late January, and late starters may need until the end of February.
+
+Look at the class calendar or ask the teacher. While you are at it, ask what your child should bring, and whether it has to fit in a small bag.
+
+#### Seven easy ideas for 100
+
+**1. One hundred of something from the kitchen.** Dry pasta, cereal, beans. Put them in ten piles of ten. Counting to ten, ten times, is much easier than counting to 100 in one go. Keep small pieces away from younger brothers and sisters.
+
+**2. A hundred-second challenge.** Can you stand on one leg for 100 seconds? Stay silent? Tidy the room? The last one is worth trying.
+
+**3. A hundred steps.** Walk 100 steps from the front door and see where you end up. Guess first.
+
+**4. When I am 100 years old.** Your child draws themselves at 100 and tells you one thing they will do. Write it down word for word. You will want to keep this one.
+
+**5. A hundred hops, shared.** Ten hops each, and pass the turn around the family until you reach 100.
+
+**6. A hundred-piece picture.** Ten children in the class glue ten paper circles each. At home, do it with stickers over a few evenings.
+
+**7. A hundred words.** This one needs no bag at all, and it is the rest of this page.
+
+#### Why 100 words is a good goal
+
+A child who has just started English often looks at all the words they don't know. A list of 100 words they can say shows them the other side.
+
+Children usually understand more than they say, so count only the words your child says out loud. "Dog" said with a funny accent counts. Pointing at the dog doesn't, for today's game.
+
+Start with the words they already have. Most children have more than you think, because *pizza*, *bus*, *mom* and *okay* all count.
+
+#### The 100 words
+
+Ten groups of ten, all things a 4 to 7 year old can see, touch or do.
+
+| Group | Ten words |
+|---|---|
+| Animals | cow, dog, cat, pig, sheep, chicken, duck, horse, fish, frog |
+| Food | apple, banana, bread, milk, egg, cheese, rice, water, juice, cookie |
+| Colors | red, blue, green, yellow, orange, pink, purple, brown, black, white |
+| Body | head, eyes, ears, nose, mouth, teeth, hands, feet, tummy, hair |
+| Clothes | shirt, pants, socks, shoes, hat, coat, dress, gloves, scarf, boots |
+| At home | bed, door, window, table, chair, lamp, sofa, pillow, towel, soap |
+| At school | teacher, friend, book, pencil, bag, paper, scissors, glue, bus, lunch |
+| Outside | sun, rain, snow, tree, flower, park, slide, swing, car, bike |
+| Actions | run, jump, eat, drink, sleep, sit, stand, open, sing, dance |
+| Every day | hello, bye, please, thank you, yes, no, help, more, stop, go |
+
+Swap anything you like. If your child loves dinosaurs, take out the scarf and put in a T. rex.
+
+#### A ten-day plan
+
+If day 100 is about two weeks away, take one group a day.
+
+1. **Say it.** Read the ten words and let your child repeat the ones that sound fun.
+2. **Find it.** Look for as many as you can around the house or in a picture book.
+3. **Color it.** Draw 100 empty circles on a sheet, ten in a row. Your child colors one for each word they said without help.
+
+Rows will have gaps, and that's fine. Go back for the gaps on the last weekend. On the big day the sheet can go to school in the backpack, and nobody has to carry 100 buttons.
+
+Starting late? Pick three groups and call it "my 30 words". The teacher will still be delighted.
+
+#### Try short sentences with it
+
+Once a word comes easily, add one more word. That's how a list turns into talking.
+
+- "Apple" becomes "**Red apple**", then "**Can I have a red apple?**"
+- "Bus" becomes "**Yellow bus**", then "**Look, the bus is here!**"
+- "Five" becomes "**Five stars**", then "**I count five stars!**"
+
+We wrote more about this in [from words to sentences](https://sayandgo.app/about/articles/from-words-to-sentences/).
+
+#### Where Say&Go fits in
+
+[Say&Go](https://sayandgo.app/) is a voice game we make for this age. The hero stops at a picture and only runs on when your child says the word. It can help on evenings when you have no energy to play teacher.
+
+[Picture: The number five and a star: say it out loud and the hero runs on]
+
+The first island, Animals, is free, with no sign-up and no ads. It covers six of the ten animals on the list. Colors, clothes, school and numbers are on later islands, which open with an access code. Your phone also keeps count of the words your child has said, in the section for parents.
+
+#### For teachers
+
+If some of your students are new to English, a word sheet lets them take part without the pressure of a speech.
+
+- Let each child choose their own words, including names of people they love.
+- Let them show the sheet to one friend before showing it to the class.
+- Add a row for words in the home language. Ten words the whole class learns from one child is a lovely way to spend day 100.
+
+#### Questions parents ask
+
+#### What should my child bring on the 100th day of school?
+
+Whatever the teacher's note says. If it only says "100 things", choose something small, light and safe, such as pasta, stickers or paper clips, in a zip bag, sorted into ten piles of ten.
+
+#### Do we have to dress up as a 100-year-old?
+
+Usually it is optional. If your child wants to, a cardigan, old glasses frames and a paper cane will do. If they don't want to, that is a fine answer too.
+
+#### Can a 5-year-old really say 100 English words?
+
+Many can after some months of hearing English, and some need longer. It depends on how much English is around them. If 100 feels far away, make the goal 20 and celebrate that.
+
+#### My child is shy and won't say the words for anyone. What now?
+
+Let a toy say them first, or play when nobody is watching. These [seven gentle ideas for shy children](https://sayandgo.app/about/articles/shy-child-wont-speak-english/) may help.
