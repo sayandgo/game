@@ -19,6 +19,8 @@ O Say&Go nasceu como um jogo em que a criança aprende inglês falando em voz al
 
 A ideia não mudou. Uma figura aparece na estrada, o narrador diz a palavra e o herói só corre quando a criança fala. Na versão nova, o narrador, as palavras e os nomes das ilhas estão em português do Brasil. Cada palavra vem com uma figura e uma voz clara, então a criança não precisa saber ler nem precisa de tradução para jogar.
 
+![O primeiro cartão da ilha Animais: uma vaca e a palavra “Vaca”](https://sayandgo.app/about/img/pt-cow.webp)
+
 ## Como funciona
 
 1. A criança vê uma figura na estrada.
@@ -35,8 +37,11 @@ A ideia não mudou. Uma figura aparece na estrada, o narrador diz a palavra e o 
 - As ilhas novas chegam uma de cada vez, e uma ilha nova abre depois que a criança vence a anterior.
 - Os adultos têm uma seção própria com as palavras que a criança falou hoje e o que dizer junto em casa.
 - **Minha Ilha** também fala português: o coelho pede “Cenoura!”, a criança fala, e o herói dá a cenoura para ele.
+- **Meu Livro** é o livro de figurinhas da criança. A figurinha começa a brilhar quando a criança fala o nome dela. O livro abre com o código de acesso.
 
 ![Minha Ilha em português: o coelho pede “Cenoura!”](https://sayandgo.app/about/img/pt-island.webp)
+
+![Meu Livro em português: a página “Café da manhã” com todas as figurinhas](https://sayandgo.app/about/img/pt-book.webp)
 
 ## Grátis e pago
 

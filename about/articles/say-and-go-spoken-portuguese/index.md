@@ -19,6 +19,8 @@ Say&Go began as a game where a child learns English by saying it out loud. Now t
 
 The idea has not changed. A picture appears on the road, the narrator says the word, and the hero runs on only when the child says it. In the new version the narrator, the words and the island names are in Brazilian Portuguese. Every word comes with a picture and a clear voice, so a child does not need to read, and does not need a translation, to play.
 
+![The first card of the Animais island: a cow and the word “Vaca”](https://sayandgo.app/about/img/pt-cow.webp)
+
 ## How it works
 
 1. The child sees a picture on the road.
@@ -35,8 +37,11 @@ The idea has not changed. A picture appears on the road, the narrator says the w
 - New islands arrive one at a time, and a new island opens after the child wins the one before it.
 - Grown-ups have their own section with the words the child said today and what to say together at home.
 - **My Island** speaks Portuguese too: the rabbit asks for “Cenoura!”, the child says it, and the hero feeds the rabbit.
+- **Meu Livro** is the child's sticker book. A sticker starts to shine when the child says its name. The book opens with the access code.
 
 ![My Island in Portuguese: the rabbit asks for a carrot, “Cenoura!”](https://sayandgo.app/about/img/pt-island.webp)
+
+![Meu Livro in Portuguese: the breakfast page “Café da manhã” with all its stickers](https://sayandgo.app/about/img/pt-book.webp)
 
 ## Free and paid
 

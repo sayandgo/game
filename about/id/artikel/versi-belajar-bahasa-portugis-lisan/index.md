@@ -19,6 +19,8 @@ Say&Go bermula sebagai game tempat anak belajar bahasa Inggris dengan mengucapka
 
 Idenya tidak berubah. Sebuah gambar muncul di jalan, narator mengucapkan kata, dan pahlawan hanya berlari ketika anak mengucapkannya. Di versi baru, narator, kata, dan nama pulau memakai bahasa Portugis Brasil. Setiap kata datang dengan gambar dan suara yang jelas, jadi anak tidak perlu bisa membaca dan tidak perlu terjemahan untuk bermain.
 
+![Kartu pertama di pulau Animais: seekor sapi dan kata “Vaca”](https://sayandgo.app/about/img/pt-cow.webp)
+
 ## Cara kerjanya
 
 1. Anak melihat gambar di jalan.
@@ -35,8 +37,11 @@ Idenya tidak berubah. Sebuah gambar muncul di jalan, narator mengucapkan kata, d
 - Pulau baru datang satu per satu, dan pulau baru terbuka setelah anak memenangkan pulau sebelumnya.
 - Orang dewasa punya bagian sendiri dengan kata yang diucapkan anak hari ini dan apa yang bisa diucapkan bersama di rumah.
 - **My Island** juga berbahasa Portugis: kelinci meminta “Cenoura!” (wortel), anak mengucapkannya, dan tokohnya memberi makan kelinci.
+- **Meu Livro** adalah buku stiker anak. Stiker mulai berkilau saat anak menyebut namanya. Buku ini terbuka dengan kode akses.
 
 ![My Island dalam bahasa Portugis: kelinci meminta “Cenoura!”](https://sayandgo.app/about/img/pt-island.webp)
+
+![Meu Livro dalam bahasa Portugis: halaman sarapan “Café da manhã” dengan semua stikernya](https://sayandgo.app/about/img/pt-book.webp)
 
 ## Gratis dan berbayar
 

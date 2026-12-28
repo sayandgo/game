@@ -19,6 +19,8 @@ Say&Go empezó como un juego donde el niño aprende inglés diciéndolo en voz a
 
 La idea no cambió. Aparece una imagen en el camino, el narrador dice la palabra y el héroe sigue corriendo solo cuando el niño la dice. En la versión nueva, el narrador, las palabras y los nombres de las islas están en portugués de Brasil. Cada palabra viene con una imagen y una voz clara, así que el niño no necesita leer ni necesita una traducción para jugar.
 
+![La primera tarjeta de la isla Animais: una vaca y la palabra “Vaca”](https://sayandgo.app/about/img/pt-cow.webp)
+
 ## Cómo funciona
 
 1. El niño ve una imagen en el camino.
@@ -35,8 +37,11 @@ La idea no cambió. Aparece una imagen en el camino, el narrador dice la palabra
 - Las islas nuevas llegan de una en una, y una isla nueva se abre cuando el niño gana la anterior.
 - Los adultos tienen su propia sección con las palabras que el niño dijo hoy y qué decir juntos en casa.
 - **Mi Isla** también habla portugués: el conejo pide “Cenoura!” (zanahoria), el niño lo dice y el héroe le da de comer.
+- **Meu Livro** es el libro de estampas del niño. Una estampa empieza a brillar cuando el niño dice su nombre. El libro se abre con el código de acceso.
 
 ![Mi Isla en portugués: el conejo pide “Cenoura!”](https://sayandgo.app/about/img/pt-island.webp)
+
+![Meu Livro en portugués: la página del desayuno “Café da manhã” con todas sus estampas](https://sayandgo.app/about/img/pt-book.webp)
 
 ## Gratis y de pago
 
